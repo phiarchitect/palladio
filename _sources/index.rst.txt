@@ -8,6 +8,10 @@
 Andrea Palladio
 ===============
 
+.. image:: _static/medallion.svg
+   :alt: Andrea Palladio Medallion
+   :class: repo-medallion-hero
+
 .. include:: intro.rst
 
 

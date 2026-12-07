@@ -8,7 +8,7 @@
     "title": "Andrea Palladio",
     "base_url": "https://phiarchitect.github.io/palladio",
     "github_url": "https://github.com/phiarchitect/palladio",
-    "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png"
+    "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg"
   },
   "cards": {
     "about/index": {
@@ -20,7 +20,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Andrea Palladio • I Quattro Libri dell’Architettura (Venice, 1570) • Digital Scriptorium Codex & 2D/3D Models",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "About"
     },
     "bibliography": {
@@ -32,7 +32,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio, Andrea. I Quattro Libri dell’Architettura di Andrea Palladio. Venice: Dominico de’ Franceschi, 1570. Getty Research Institute copy (Internet Archive qvattrolibridel00pall; LCC NA2515 .P25 1570).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Bibliography",
       "labels": [
         "bibliography",
@@ -48,7 +48,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Initialize phiarchitect.palladio (codex archetype): Andrea Palladio • I Quattro Libri dell’Architettura (Venice, 1570) • Digital Scriptorium Codex & 2D/3D Models.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "changelog"
     },
     "connect": {
@@ -60,7 +60,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Join the discussion, report issues, or contribute via GitHub:",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Connect"
     },
     "demos/demo": {
@@ -71,7 +71,7 @@
       "url": "https://phiarchitect.github.io/palladio/demos/demo.html",
       "kicker": "phiarchitect • palladio",
       "description_source": "empty",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Demo"
     },
     "demos/index": {
@@ -83,7 +83,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Executable demonstration scripts in demos/:",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Demos"
     },
     "glossary": {
@@ -95,7 +95,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s primary proportional unit in Book I: one full lower column diameter divided into 60 minutes (distinct from Vignola’s half-diameter module M = R).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Glossary"
     },
     "index": {
@@ -107,9 +107,9 @@
       "kicker": "phiarchitect • palladio",
       "description": "Andrea Palladio (1508–1580) codified the entire architectural canon of the High Renaissance in I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570) — uniting exact classical column proportions (Book I), harmonic room…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
-      "image": "https://phiarchitect.github.io/palladio/_images/0001.g1.png",
-      "image_alt": "Andrea Palladio"
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
+      "image": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
+      "image_alt": "Andrea Palladio Medallion"
     },
     "log/26.341-000000/index": {
       "id": "log/26.341-000000/index",
@@ -120,7 +120,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Initialized phiarchitect.palladio (codex archetype) via clerk init: Andrea Palladio • I Quattro Libri dell’Architettura (Venice, 1570) • Digital Scriptorium Codex & 2D/3D Models.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Initialize palladio (codex)",
       "facets": {
         "author": "phi ARCHITECT",
@@ -143,7 +143,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Chronological development and research log for phiarchitect.palladio.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Log"
     },
     "modules/api/src/phiarchitect/palladio/__main__/index": {
@@ -155,7 +155,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Package entry point for python -m phiarchitect.palladio.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "src.phiarchitect.palladio.__main__"
     },
     "modules/api/src/phiarchitect/palladio/app/index": {
@@ -167,7 +167,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Command-line interface for phiarchitect.palladio.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "src.phiarchitect.palladio.app"
     },
     "modules/api/src/phiarchitect/palladio/assemble/index": {
@@ -179,7 +179,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Deterministic Digital Scriptorium assembler for Palladio’s Quattro Libri (1570).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "src.phiarchitect.palladio.assemble"
     },
     "modules/api/src/phiarchitect/palladio/index": {
@@ -191,7 +191,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Andrea Palladio — I Quattro Libri dell’Architettura (1570) Codex & 72-Component 3D Studio.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "src.phiarchitect.palladio"
     },
     "modules/api/src/phiarchitect/palladio/models/index": {
@@ -203,7 +203,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Executable 2D proportion models and 72-component watertight 3D studio for Andrea Palladio.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "src.phiarchitect.palladio.models"
     },
     "modules/api/src/phiarchitect/palladio/models/mesh_primitives/index": {
@@ -215,7 +215,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Watertight 2-manifold 3D primitives for Andrea Palladio Orders & Monuments (Z-up meters).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "src.phiarchitect.palladio.models.mesh_primitives"
     },
     "modules/api/src/phiarchitect/palladio/models/monuments_3d/index": {
@@ -227,7 +227,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Watertight 3D component models for Andrea Palladio’s Four Iconic Monuments (Books II–IV).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "src.phiarchitect.palladio.models.monuments_3d"
     },
     "modules/api/src/phiarchitect/palladio/models/orders_2d/index": {
@@ -239,7 +239,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Exact-rational 2D architectural models for Palladio I Quattro Libri Book I (1570).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "src.phiarchitect.palladio.models.orders_2d"
     },
     "modules/api/src/phiarchitect/palladio/models/orders_3d/index": {
@@ -251,7 +251,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Watertight 9-component 3D solid models for Andrea Palladio’s Five Classical Orders (Book I).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "src.phiarchitect.palladio.models.orders_3d"
     },
     "modules/api/src/phiarchitect/palladio/models/render_3d/index": {
@@ -263,7 +263,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Software Z-buffered 3D architectural studio renderer for Andrea Palladio (1570).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "src.phiarchitect.palladio.models.render_3d"
     },
     "modules/index": {
@@ -275,7 +275,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "API summary for phiarchitect.palladio:",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Modules"
     },
     "persons": {
@@ -287,7 +287,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Andrea Palladio (1508–1580) — Paduan-born stonemason and architect of Vicenza and Venice; author of I Quattro Libri dell’Architettura (Venice, 1570) and illustrator of Daniele Barbaro’s Vitruvius (1556/1567).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "People",
       "labels": [
         "persons",
@@ -303,7 +303,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Introduces the five classical orders (Tuscan, Doric, Ionic, Corinthian, Composite) and Palladio’s optical rule for tapering shafts smoothly above the lower third.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0005.g1.png",
       "image_alt": "Chapters XII–XIII — The Five Orders & Column Diminution",
       "media_style": "dark-plate",
@@ -323,7 +323,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XII–XIII — De i Cinque Ordini & Della Grossezza e Diminuzione delle Colonne. Regola dell’entasi e della rastremazione dal terzo inferiore verso il collarino.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0005.g1.png",
       "image_alt": "Book I, Ch. 13 — Tapered Column Diminution & Swelling (Entasis)",
       "facets": {
@@ -342,7 +342,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0005.g1.png",
       "image_alt": "Chapters XII–XIII — The Five Orders & Column Diminution — Critical Notes",
       "facets": {
@@ -361,7 +361,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Introduces the five classical orders (Tuscan, Doric, Ionic, Corinthian, Composite) and Palladio’s optical rule for tapering shafts smoothly above the lower third.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0005.g1.png",
       "image_alt": "Chapters XII–XIII — The Five Orders & Column Diminution — Summary",
       "facets": {
@@ -380,7 +380,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s plainest rusticated order: stout 7-diameter unfluted column, simple square 1-diameter plinth pedestal, wide timber-friendly intercolumniation, and quarter-column entablature.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0007.g1.png",
       "image_alt": "Chapter XIV — The Tuscan Order",
       "media_style": "dark-plate",
@@ -400,7 +400,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XIIII — Dell’Ordine Toscano. Origine toscana e proporzione generale di sette teste (7 D).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0007.g1.png",
       "image_alt": "Book I, Ch. 14 — Tuscan Colonnade Elevation & Plan",
       "facets": {
@@ -419,7 +419,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0007.g1.png",
       "image_alt": "Chapter XIV — The Tuscan Order — Critical Notes",
       "facets": {
@@ -438,7 +438,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s plainest rusticated order: stout 7-diameter unfluted column, simple square 1-diameter plinth pedestal, wide timber-friendly intercolumniation, and quarter-column entablature.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0007.g1.png",
       "image_alt": "Chapter XIV — The Tuscan Order — Summary",
       "facets": {
@@ -457,7 +457,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s Doric canon: 7½–8 diameter fluted shaft, optional Attic base, triglyph-and-metope frieze ornamented with bucrania and phiale paterae, and mutule cornice.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0013.g1.png",
       "image_alt": "Chapter XV — The Doric Order",
       "media_style": "dark-plate",
@@ -477,7 +477,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XV — Dell’Ordine Dorico. Proporzione della colonna dorica (7½–8 D) e impiego della base attica.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0013.g1.png",
       "image_alt": "Book I, Ch. 15 — Doric Colonnade Elevation",
       "facets": {
@@ -496,7 +496,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0013.g1.png",
       "image_alt": "Chapter XV — The Doric Order — Critical Notes",
       "facets": {
@@ -515,7 +515,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s Doric canon: 7½–8 diameter fluted shaft, optional Attic base, triglyph-and-metope frieze ornamented with bucrania and phiale paterae, and mutule cornice.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0013.g1.png",
       "image_alt": "Chapter XV — The Doric Order — Summary",
       "facets": {
@@ -534,7 +534,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s 9-diameter Ionic column, Attic base, celebrated 12-center cathetus volute spiral diagram, three-fascia architrave, pulvinated frieze, and modillion cornice.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0019.g1.png",
       "image_alt": "Chapter XVI — The Ionic Order & Twelve-Point Volute",
       "media_style": "dark-plate",
@@ -554,7 +554,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XVI — Dell’Ordine Ionico. Proporzione di nove moduli (9 D) e intercolunnio eustilo.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0019.g1.png",
       "image_alt": "Book I, Ch. 16 — Ionic Colonnade Elevation",
       "facets": {
@@ -573,7 +573,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0019.g1.png",
       "image_alt": "Chapter XVI — The Ionic Order & Twelve-Point Volute — Critical Notes",
       "facets": {
@@ -592,7 +592,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s 9-diameter Ionic column, Attic base, celebrated 12-center cathetus volute spiral diagram, three-fascia architrave, pulvinated frieze, and modillion cornice.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0019.g1.png",
       "image_alt": "Chapter XVI — The Ionic Order & Twelve-Point Volute — Summary",
       "facets": {
@@ -611,7 +611,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Slender 9½-diameter fluted Corinthian column crowned by a 1 1/6-diameter two-tier acanthus capital, concave abacus, and rich one-fifth-height modillion entablature.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0027.g1.png",
       "image_alt": "Chapter XVII — The Corinthian Order",
       "media_style": "dark-plate",
@@ -631,7 +631,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XVII — Dell’Ordine Corintio. Origine corinzia e proporzione di nove moduli e mezzo (9½ D).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0027.g1.png",
       "image_alt": "Book I, Ch. 17 — Corinthian Colonnade Elevation",
       "facets": {
@@ -650,7 +650,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0027.g1.png",
       "image_alt": "Chapter XVII — The Corinthian Order — Critical Notes",
       "facets": {
@@ -669,7 +669,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Slender 9½-diameter fluted Corinthian column crowned by a 1 1/6-diameter two-tier acanthus capital, concave abacus, and rich one-fifth-height modillion entablature.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0027.g1.png",
       "image_alt": "Chapter XVII — The Corinthian Order — Summary",
       "facets": {
@@ -688,7 +688,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Tallest 10-diameter Roman triumphant column combining Corinthian acanthus leaves with bold diagonal Ionic volutes over a one-third-height pedestal.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0033.g1.png",
       "image_alt": "Chapter XVIII — The Composite Order",
       "media_style": "dark-plate",
@@ -708,7 +708,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XVIII — Dell’Ordine Composito. Proporzione di dieci moduli (10 D) e piedistallo del terzo.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0033.g1.png",
       "image_alt": "Book I, Ch. 18 — Composite Colonnade Elevation",
       "facets": {
@@ -727,7 +727,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0033.g1.png",
       "image_alt": "Chapter XVIII — The Composite Order — Critical Notes",
       "facets": {
@@ -746,7 +746,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Tallest 10-diameter Roman triumphant column combining Corinthian acanthus leaves with bold diagonal Ionic volutes over a one-third-height pedestal.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0033.g1.png",
       "image_alt": "Chapter XVIII — The Composite Order — Summary",
       "facets": {
@@ -765,7 +765,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s celebrated theory of proportional space: seven ideal room shapes (circle, square, 1:sqrt(2), 3:4, 2:3, 3:5, 1:2), three vaulted ceiling height means (Arithmetic, Geometric, Harmonic), and six vault types.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0038.g1.png",
       "image_alt": "Chapters XXI–XXIV — Seven Ideal Room Shapes & Harmonic Ceiling Means",
       "media_style": "dark-plate",
@@ -785,7 +785,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XXII–XXIII — De’ Pavimenti & Dell’Altezza delle Stanze (p. 53). Costruzione geometrica e numerica della media aritmetica (6 × 12 → 9) e della media geometrica mediante semicerchio (4 × 9 → 6).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0038.g1.png",
       "image_alt": "Book I, Ch. 23 — Geometric Diagrams for Arithmetic & Geometric Ceiling Means",
       "facets": {
@@ -804,7 +804,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0038.g1.png",
       "image_alt": "Chapters XXI–XXIV — Seven Ideal Room Shapes & Harmonic Ceiling Means — Critical Notes",
       "facets": {
@@ -823,7 +823,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s celebrated theory of proportional space: seven ideal room shapes (circle, square, 1:sqrt(2), 3:4, 2:3, 3:5, 1:2), three vaulted ceiling height means (Arithmetic, Geometric, Harmonic), and six vault types.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0038.g1.png",
       "image_alt": "Chapters XXI–XXIV — Seven Ideal Room Shapes & Harmonic Ceiling Means — Summary",
       "facets": {
@@ -842,7 +842,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s spatial treatise on staircases — hollow-newel spiral stairs, oval helical wells, and monumental double-ramp ceremonial flights lit from above.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0040.g1.png",
       "image_alt": "Chapter XXVIII — Spiral, Oval & Ceremonial Staircases",
       "media_style": "dark-plate",
@@ -862,7 +862,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XXVIII — Piante di Scale a Lumaca Rotonde e Ovali (con colonna centrale e col vacuo nel mezzo).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0040.g1.png",
       "image_alt": "Book I, Ch. 28 — Circular & Oval Spiral Staircase Plans",
       "facets": {
@@ -881,7 +881,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0040.g1.png",
       "image_alt": "Chapter XXVIII — Spiral, Oval & Ceremonial Staircases — Critical Notes",
       "facets": {
@@ -900,7 +900,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s spatial treatise on staircases — hollow-newel spiral stairs, oval helical wells, and monumental double-ramp ceremonial flights lit from above.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0040.g1.png",
       "image_alt": "Chapter XXVIII — Spiral, Oval & Ceremonial Staircases — Summary",
       "facets": {
@@ -919,7 +919,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Tuscan, Doric, Ionic (with 12-point volute), Corinthian, and Composite orders in 60-minute diameter modules, seven ideal room shapes, three harmonic ceiling means, vaults, and spiral staircases.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0024.g1.png",
       "image_alt": "Book I — The Five Orders, Harmonic Rooms & Elements",
       "media_style": "dark-plate",
@@ -938,7 +938,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Book I codifies Palladio’s Five Classical Orders in 60-minute lower-diameter modules (Tuscan through Composite, including the 12-point Ionic volute), the seven ideal room proportions, the Arithmetic, Geometric, and Harmonic ceiling height…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0024.g1.png",
       "image_alt": "Book I — The Five Orders, Harmonic Rooms & Elements — Summary",
       "facets": {
@@ -956,7 +956,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Engraved Book II title page (1570) and Palladio’s domestic theory matching room sizes, symmetry, and axial alignment to the dignity of the household.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0042.g1.png",
       "image_alt": "Book II Frontispiece & Chapters I–II — Domestic Decorum & Room Distribution",
       "media_style": "dark-plate",
@@ -976,7 +976,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Il Secondo Libro dell’Architettura di Andrea Palladio (Frontespizio, Venezia, 1570).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0042.g1.png",
       "image_alt": "Book II Frontispiece — Il Secondo Libro dell'Architettura (Venice, 1570)",
       "facets": {
@@ -995,7 +995,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0042.g1.png",
       "image_alt": "Book II Frontispiece & Chapters I–II — Domestic Decorum & Room Distribution — Critical Notes",
       "facets": {
@@ -1014,7 +1014,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Engraved Book II title page (1570) and Palladio’s domestic theory matching room sizes, symmetry, and axial alignment to the dignity of the household.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0042.g1.png",
       "image_alt": "Book II Frontispiece & Chapters I–II — Domestic Decorum & Room Distribution — Summary",
       "facets": {
@@ -1033,7 +1033,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s civic urban palace facing Vicenza’s Piazza dell’Isola with continuous stacked Doric and Ionic open loggias.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0044.g1.png",
       "image_alt": "Chapter III — Palazzo Chiericati (Vicenza)",
       "media_style": "dark-plate",
@@ -1053,7 +1053,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palazzo Chiericati in Vicenza — Pianta e Prospetto Principale. Logge sovrapposte doriche e ioniche.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0044.g1.png",
       "image_alt": "Book II, Ch. 3 — Palazzo Chiericati (Vicenza) Plan & Portico Facade",
       "facets": {
@@ -1072,7 +1072,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0044.g1.png",
       "image_alt": "Chapter III — Palazzo Chiericati (Vicenza) — Critical Notes",
       "facets": {
@@ -1091,7 +1091,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s civic urban palace facing Vicenza’s Piazza dell’Isola with continuous stacked Doric and Ionic open loggias.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0044.g1.png",
       "image_alt": "Chapter III — Palazzo Chiericati (Vicenza) — Summary",
       "facets": {
@@ -1110,7 +1110,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s supreme centrally-planned suburban villa outside Vicenza: four identical hexastyle Ionic temple porticos embracing a 30-foot circular domed hall atop a gentle hill.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0046.g1.png",
       "image_alt": "Chapter III — Villa Almerico Capra (‘La Rotonda’, Vicenza)",
       "media_style": "dark-plate",
@@ -1130,7 +1130,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Tavola della Villa Almerico Capra (‘La Rotonda’, Libro II, p. 19). Pianta quotata in piedi vicentini (Sala P. 30, Logge P. 30 × 12, Stanze P. 26 × 15, Camerini P. 15 × 11) e prospetto-sezione.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0046.g1.png",
       "image_alt": "Book II, Ch. 3 — Villa Almerico Capra ('La Rotonda', Vicenza) Plan & Section-Elevation",
       "facets": {
@@ -1149,7 +1149,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0046.g1.png",
       "image_alt": "Chapter III — Villa Almerico Capra (‘La Rotonda’, Vicenza) — Critical Notes",
       "facets": {
@@ -1168,7 +1168,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s supreme centrally-planned suburban villa outside Vicenza: four identical hexastyle Ionic temple porticos embracing a 30-foot circular domed hall atop a gentle hill.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0046.g1.png",
       "image_alt": "Chapter III — Villa Almerico Capra (‘La Rotonda’, Vicenza) — Summary",
       "facets": {
@@ -1187,7 +1187,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Elevated Venetian river villas integrating classical temple pediments, cruciform vaulted central halls, and proportional room suites.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0048.g1.png",
       "image_alt": "Chapter XIV — Villa Foscari (‘La Malcontenta’) & Veneto Villas",
       "media_style": "dark-plate",
@@ -1207,7 +1207,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Villa Foscari alla Malcontenta — Pianta e Prospetto sul Brenta. Pronao ionico sopraelevato e sala cruciforme.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0048.g1.png",
       "image_alt": "Book II, Ch. 14 — Villa Foscari ('La Malcontenta') Plan & Elevation",
       "facets": {
@@ -1226,7 +1226,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0048.g1.png",
       "image_alt": "Chapter XIV — Villa Foscari (‘La Malcontenta’) & Veneto Villas — Critical Notes",
       "facets": {
@@ -1245,7 +1245,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Elevated Venetian river villas integrating classical temple pediments, cruciform vaulted central halls, and proportional room suites.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0048.g1.png",
       "image_alt": "Chapter XIV — Villa Foscari (‘La Malcontenta’) & Veneto Villas — Summary",
       "facets": {
@@ -1264,7 +1264,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s agricultural barchesse wing composition at Villa Emo and his two-story projecting double-loggia template at Villa Cornaro.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0050.g1.png",
       "image_alt": "Chapter XIV — Villa Emo (Fanzolo) & Villa Cornaro (Piombino Dese)",
       "media_style": "dark-plate",
@@ -1284,7 +1284,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Villa Emo a Fanzolo — Pianta e Alzato con lunghe barchesse porticate e colombaie.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0050.g1.png",
       "image_alt": "Book II, Ch. 14 — Villa Emo at Fanzolo Plan & Barchesse Elevation",
       "facets": {
@@ -1303,7 +1303,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0050.g1.png",
       "image_alt": "Chapter XIV — Villa Emo (Fanzolo) & Villa Cornaro (Piombino Dese) — Critical Notes",
       "facets": {
@@ -1322,7 +1322,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s agricultural barchesse wing composition at Villa Emo and his two-story projecting double-loggia template at Villa Cornaro.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0050.g1.png",
       "image_alt": "Chapter XIV — Villa Emo (Fanzolo) & Villa Cornaro (Piombino Dese) — Summary",
       "facets": {
@@ -1341,7 +1341,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Domestic symmetry and Palladio’s celebrated residential masterpieces: Palazzo Chiericati, Villa Almerico Capra (‘La Rotonda’), La Malcontenta, Villa Emo, and Villa Cornaro.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0046.g1.png",
       "image_alt": "Book II — Town Palaces & Veneto Villas",
       "media_style": "dark-plate",
@@ -1360,7 +1360,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Book II applies Book I’s harmonic proportions to civic town palaces (Palazzo Chiericati) and Veneto country villas — crowned by Villa Almerico Capra (‘La Rotonda’), Villa Malcontenta, Villa Emo, and Villa Cornaro.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0046.g1.png",
       "image_alt": "Book II — Town Palaces & Veneto Villas — Summary",
       "facets": {
@@ -1378,7 +1378,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Book III architectural frontispiece (1570) and Palladio’s preface on civic infrastructure: paved Roman roads, clear-span bridges, piazzas, and basilicas.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0052.g1.png",
       "image_alt": "Book III Frontispiece & Proemio — Streets, Bridges & Public Works",
       "media_style": "dark-plate",
@@ -1398,7 +1398,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Il Terzo Libro dell’Architettura di Andrea Palladio (Frontespizio, Venezia, 1570).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0052.g1.png",
       "image_alt": "Book III Frontispiece — Il Terzo Libro dell'Architettura (Venice, 1570)",
       "facets": {
@@ -1417,7 +1417,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0052.g1.png",
       "image_alt": "Book III Frontispiece & Proemio — Streets, Bridges & Public Works — Critical Notes",
       "facets": {
@@ -1436,7 +1436,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Book III architectural frontispiece (1570) and Palladio’s preface on civic infrastructure: paved Roman roads, clear-span bridges, piazzas, and basilicas.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0052.g1.png",
       "image_alt": "Book III Frontispiece & Proemio — Streets, Bridges & Public Works — Summary",
       "facets": {
@@ -1455,7 +1455,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "The birth of structural truss engineering in print: Palladio’s 100-foot clear-span wooden truss bridge over the rapid Cismone river, three truss variations, and the covered Bassano bridge.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0054.g1.png",
       "image_alt": "Chapters VII–IX — The Cismone & Bassano Engineered Wooden Truss Bridges",
       "media_style": "dark-plate",
@@ -1475,7 +1475,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. VII — Del Ponte del Cismone (Libro III, p. 15). Luce libera di 100 piedi divisa in sei parti eguali, colonnelli sospesi con arpici di ferro, braccia diagonali e pianta dell’impalcato.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0054.g1.png",
       "image_alt": "Book III, Ch. 7 — Ponte del Cismone 100-Foot Clear-Span Timber Truss Bridge",
       "facets": {
@@ -1494,7 +1494,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0054.g1.png",
       "image_alt": "Chapters VII–IX — The Cismone & Bassano Engineered Wooden Truss Bridges — Critical Notes",
       "facets": {
@@ -1513,7 +1513,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "The birth of structural truss engineering in print: Palladio’s 100-foot clear-span wooden truss bridge over the rapid Cismone river, three truss variations, and the covered Bassano bridge.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0054.g1.png",
       "image_alt": "Chapters VII–IX — The Cismone & Bassano Engineered Wooden Truss Bridges — Summary",
       "facets": {
@@ -1532,7 +1532,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s monumental three-arch stone bridge lined with colonnaded civic loggias and a central pedimented triumphal pavilion (his famed Venice Rialto design).",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0059.g1.png",
       "image_alt": "Chapter XIII — Palladio’s Monumental Stone Bridge Project (Rialto Ideal)",
       "media_style": "dark-plate",
@@ -1552,7 +1552,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XIII — Ponte di Pietra di Mia Invenzione (Metà Sinistra). Prospetto e pianta con logge, botteghe e frontone centrale.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0059.g1.png",
       "image_alt": "Book III, Ch. 13 — Palladio's Monumental Stone Bridge Project (Left Half)",
       "facets": {
@@ -1571,7 +1571,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0059.g1.png",
       "image_alt": "Chapter XIII — Palladio’s Monumental Stone Bridge Project (Rialto Ideal) — Critical Notes",
       "facets": {
@@ -1590,7 +1590,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s monumental three-arch stone bridge lined with colonnaded civic loggias and a central pedimented triumphal pavilion (his famed Venice Rialto design).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0059.g1.png",
       "image_alt": "Chapter XIII — Palladio’s Monumental Stone Bridge Project (Rialto Ideal) — Summary",
       "facets": {
@@ -1609,7 +1609,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s civic masterpiece wrapping Vicenza’s medieval Palazzo della Ragione in two stories of marble Serliana (Palladian Window) bays with pierced spandrel oculi.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0062.g1.png",
       "image_alt": "Chapter XX — The Basilica Palladiana in Vicenza & the Serliana Motif",
       "media_style": "dark-plate",
@@ -1629,7 +1629,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XX — Delle Basiliche de’ Nostri Tempi, e de’ Disegni di Quella di Vicenza (Libro III, p. 41). Confronto tra basiliche antiche e moderne; la Basilica di Vicenza in pietra viva.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0062.g1.png",
       "image_alt": "Book III, Ch. 20 — Basilica Palladiana (Vicenza) Full Plan & Elevation",
       "facets": {
@@ -1648,7 +1648,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0062.g1.png",
       "image_alt": "Chapter XX — The Basilica Palladiana in Vicenza & the Serliana Motif — Critical Notes",
       "facets": {
@@ -1667,7 +1667,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s civic masterpiece wrapping Vicenza’s medieval Palazzo della Ragione in two stories of marble Serliana (Palladian Window) bays with pierced spandrel oculi.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0062.g1.png",
       "image_alt": "Chapter XX — The Basilica Palladiana in Vicenza & the Serliana Motif — Summary",
       "facets": {
@@ -1686,7 +1686,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Civic infrastructure led by the 100-foot Cismone clear-span wooden truss bridge, Ponte di Bassano, Palladio’s stone bridge project, and Vicenza’s Basilica Palladiana Serliana.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0063.g1.png",
       "image_alt": "Book III — Streets, Engineered Truss Bridges & Basilica Palladiana",
       "media_style": "dark-plate",
@@ -1705,7 +1705,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Book III advances civil infrastructure: the first published engineered clear-span timber truss bridges (Ponte del Cismone and Bassano), Palladio’s monumental stone bridge project, and Vicenza’s Basilica Palladiana showcasing the elastic…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0063.g1.png",
       "image_alt": "Book III — Streets, Engineered Truss Bridges & Basilica Palladiana — Summary",
       "facets": {
@@ -1723,7 +1723,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Engraved Book IV frontispiece (1570) and Palladio’s preface to his measured archaeological corpus of Rome’s ancient temples.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0064.g1.png",
       "image_alt": "Book IV Frontispiece & Proemio — Ancient Roman Temples",
       "media_style": "dark-plate",
@@ -1743,7 +1743,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Il Quarto Libro dell’Architettura di Andrea Palladio (Frontespizio, Venezia, 1570).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0064.g1.png",
       "image_alt": "Book IV Frontispiece — Il Quarto Libro dell'Architettura (Venice, 1570)",
       "facets": {
@@ -1762,7 +1762,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0064.g1.png",
       "image_alt": "Book IV Frontispiece & Proemio — Ancient Roman Temples — Critical Notes",
       "facets": {
@@ -1781,7 +1781,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Engraved Book IV frontispiece (1570) and Palladio’s preface to his measured archaeological corpus of Rome’s ancient temples.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0064.g1.png",
       "image_alt": "Book IV Frontispiece & Proemio — Ancient Roman Temples — Summary",
       "facets": {
@@ -1800,7 +1800,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "The sole modern work placed by Palladio among the temples of antiquity: Bramante’s circular Doric martyrium on Rome’s Janiculum Hill (and Palladio’s tribute to Michelangelo, Sansovino, Serlio, and Vignola).",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0067.g1.png",
       "image_alt": "Chapter XVII — Donato Bramante’s Tempietto (San Pietro in Montorio, Rome)",
       "media_style": "dark-plate",
@@ -1820,7 +1820,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XVII — Del Tempio di Bramante (Libro IV, p. 64). Elogio di Bramante, Michelangelo, Sansovino, Serlio, Vasari e Iacopo Barozzio da Vignola; descrizione del Tempietto dorico in granito e travertino.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0067.g1.png",
       "image_alt": "Book IV, Ch. 17 — Bramante's Tempietto (San Pietro in Montorio) Circular Plan",
       "facets": {
@@ -1839,7 +1839,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0067.g1.png",
       "image_alt": "Chapter XVII — Donato Bramante’s Tempietto (San Pietro in Montorio, Rome) — Critical Notes",
       "facets": {
@@ -1858,7 +1858,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "The sole modern work placed by Palladio among the temples of antiquity: Bramante’s circular Doric martyrium on Rome’s Janiculum Hill (and Palladio’s tribute to Michelangelo, Sansovino, Serlio, and Vignola).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0067.g1.png",
       "image_alt": "Chapter XVII — Donato Bramante’s Tempietto (San Pietro in Montorio, Rome) — Summary",
       "facets": {
@@ -1877,7 +1877,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s monumental ten-plate archaeological survey of the Pantheon: Agrippa’s inscription, octastyle Corinthian portico, double-pediment avant-corps, spherical interior equality (height = diameter), 7-stepped exterior",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0071.g1.png",
       "image_alt": "Chapter XX — The Pantheon in Rome (‘La Rotonda’)",
       "media_style": "dark-plate",
@@ -1897,7 +1897,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XX — Del Pantheon hoggi detto La Ritonda (Libro IV, p. 73). Iscrizioni di Agrippa e Settimio Severo, uguaglianza tra altezza e diametro, sette cappelle interne e dieci tavole di rilievo.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0071.g1.png",
       "image_alt": "Book IV, Ch. 20 — The Pantheon (Rome) Circular Plan & Octastyle Portico",
       "facets": {
@@ -1916,7 +1916,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0071.g1.png",
       "image_alt": "Chapter XX — The Pantheon in Rome (‘La Rotonda’) — Critical Notes",
       "facets": {
@@ -1935,7 +1935,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s monumental ten-plate archaeological survey of the Pantheon: Agrippa’s inscription, octastyle Corinthian portico, double-pediment avant-corps, spherical interior equality (height = diameter), 7-stepped exterior dome, and open…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0071.g1.png",
       "image_alt": "Chapter XX — The Pantheon in Rome (‘La Rotonda’) — Summary",
       "facets": {
@@ -1954,7 +1954,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s survey of the circular Corinthian peripteral Temple of Vesta overlooking the Aniene gorge at Tivoli.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0078.g1.png",
       "image_alt": "Chapter XXIII — Circular Temple of Vesta at Tivoli",
       "media_style": "dark-plate",
@@ -1974,7 +1974,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XXIII — Del Tempio di Vesta a Tivoli. Descrizione del tempio circolare periptero.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0078.g1.png",
       "image_alt": "Book IV, Ch. 23 — Circular Temple of Vesta at Tivoli Elevation & Section",
       "facets": {
@@ -1993,7 +1993,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0078.g1.png",
       "image_alt": "Chapter XXIII — Circular Temple of Vesta at Tivoli — Critical Notes",
       "facets": {
@@ -2012,7 +2012,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s survey of the circular Corinthian peripteral Temple of Vesta overlooking the Aniene gorge at Tivoli.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0078.g1.png",
       "image_alt": "Chapter XXIII — Circular Temple of Vesta at Tivoli — Summary",
       "facets": {
@@ -2031,7 +2031,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s survey of Rome’s best-preserved hexastyle pseudoperipteral Corinthian temple at Nîmes (later Thomas Jefferson’s model for the Virginia State Capitol) and the 1570 Venetian colophon.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0079.g1.png",
       "image_alt": "Chapter XXVIII — Maison Carrée (Nîmes) & 1570 Venetian Colophon",
       "media_style": "dark-plate",
@@ -2051,7 +2051,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Cap. XXVIII — Prospetto del Tempio di Nîmes (Maison Carrée). Tempium esastilo corinzio pseudoperiptero su alto podio.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0079.g1.png",
       "image_alt": "Book IV, Ch. 28 — Maison Carrée at Nîmes Hexastyle Corinthian Elevation",
       "facets": {
@@ -2070,7 +2070,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0079.g1.png",
       "image_alt": "Chapter XXVIII — Maison Carrée (Nîmes) & 1570 Venetian Colophon — Critical Notes",
       "facets": {
@@ -2089,7 +2089,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s survey of Rome’s best-preserved hexastyle pseudoperipteral Corinthian temple at Nîmes (later Thomas Jefferson’s model for the Virginia State Capitol) and the 1570 Venetian colophon.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0079.g1.png",
       "image_alt": "Chapter XXVIII — Maison Carrée (Nîmes) & 1570 Venetian Colophon — Summary",
       "facets": {
@@ -2108,7 +2108,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Measured archaeological reconstructions of Rome’s Pantheon (10 plates), Bramante’s Tempietto, the circular Temple of Vesta at Tivoli, and Nîmes’s Maison Carrée.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0075.g1.png",
       "image_alt": "Book IV — Ancient Roman Temples & Bramante’s Tempietto",
       "media_style": "dark-plate",
@@ -2127,7 +2127,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Book IV preserves Palladio’s measured archaeological surveys of antiquity’s greatest temples — including The Pantheon (10 plates), Maison Carrée at Nîmes, Temple of Vesta at Tivoli, and Donato Bramante’s Tempietto — closing with the 1570…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0075.g1.png",
       "image_alt": "Book IV — Ancient Roman Temples & Bramante’s Tempietto — Summary",
       "facets": {
@@ -2145,7 +2145,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "1570 Venetian architectural frontispiece (Regina Virtus), dedication to Count Giacomo Angarano, and Book I preface on utility, durability, and beauty.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0001.g1.png",
       "image_alt": "Front Matter — Title Page, Dedication & Preface",
       "media_style": "dark-plate",
@@ -2164,7 +2164,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "1570 Venetian architectural frontispiece (Regina Virtus), dedication to Count Giacomo Angarano, and Palladio’s Book I preface grounding architecture in utility, durability, and beauty.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0001.g1.png",
       "image_alt": "Front Matter — Title Page, Dedication & Preface — Summary",
       "facets": {
@@ -2182,7 +2182,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Architectural title page printed in Venice by Dominico de’ Franceschi (1570), dedication to Count Giacomo Angarano, and Palladio’s Book I preface grounding architecture in Vitruvius’s triad of utility, durability, and be",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0001.g1.png",
       "image_alt": "Title Page, Dedication & Preface to the Readers",
       "media_style": "dark-plate",
@@ -2202,7 +2202,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "I QVATTRO LIBRI DELL’ARCHITETTVRA di Andrea Palladio. In Venetia, Appresso Dominico de’ Franceschi, 1570. (Frontespizio architettonico con l’insegna Regina Virtus.)",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0001.g1.png",
       "image_alt": "1570 Venetian Architectural Frontispiece (Dominico de' Franceschi, Venice)",
       "facets": {
@@ -2221,7 +2221,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Witness: Andrea Palladio, I Quattro Libri dell’Architettura (Venice: Dominico de’ Franceschi, 1570; Getty Research Institute copy qvattrolibridel00pall).",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0001.g1.png",
       "image_alt": "Title Page, Dedication & Preface to the Readers — Critical Notes",
       "facets": {
@@ -2240,7 +2240,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Architectural title page printed in Venice by Dominico de’ Franceschi (1570), dedication to Count Giacomo Angarano, and Palladio’s Book I preface grounding architecture in Vitruvius’s triad of utility, durability, and beauty.",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0001.g1.png",
       "image_alt": "Title Page, Dedication & Preface to the Readers — Summary",
       "facets": {
@@ -2261,7 +2261,7 @@
       "hero_kicker": "Classical Architectural Orders · Venice, 1570",
       "description": "Andrea Palladio’s complete four-book High Renaissance architectural canon (Venice, 1570) — 81 archival folios and 50 Venetian woodcuts spanning the Five Orders, Harmonic Rooms, La Rotonda, Cismone Truss Bridge, Basilica Palladiana, and…",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0001.g1.png",
       "image_alt": "The Four Books of Architecture",
       "media_style": "dark-plate",
@@ -2286,7 +2286,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Complete Digital Scriptorium overview of Andrea Palladio’s I Quattro Libri dell’Architettura (Venice, 1570) across 81 high-resolution folios and 50 inverted Venetian woodcut plates spanning Book I (Five Orders & Harmonic Rooms), Book II…",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_images/0001.g1.png",
       "image_alt": "The Four Books of Architecture — Summary",
       "facets": {
@@ -2304,7 +2304,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "The Four Books of Architecture",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [
         "sources"
@@ -2319,7 +2319,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "72 individually watertight 3D components across Palladio’s Five Classical Orders (Book I) and Four Iconic Monuments (La Rotonda, Basilica Palladiana, Cismone Truss Bridge, Pantheon), plus exact Book I harmonic room models.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_monuments_3d.png",
       "image_alt": "3D Architectural Studio & 2D Proportion Studies"
     },
@@ -2332,7 +2332,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s world-famous elastic tripartite Serliana bay uniting a central arched portal, coupled freestanding columns, flanking lintels, pierced circular spandrel oculi, and rooftop balustrade. Modeled across 7 individually watertight 3D…",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_3d_basilica_serliana.png",
       "image_alt": "Basilica Palladiana — Serliana Bay — 3D Component Study"
     },
@@ -2345,7 +2345,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "The first engineered clear-span timber truss bridge published in architectural history: twin tension tie-beams, king/queen hanger posts, diagonal struts, and sheltering Venetian roof. Modeled across 6 individually watertight 3D components…",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_3d_cismone_bridge.png",
       "image_alt": "Cismone Wooden Truss Bridge — 3D Component Study"
     },
@@ -2358,7 +2358,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Villa Almerico Capra (‘La Rotonda’), Basilica Palladiana Serliana Bay, Cismone Wooden Truss Bridge, and The Pantheon (with open oculus) modeled across 27 individually watertight 3D components.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_monuments_3d.png",
       "image_alt": "Books II–IV — Four Iconic Palladian Monuments in 3D"
     },
@@ -2371,7 +2371,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s supreme centrally-planned cubic villa uniting four identical hexastyle Ionic temple porticos and grand staircases around a circular domed rotunda. Modeled across 7 individually watertight 3D components (30,640 triangles) with…",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_3d_la_rotonda.png",
       "image_alt": "Villa Almerico Capra (‘La Rotonda’) — 3D Component Study"
     },
@@ -2384,7 +2384,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Palladio’s celebrated archaeological reconstruction of Hadrian’s Pantheon: 16-column octastyle Corinthian portico, double-pediment avant-corps, massive ringed rotunda drum, and 7-stepped dome crowned by an open circular oculus. Modeled…",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_3d_pantheon_rome.png",
       "image_alt": "The Pantheon, Rome (Palladio Survey) — 3D Component Study"
     },
@@ -2397,7 +2397,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Tallest 10 D Roman triumphant column uniting Corinthian acanthus bells with diagonal Ionic corner volutes and 1/3-height pedestal. Modeled across 9 individually watertight 3D components (2,848 triangles) with interactive WebGL2 explorer…",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_3d_composite.png",
       "image_alt": "Composite Order — 3D Component Study (Book I, Ch. 18)"
     },
@@ -2410,7 +2410,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "9 1/2 D column with 1 1/6 D two-tier acanthus capital, concave abacus, and rich 1/5-column modillion cornice. Modeled across 9 individually watertight 3D components (2,836 triangles) with interactive WebGL2 explorer and per-component OBJ…",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_3d_corinthian.png",
       "image_alt": "Corinthian Order — 3D Component Study (Book I, Ch. 17)"
     },
@@ -2423,7 +2423,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "8 D freestanding column with Attic base option, 20 sharp-arris flutes, triglyphs, bucrania/phiale metopes, and mutules. Modeled across 9 individually watertight 3D components (2,284 triangles) with interactive WebGL2 explorer and…",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_3d_doric.png",
       "image_alt": "Doric Order — 3D Component Study (Book I, Ch. 15)"
     },
@@ -2436,7 +2436,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "All five Book I classical orders (Tuscan, Doric, Ionic, Corinthian, Composite) in Palladio’s 60-minute diameter module — 45 individually watertight 3D components with live WebGL2 studio and per-component OBJ downloads.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_five_orders_3d.png",
       "image_alt": "Book I — Palladio’s Five Classical Orders in 3D"
     },
@@ -2449,7 +2449,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "9 D fluted shaft, Book I Ch. 16 cathetus-eye Ionic volute capital, pulvinated frieze, and 1/5-column modillion entablature. Modeled across 9 individually watertight 3D components (2,740 triangles) with interactive WebGL2 explorer and…",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_3d_ionic.png",
       "image_alt": "Ionic Order — 3D Component Study (Book I, Ch. 16)"
     },
@@ -2462,7 +2462,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Simplest rusticated order: plain 1 D cube pedestal, stout 7 D smooth shaft, 1/4-column entablature. Modeled across 9 individually watertight 3D components (884 triangles) with interactive WebGL2 explorer and per-component OBJ downloads.",
       "description_source": "meta",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image": "https://phiarchitect.github.io/palladio/_static/images/palladio_3d_tuscan.png",
       "image_alt": "Tuscan Order — 3D Component Study (Book I, Ch. 14)"
     },
@@ -2474,7 +2474,7 @@
       "url": "https://phiarchitect.github.io/palladio/todos/",
       "kicker": "phiarchitect • palladio",
       "description_source": "empty",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Todos"
     },
     "usage/index": {
@@ -2486,7 +2486,7 @@
       "kicker": "phiarchitect • palladio",
       "description": "Run the palladio command-line interface or verify the codex and 2D/3D models locally with uv on Python 3.13:",
       "description_source": "fallback",
-      "emblem": "https://phiarchitect.github.io/palladio/_static/logo.png",
+      "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Usage"
     }
   },
