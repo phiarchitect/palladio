@@ -1,0 +1,42 @@
+# Andrea Palladio (1570) — pantheon_rome Monument Materials
+newmtl crepidoma_podium
+Ka 0.190 0.180 0.163
+Kd 0.760 0.720 0.650
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl rotunda_drum
+Ka 0.207 0.195 0.175
+Kd 0.830 0.780 0.700
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl intermediate_block
+Ka 0.212 0.200 0.182
+Kd 0.850 0.800 0.730
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl octastyle_portico_shafts
+Ka 0.195 0.188 0.180
+Kd 0.780 0.750 0.720
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl octastyle_portico_capitals
+Ka 0.225 0.205 0.168
+Kd 0.900 0.820 0.670
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl portico_entablature_pediment
+Ka 0.220 0.210 0.190
+Kd 0.880 0.840 0.760
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl stepped_coffered_dome
+Ka 0.200 0.190 0.172
+Kd 0.800 0.760 0.690
+Ks 0.14 0.13 0.12
+Ns 32.0

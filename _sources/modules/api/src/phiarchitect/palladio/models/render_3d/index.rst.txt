@@ -1,0 +1,61 @@
+src.phiarchitect.palladio.models.render_3d
+==========================================
+
+.. py:module:: src.phiarchitect.palladio.models.render_3d
+
+.. autoapi-nested-parse::
+
+   Software Z-buffered 3D architectural studio renderer for Andrea Palladio (1570).
+
+   Renders 12 museum-grade studio PNG plates (warm Venetian travertine/Vicenza stone lighting,
+   directional key/fill/rim illumination, and sharp crease-edge ink lines) directly from all
+   72 watertight 3D components (5 Classical Orders × 9 parts + 4 Monuments × 6–7 parts).
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.render_3d.render_five_orders_lineup_png
+   src.phiarchitect.palladio.models.render_3d.render_capitals_compare_png
+   src.phiarchitect.palladio.models.render_3d.render_monuments_gallery_png
+   src.phiarchitect.palladio.models.render_3d.render_order_triptych_png
+   src.phiarchitect.palladio.models.render_3d.render_monument_sheet_png
+   src.phiarchitect.palladio.models.render_3d.render_all_3d_studio_plates
+
+
+Module Contents
+---------------
+
+.. py:function:: render_five_orders_lineup_png(out_path: pathlib.Path, diameter_mm: fractions.Fraction = Fraction(600)) -> pathlib.Path
+
+   Render Palladio's Five Orders side-by-side at equal diameter ``D = 600 mm``.
+
+
+.. py:function:: render_capitals_compare_png(out_path: pathlib.Path, diameter_mm: fractions.Fraction = Fraction(600)) -> pathlib.Path
+
+   Render side-by-side 3D close-ups of Palladio's 5 sculpted Capitals & Entablatures.
+
+
+.. py:function:: render_monuments_gallery_png(out_path: pathlib.Path) -> pathlib.Path
+
+   Render a 2×2 architectural showcase plate of all 4 Palladian Monuments in 3D.
+
+
+.. py:function:: render_order_triptych_png(order_slug: str, out_path: pathlib.Path, diameter_mm: fractions.Fraction = Fraction(600)) -> pathlib.Path
+
+   Render a 4-panel 3D study plate for one Palladian Classical Order.
+
+
+.. py:function:: render_monument_sheet_png(monument_slug: str, out_path: pathlib.Path) -> pathlib.Path
+
+   Render a 4-panel 3D study plate for one iconic Palladian Monument.
+
+
+.. py:function:: render_all_3d_studio_plates(img_dir: pathlib.Path, diameter_mm: fractions.Fraction = Fraction(600)) -> list[pathlib.Path]
+
+   Render all 12 studio 3D PNG plates covering Palladio's 5 Orders and 4 Monuments.
+
+

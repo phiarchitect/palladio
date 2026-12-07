@@ -1,0 +1,205 @@
+src.phiarchitect.palladio.models.orders_3d
+==========================================
+
+.. py:module:: src.phiarchitect.palladio.models.orders_3d
+
+.. autoapi-nested-parse::
+
+   Watertight 9-component 3D solid models for Andrea Palladio's Five Classical Orders (Book I).
+
+   Models all **5 Palladian Orders** (*Tuscan, Doric, Ionic, Corinthian, Composite* — Book I,
+   Ch. 14–18, using Palladio's full-diameter ``D = 60'`` module), each decomposed into **9
+   individually watertight 2-manifold architectural components** (**45 closed solids total**):
+
+   1. ``pedestal_base`` — Molded pedestal base plinth & torus/cyma
+   2. ``pedestal_dado`` — Pedestal die (plain cube for Tuscan; recessed panels for Doric–Composite)
+   3. ``pedestal_cornice`` — Molded pedestal cap cornice
+   4. ``column_base`` — Molded Attic/Tuscan/Corinthian column base
+   5. ``column_shaft`` — Tapered entasis shaft (smooth Tuscan, 20 sharp Doric, 24 Ionic/Corinthian)
+   6. ``column_capital`` — Sculpted order capital (Tuscan ovolo, Doric annulets, Palladio Book I
+      Ch. 16 Ionic volute, Corinthian 16 acanthus leaves & concave abacus, Composite diagonal volutes)
+   7. ``architrave`` — Order-authentic epistyle (3-fascia Ionic/Corinthian, Doric taenia/guttae)
+   8. ``frieze`` — Order frieze (Doric triglyphs & metope phiale medallions, pulvinated Ionic)
+   9. ``cornice`` — Projecting cornice (Doric mutules, Ionic dentils, Corinthian/Composite modillions)
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.orders_3d.ORDER_COMPONENT_ORDER
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D
+   src.phiarchitect.palladio.models.orders_3d.PalladioOrderMesh3D
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.orders_3d.verify_watertight
+   src.phiarchitect.palladio.models.orders_3d.build_palladio_order_components_3d
+   src.phiarchitect.palladio.models.orders_3d.build_palladio_order_mesh_3d
+   src.phiarchitect.palladio.models.orders_3d.export_order_mtl
+   src.phiarchitect.palladio.models.orders_3d.export_component_obj
+   src.phiarchitect.palladio.models.orders_3d.export_order_obj
+   src.phiarchitect.palladio.models.orders_3d.export_order_webgl_scene
+   src.phiarchitect.palladio.models.orders_3d.export_all_orders_webgl_scene
+   src.phiarchitect.palladio.models.orders_3d.export_order_ingetrazo_spec
+   src.phiarchitect.palladio.models.orders_3d.export_order_freecad_spec
+
+
+Module Contents
+---------------
+
+.. py:data:: ORDER_COMPONENT_ORDER
+   :type:  tuple[str, ...]
+   :value: ('pedestal_base', 'pedestal_dado', 'pedestal_cornice', 'column_base', 'column_shaft',...
+
+
+.. py:class:: PalladioComponentMesh3D
+
+   Single watertight 2-manifold 3D component inside a Palladian order or monument.
+
+
+   .. py:attribute:: subject_slug
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: italian_name
+      :type:  str
+
+
+   .. py:attribute:: book_ref
+      :type:  str
+
+
+   .. py:attribute:: ifc_class
+      :type:  str
+
+
+   .. py:attribute:: color_rgb
+      :type:  tuple[float, float, float]
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Vec3, ...]
+
+
+   .. py:attribute:: faces
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Tri, ...]
+
+
+   .. py:attribute:: z_start_m
+      :type:  float
+      :value: 0.0
+
+
+
+   .. py:attribute:: z_end_m
+      :type:  float
+      :value: 0.0
+
+
+
+.. py:class:: PalladioOrderMesh3D
+
+   Watertight 9-component 3D mesh of one Palladian Classical Order (meters).
+
+
+   .. py:attribute:: order_slug
+      :type:  str
+
+
+   .. py:attribute:: diameter_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Vec3, ...]
+
+
+   .. py:attribute:: faces
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Tri, ...]
+
+
+   .. py:attribute:: part_groups
+      :type:  dict[str, tuple[int, int]]
+
+
+   .. py:attribute:: components
+      :type:  tuple[PalladioComponentMesh3D, ...]
+
+
+.. py:function:: verify_watertight(mesh: PalladioOrderMesh3D | PalladioComponentMesh3D) -> tuple[int, int]
+
+   Verify strict 2-manifold watertightness (``(0, 0)`` = zero open or non-manifold edges).
+
+
+.. py:function:: build_palladio_order_components_3d(order_slug: str = 'ionic', *, diameter_mm: fractions.Fraction = Fraction(600)) -> tuple[PalladioComponentMesh3D, ...]
+
+   Build all 9 individually watertight 3D components of one Palladian Order (Book I).
+
+   :param order_slug: Key in :data:`PALLADIO_ORDERS`.
+   :param diameter_mm: Lower column diameter ``D = 60'`` in millimeters (default ``600 mm``).
+
+   :returns: Ordered tuple of 9 closed 2-manifold :class:`PalladioComponentMesh3D` solids.
+
+
+.. py:function:: build_palladio_order_mesh_3d(order_slug: str = 'ionic', *, diameter_mm: fractions.Fraction = Fraction(600)) -> PalladioOrderMesh3D
+
+   Assemble all 9 watertight components of one Palladian Order into one mesh.
+
+
+.. py:function:: export_order_mtl(order_slug: str = 'ionic') -> str
+
+   Generate Wavefront ``.mtl`` material library for all 9 Palladian order components.
+
+
+.. py:function:: export_component_obj(comp: PalladioComponentMesh3D) -> str
+
+   Serialize one :class:`PalladioComponentMesh3D` to standalone Wavefront ``.obj``.
+
+
+.. py:function:: export_order_obj(mesh: PalladioOrderMesh3D) -> str
+
+   Serialize a complete 9-component :class:`PalladioOrderMesh3D` to Wavefront ``.obj``.
+
+
+.. py:function:: export_order_webgl_scene(order_slug: str = 'ionic', *, diameter_mm: fractions.Fraction = Fraction(600)) -> dict[str, Any]
+
+   Export WebGL2 JSON scene for one 9-component Palladian Order.
+
+
+.. py:function:: export_all_orders_webgl_scene(*, diameter_mm: fractions.Fraction = Fraction(600)) -> dict[str, Any]
+
+   Export combined WebGL2 JSON lineup of all 5 Palladian Orders (45 components).
+
+
+.. py:function:: export_order_ingetrazo_spec(mesh: PalladioOrderMesh3D) -> dict[str, Any]
+
+   Export structured IngeTrazo BIM/IFC v2 descriptor for one Palladian Order.
+
+
+.. py:function:: export_order_freecad_spec(mesh: PalladioOrderMesh3D) -> dict[str, Any]
+
+   Export parametric FreeCAD ``phi-WORKS/maker`` specification for one Palladian Order.
+
+

@@ -1,0 +1,50 @@
+src.phiarchitect.palladio.assemble
+==================================
+
+.. py:module:: src.phiarchitect.palladio.assemble
+
+.. autoapi-nested-parse::
+
+   Deterministic Digital Scriptorium assembler for Palladio's *Quattro Libri* (1570).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.assemble.EDITION_SLUG
+   src.phiarchitect.palladio.assemble.BOOK_DOCSRC
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.assemble.assemble_edition
+   src.phiarchitect.palladio.assemble.main
+
+
+Module Contents
+---------------
+
+.. py:data:: EDITION_SLUG
+   :value: 'quattro_libri_1570'
+
+
+.. py:data:: BOOK_DOCSRC
+   :value: 'quattro_libri_1570'
+
+
+.. py:function:: assemble_edition(repo_root: str | pathlib.Path, *, write: bool = True, notes_only: bool = False) -> dict[str, Any]
+
+   Deterministically compile ``docsrc/quattro_libri_1570/`` from folio sources.
+
+
+.. py:function:: main(argv: list[str] | None = None) -> int
+
+   CLI entrypoint for Palladio Book Codex assembly.
+
+

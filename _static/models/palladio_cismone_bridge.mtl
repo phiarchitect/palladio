@@ -1,0 +1,36 @@
+# Andrea Palladio (1570) — cismone_bridge Monument Materials
+newmtl stone_abutments
+Ka 0.190 0.180 0.163
+Kd 0.760 0.720 0.650
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl deck_and_joists
+Ka 0.195 0.160 0.115
+Kd 0.780 0.640 0.460
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl bottom_chords
+Ka 0.180 0.138 0.090
+Kd 0.720 0.550 0.360
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl top_chords_rafters
+Ka 0.205 0.165 0.110
+Kd 0.820 0.660 0.440
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl king_queen_posts
+Ka 0.225 0.185 0.105
+Kd 0.900 0.740 0.420
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl covered_roof
+Ka 0.180 0.115 0.090
+Kd 0.720 0.460 0.360
+Ks 0.14 0.13 0.12
+Ns 32.0

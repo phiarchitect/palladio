@@ -1,0 +1,121 @@
+/* Print Styles */
+
+@media print {
+  @page {
+    size: auto;
+    margin: 1in;
+  }
+
+  html, body {
+    background: white;
+    color: black;
+    font-size: 12pt;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  /* Hide non-essential elements */
+  header,
+  footer,
+  .asides,
+  nav,
+  .btn,
+  .admonition-todo {
+    display: none !important;
+  }
+
+  /* Ensure main content is visible and takes full width */
+  main {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  article {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    border: none;
+  }
+
+  /* Improve readability for print */
+  a {
+    text-decoration: none;
+    color: black;
+  }
+
+  /* Show URL after links (optional, but good for print) */
+  a[href^="http"]:after {
+    content: " (" attr(href) ")";
+    font-size: 0.9em;
+  }
+
+  /* Ensure images don't overflow */
+  img {
+    max-width: 100% !important;
+    height: auto;
+  }
+
+  /* Avoid page breaks inside elements */
+  pre, blockquote {
+    page-break-inside: avoid;
+  }
+
+  h1, h2, h3 {
+    page-break-after: avoid;
+  }
+
+  /* Clean print rendering for right-margin loci, justifications, and marginalia */
+  .margin-toggle {
+    display: none !important;
+  }
+
+  .margin-locus {
+    position: static !important;
+    display: inline !important;
+    font-size: 8.5pt;
+    color: #555 !important;
+    margin-right: 0.4em;
+    transform: none !important;
+  }
+
+  .margin-note-wrap > .margin-note {
+    position: static !important;
+    display: inline !important;
+    font-size: 9pt;
+    font-style: italic;
+    color: #444 !important;
+    border: none !important;
+    padding: 0 !important;
+    transform: none !important;
+
+    &::before {
+      content: " [Margin: ";
+      font-style: normal;
+    }
+
+    &::after {
+      content: "]";
+      font-style: normal;
+    }
+  }
+
+  .margin-block-anchor {
+    height: auto !important;
+    margin: 0.5em 0 !important;
+
+    > .margin-note-block {
+      position: static !important;
+      width: auto !important;
+      font-size: 9pt;
+      color: #333 !important;
+      border-left: 1.5pt solid #888 !important;
+      padding: 0.2em 0.6em !important;
+      transform: none !important;
+    }
+  }
+}

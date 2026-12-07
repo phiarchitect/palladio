@@ -1,0 +1,209 @@
+src.phiarchitect.palladio.models.orders_2d
+==========================================
+
+.. py:module:: src.phiarchitect.palladio.models.orders_2d
+
+.. autoapi-nested-parse::
+
+   Exact-rational 2D architectural models for Palladio *I Quattro Libri* Book I (1570).
+
+   Encodes:
+
+   1. **Palladio's Five Classical Orders (Book I, Ch. 14–18)** in Palladio's canonical
+      **1-diameter = 60-minute** module (``D = 60'``), distinct from Vignola's half-diameter radius.
+   2. **Book I, Ch. 21 Seven Ideal Room Shapes** (Circular, ``1:1``, ``1:sqrt(2)``, ``3:4``,
+      ``2:3``, ``3:5``, ``1:2``) and **Book I, Ch. 23 Three Harmonic Ceiling Means** (Arithmetic,
+      Geometric, and Harmonic).
+   3. Static, theme-safe ``.euclid-graphic`` SVG diagrams (strict XML, zero ``<script>`` tags).
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.orders_2d.PALLADIO_ORDERS
+   src.phiarchitect.palladio.models.orders_2d.HARMONIC_ROOM_SHAPES
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.orders_2d.PalladioOrderSpec
+   src.phiarchitect.palladio.models.orders_2d.HarmonicRoomSpec
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.orders_2d.arithmetic_mean
+   src.phiarchitect.palladio.models.orders_2d.geometric_mean
+   src.phiarchitect.palladio.models.orders_2d.harmonic_mean
+   src.phiarchitect.palladio.models.orders_2d.render_five_orders_svg
+   src.phiarchitect.palladio.models.orders_2d.render_harmonic_rooms_svg
+
+
+Module Contents
+---------------
+
+.. py:class:: PalladioOrderSpec
+
+   Exact rational specification of a Palladian Order in lower column diameters ``D``.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: italian_title
+      :type:  str
+
+
+   .. py:attribute:: book_ref
+      :type:  str
+
+
+   .. py:attribute:: minutes_per_module
+      :type:  int
+
+
+   .. py:attribute:: pedestal_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_base_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_shaft_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_capital_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: architrave_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: frieze_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: cornice_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: upper_diameter_ratio
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: flutes
+      :type:  int
+
+
+   .. py:attribute:: notes
+      :type:  str
+
+
+   .. py:property:: column_d
+      :type: fractions.Fraction
+
+
+      Total column height (base + shaft + capital) in lower column diameters ``D``.
+
+
+   .. py:property:: entablature_d
+      :type: fractions.Fraction
+
+
+      Total entablature height (architrave + frieze + cornice) in diameters ``D``.
+
+
+   .. py:property:: total_d
+      :type: fractions.Fraction
+
+
+      Total height (pedestal + column + entablature) in lower column diameters ``D``.
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize exact rational ratios and decimal equivalents.
+
+
+
+.. py:data:: PALLADIO_ORDERS
+   :type:  dict[str, PalladioOrderSpec]
+
+.. py:class:: HarmonicRoomSpec
+
+   Palladio Book I, Ch. 21 ideal room shape paired with musical interval.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: italian_name
+      :type:  str
+
+
+   .. py:attribute:: width_ratio
+      :type:  float
+
+
+   .. py:attribute:: length_ratio
+      :type:  float
+
+
+   .. py:attribute:: ratio_label
+      :type:  str
+
+
+   .. py:attribute:: musical_interval
+      :type:  str
+
+
+.. py:data:: HARMONIC_ROOM_SHAPES
+   :type:  tuple[HarmonicRoomSpec, ...]
+
+.. py:function:: arithmetic_mean(a: fractions.Fraction, b: fractions.Fraction) -> fractions.Fraction
+
+   Palladio Book I Ch. 23 Arithmetic ceiling height mean ``(a + b) / 2``.
+
+
+.. py:function:: geometric_mean(a: float | fractions.Fraction, b: float | fractions.Fraction) -> float
+
+   Palladio Book I Ch. 23 Geometric ceiling height mean ``sqrt(a * b)``.
+
+
+.. py:function:: harmonic_mean(a: fractions.Fraction, b: fractions.Fraction) -> fractions.Fraction
+
+   Palladio Book I Ch. 23 Harmonic ceiling height mean ``2ab / (a + b)``.
+
+
+.. py:function:: render_five_orders_svg() -> str
+
+   Render Palladio's Book I Five Orders at equal diameter ``D = 60'`` (.euclid-graphic SVG).
+
+
+.. py:function:: render_harmonic_rooms_svg() -> str
+
+   Render Palladio Book I Ch. 21 Seven Ideal Room Shapes & Ch. 23 Harmonic Means SVG.
+
+

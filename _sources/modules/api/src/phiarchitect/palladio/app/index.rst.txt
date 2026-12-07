@@ -1,0 +1,39 @@
+src.phiarchitect.palladio.app
+=============================
+
+.. py:module:: src.phiarchitect.palladio.app
+
+.. autoapi-nested-parse::
+
+   Command-line interface for ``phiarchitect.palladio``.
+
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.app.build_parser
+   src.phiarchitect.palladio.app.run
+   src.phiarchitect.palladio.app.main
+
+
+Module Contents
+---------------
+
+.. py:function:: build_parser() -> argparse.ArgumentParser
+
+   Construct the ``palladio`` CLI argument parser.
+
+
+.. py:function:: run(argv: Sequence[str] | None = None) -> int
+
+   Execute the ``palladio`` CLI and return a POSIX exit status code.
+
+
+.. py:function:: main() -> None
+
+   Console script entry point.
+
+

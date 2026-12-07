@@ -1,0 +1,512 @@
+src.phiarchitect.palladio.models
+================================
+
+.. py:module:: src.phiarchitect.palladio.models
+
+.. autoapi-nested-parse::
+
+   Executable 2D proportion models and 72-component watertight 3D studio for Andrea Palladio.
+
+
+
+Submodules
+----------
+
+.. toctree::
+   :maxdepth: 1
+
+   /modules/api/src/phiarchitect/palladio/models/mesh_primitives/index
+   /modules/api/src/phiarchitect/palladio/models/monuments_3d/index
+   /modules/api/src/phiarchitect/palladio/models/orders_2d/index
+   /modules/api/src/phiarchitect/palladio/models/orders_3d/index
+   /modules/api/src/phiarchitect/palladio/models/render_3d/index
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.MONUMENT_CATALOG
+   src.phiarchitect.palladio.models.HARMONIC_ROOM_SHAPES
+   src.phiarchitect.palladio.models.PALLADIO_ORDERS
+   src.phiarchitect.palladio.models.ORDER_COMPONENT_ORDER
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.MonumentSpec
+   src.phiarchitect.palladio.models.PalladioMonumentMesh3D
+   src.phiarchitect.palladio.models.HarmonicRoomSpec
+   src.phiarchitect.palladio.models.PalladioOrderSpec
+   src.phiarchitect.palladio.models.PalladioComponentMesh3D
+   src.phiarchitect.palladio.models.PalladioOrderMesh3D
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.build_monument_components_3d
+   src.phiarchitect.palladio.models.build_monument_mesh_3d
+   src.phiarchitect.palladio.models.export_all_monuments_webgl_scene
+   src.phiarchitect.palladio.models.export_monument_freecad_spec
+   src.phiarchitect.palladio.models.export_monument_ingetrazo_spec
+   src.phiarchitect.palladio.models.export_monument_mtl
+   src.phiarchitect.palladio.models.export_monument_obj
+   src.phiarchitect.palladio.models.export_monument_webgl_scene
+   src.phiarchitect.palladio.models.arithmetic_mean
+   src.phiarchitect.palladio.models.geometric_mean
+   src.phiarchitect.palladio.models.harmonic_mean
+   src.phiarchitect.palladio.models.render_five_orders_svg
+   src.phiarchitect.palladio.models.render_harmonic_rooms_svg
+   src.phiarchitect.palladio.models.build_palladio_order_components_3d
+   src.phiarchitect.palladio.models.build_palladio_order_mesh_3d
+   src.phiarchitect.palladio.models.export_all_orders_webgl_scene
+   src.phiarchitect.palladio.models.export_component_obj
+   src.phiarchitect.palladio.models.export_order_freecad_spec
+   src.phiarchitect.palladio.models.export_order_ingetrazo_spec
+   src.phiarchitect.palladio.models.export_order_mtl
+   src.phiarchitect.palladio.models.export_order_obj
+   src.phiarchitect.palladio.models.export_order_webgl_scene
+   src.phiarchitect.palladio.models.verify_watertight
+   src.phiarchitect.palladio.models.render_all_3d_studio_plates
+   src.phiarchitect.palladio.models.render_capitals_compare_png
+   src.phiarchitect.palladio.models.render_five_orders_lineup_png
+   src.phiarchitect.palladio.models.render_monument_sheet_png
+   src.phiarchitect.palladio.models.render_monuments_gallery_png
+   src.phiarchitect.palladio.models.render_order_triptych_png
+
+
+Package Contents
+----------------
+
+.. py:data:: MONUMENT_CATALOG
+   :type:  dict[str, MonumentSpec]
+
+.. py:class:: MonumentSpec
+
+   Metadata for a canonical Palladian 3D architectural monument study.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: italian_title
+      :type:  str
+
+
+   .. py:attribute:: book_ref
+      :type:  str
+
+
+   .. py:attribute:: scale_label
+      :type:  str
+
+
+   .. py:attribute:: description
+      :type:  str
+
+
+.. py:class:: PalladioMonumentMesh3D
+
+   Watertight multi-component 3D assembly of one Palladian monument (meters).
+
+
+   .. py:attribute:: monument_slug
+      :type:  str
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Vec3, ...]
+
+
+   .. py:attribute:: faces
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Tri, ...]
+
+
+   .. py:attribute:: part_groups
+      :type:  dict[str, tuple[int, int]]
+
+
+   .. py:attribute:: components
+      :type:  tuple[src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D, ...]
+
+
+.. py:function:: build_monument_components_3d(monument_slug: str = 'la_rotonda') -> tuple[src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D, ...]
+
+   Build all individually watertight 3D components of a Palladian monument.
+
+
+.. py:function:: build_monument_mesh_3d(monument_slug: str = 'la_rotonda') -> PalladioMonumentMesh3D
+
+   Assemble all watertight components of one Palladian monument into one mesh.
+
+
+.. py:function:: export_all_monuments_webgl_scene() -> dict[str, Any]
+
+   Export a combined 2×2 WebGL2 architectural campus of all 4 Palladian monuments.
+
+
+.. py:function:: export_monument_freecad_spec(mesh: PalladioMonumentMesh3D) -> dict[str, Any]
+
+   Export parametric FreeCAD ``phi-WORKS/maker`` spec for one Palladian monument.
+
+
+.. py:function:: export_monument_ingetrazo_spec(mesh: PalladioMonumentMesh3D) -> dict[str, Any]
+
+   Export structured IngeTrazo BIM/IFC v1 descriptor for one Palladian monument.
+
+
+.. py:function:: export_monument_mtl(monument_slug: str = 'la_rotonda') -> str
+
+   Generate Wavefront ``.mtl`` material library for one Palladian monument.
+
+
+.. py:function:: export_monument_obj(mesh: PalladioMonumentMesh3D) -> str
+
+   Serialize a multi-component :class:`PalladioMonumentMesh3D` to Wavefront ``.obj``.
+
+
+.. py:function:: export_monument_webgl_scene(monument_slug: str = 'la_rotonda') -> dict[str, Any]
+
+   Export a zero-dependency WebGL2 JSON bundle for one Palladian monument.
+
+
+.. py:data:: HARMONIC_ROOM_SHAPES
+   :type:  tuple[HarmonicRoomSpec, ...]
+
+.. py:data:: PALLADIO_ORDERS
+   :type:  dict[str, PalladioOrderSpec]
+
+.. py:class:: HarmonicRoomSpec
+
+   Palladio Book I, Ch. 21 ideal room shape paired with musical interval.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: italian_name
+      :type:  str
+
+
+   .. py:attribute:: width_ratio
+      :type:  float
+
+
+   .. py:attribute:: length_ratio
+      :type:  float
+
+
+   .. py:attribute:: ratio_label
+      :type:  str
+
+
+   .. py:attribute:: musical_interval
+      :type:  str
+
+
+.. py:class:: PalladioOrderSpec
+
+   Exact rational specification of a Palladian Order in lower column diameters ``D``.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: italian_title
+      :type:  str
+
+
+   .. py:attribute:: book_ref
+      :type:  str
+
+
+   .. py:attribute:: minutes_per_module
+      :type:  int
+
+
+   .. py:attribute:: pedestal_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_base_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_shaft_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: column_capital_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: architrave_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: frieze_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: cornice_d
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: upper_diameter_ratio
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: flutes
+      :type:  int
+
+
+   .. py:attribute:: notes
+      :type:  str
+
+
+   .. py:property:: column_d
+      :type: fractions.Fraction
+
+
+      Total column height (base + shaft + capital) in lower column diameters ``D``.
+
+
+   .. py:property:: entablature_d
+      :type: fractions.Fraction
+
+
+      Total entablature height (architrave + frieze + cornice) in diameters ``D``.
+
+
+   .. py:property:: total_d
+      :type: fractions.Fraction
+
+
+      Total height (pedestal + column + entablature) in lower column diameters ``D``.
+
+
+   .. py:method:: to_dict() -> dict[str, Any]
+
+      Serialize exact rational ratios and decimal equivalents.
+
+
+
+.. py:function:: arithmetic_mean(a: fractions.Fraction, b: fractions.Fraction) -> fractions.Fraction
+
+   Palladio Book I Ch. 23 Arithmetic ceiling height mean ``(a + b) / 2``.
+
+
+.. py:function:: geometric_mean(a: float | fractions.Fraction, b: float | fractions.Fraction) -> float
+
+   Palladio Book I Ch. 23 Geometric ceiling height mean ``sqrt(a * b)``.
+
+
+.. py:function:: harmonic_mean(a: fractions.Fraction, b: fractions.Fraction) -> fractions.Fraction
+
+   Palladio Book I Ch. 23 Harmonic ceiling height mean ``2ab / (a + b)``.
+
+
+.. py:function:: render_five_orders_svg() -> str
+
+   Render Palladio's Book I Five Orders at equal diameter ``D = 60'`` (.euclid-graphic SVG).
+
+
+.. py:function:: render_harmonic_rooms_svg() -> str
+
+   Render Palladio Book I Ch. 21 Seven Ideal Room Shapes & Ch. 23 Harmonic Means SVG.
+
+
+.. py:data:: ORDER_COMPONENT_ORDER
+   :type:  tuple[str, ...]
+   :value: ('pedestal_base', 'pedestal_dado', 'pedestal_cornice', 'column_base', 'column_shaft',...
+
+
+.. py:class:: PalladioComponentMesh3D
+
+   Single watertight 2-manifold 3D component inside a Palladian order or monument.
+
+
+   .. py:attribute:: subject_slug
+      :type:  str
+
+
+   .. py:attribute:: name
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: italian_name
+      :type:  str
+
+
+   .. py:attribute:: book_ref
+      :type:  str
+
+
+   .. py:attribute:: ifc_class
+      :type:  str
+
+
+   .. py:attribute:: color_rgb
+      :type:  tuple[float, float, float]
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Vec3, ...]
+
+
+   .. py:attribute:: faces
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Tri, ...]
+
+
+   .. py:attribute:: z_start_m
+      :type:  float
+      :value: 0.0
+
+
+
+   .. py:attribute:: z_end_m
+      :type:  float
+      :value: 0.0
+
+
+
+.. py:class:: PalladioOrderMesh3D
+
+   Watertight 9-component 3D mesh of one Palladian Classical Order (meters).
+
+
+   .. py:attribute:: order_slug
+      :type:  str
+
+
+   .. py:attribute:: diameter_mm
+      :type:  fractions.Fraction
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Vec3, ...]
+
+
+   .. py:attribute:: faces
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Tri, ...]
+
+
+   .. py:attribute:: part_groups
+      :type:  dict[str, tuple[int, int]]
+
+
+   .. py:attribute:: components
+      :type:  tuple[PalladioComponentMesh3D, ...]
+
+
+.. py:function:: build_palladio_order_components_3d(order_slug: str = 'ionic', *, diameter_mm: fractions.Fraction = Fraction(600)) -> tuple[PalladioComponentMesh3D, ...]
+
+   Build all 9 individually watertight 3D components of one Palladian Order (Book I).
+
+   :param order_slug: Key in :data:`PALLADIO_ORDERS`.
+   :param diameter_mm: Lower column diameter ``D = 60'`` in millimeters (default ``600 mm``).
+
+   :returns: Ordered tuple of 9 closed 2-manifold :class:`PalladioComponentMesh3D` solids.
+
+
+.. py:function:: build_palladio_order_mesh_3d(order_slug: str = 'ionic', *, diameter_mm: fractions.Fraction = Fraction(600)) -> PalladioOrderMesh3D
+
+   Assemble all 9 watertight components of one Palladian Order into one mesh.
+
+
+.. py:function:: export_all_orders_webgl_scene(*, diameter_mm: fractions.Fraction = Fraction(600)) -> dict[str, Any]
+
+   Export combined WebGL2 JSON lineup of all 5 Palladian Orders (45 components).
+
+
+.. py:function:: export_component_obj(comp: PalladioComponentMesh3D) -> str
+
+   Serialize one :class:`PalladioComponentMesh3D` to standalone Wavefront ``.obj``.
+
+
+.. py:function:: export_order_freecad_spec(mesh: PalladioOrderMesh3D) -> dict[str, Any]
+
+   Export parametric FreeCAD ``phi-WORKS/maker`` specification for one Palladian Order.
+
+
+.. py:function:: export_order_ingetrazo_spec(mesh: PalladioOrderMesh3D) -> dict[str, Any]
+
+   Export structured IngeTrazo BIM/IFC v2 descriptor for one Palladian Order.
+
+
+.. py:function:: export_order_mtl(order_slug: str = 'ionic') -> str
+
+   Generate Wavefront ``.mtl`` material library for all 9 Palladian order components.
+
+
+.. py:function:: export_order_obj(mesh: PalladioOrderMesh3D) -> str
+
+   Serialize a complete 9-component :class:`PalladioOrderMesh3D` to Wavefront ``.obj``.
+
+
+.. py:function:: export_order_webgl_scene(order_slug: str = 'ionic', *, diameter_mm: fractions.Fraction = Fraction(600)) -> dict[str, Any]
+
+   Export WebGL2 JSON scene for one 9-component Palladian Order.
+
+
+.. py:function:: verify_watertight(mesh: PalladioOrderMesh3D | PalladioComponentMesh3D) -> tuple[int, int]
+
+   Verify strict 2-manifold watertightness (``(0, 0)`` = zero open or non-manifold edges).
+
+
+.. py:function:: render_all_3d_studio_plates(img_dir: pathlib.Path, diameter_mm: fractions.Fraction = Fraction(600)) -> list[pathlib.Path]
+
+   Render all 12 studio 3D PNG plates covering Palladio's 5 Orders and 4 Monuments.
+
+
+.. py:function:: render_capitals_compare_png(out_path: pathlib.Path, diameter_mm: fractions.Fraction = Fraction(600)) -> pathlib.Path
+
+   Render side-by-side 3D close-ups of Palladio's 5 sculpted Capitals & Entablatures.
+
+
+.. py:function:: render_five_orders_lineup_png(out_path: pathlib.Path, diameter_mm: fractions.Fraction = Fraction(600)) -> pathlib.Path
+
+   Render Palladio's Five Orders side-by-side at equal diameter ``D = 600 mm``.
+
+
+.. py:function:: render_monument_sheet_png(monument_slug: str, out_path: pathlib.Path) -> pathlib.Path
+
+   Render a 4-panel 3D study plate for one iconic Palladian Monument.
+
+
+.. py:function:: render_monuments_gallery_png(out_path: pathlib.Path) -> pathlib.Path
+
+   Render a 2×2 architectural showcase plate of all 4 Palladian Monuments in 3D.
+
+
+.. py:function:: render_order_triptych_png(order_slug: str, out_path: pathlib.Path, diameter_mm: fractions.Fraction = Fraction(600)) -> pathlib.Path
+
+   Render a 4-panel 3D study plate for one Palladian Classical Order.
+
+

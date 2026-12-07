@@ -1,0 +1,871 @@
+
+
+<!DOCTYPE html>
+<html lang="en" data-content_root="../../../../../../">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>src.phiarchitect.palladio.models — Andrea Palladio • PHIARCHITECT</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link rel="canonical" href="https://phiarchitect.github.io/palladio/modules/api/src/phiarchitect/palladio/models/" />
+  <meta name="description" content="Executable 2D proportion models and 72-component watertight 3D studio for Andrea Palladio." />
+  <meta property="og:site_name" content="PHIARCHITECT" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="src.phiarchitect.palladio.models — Andrea Palladio • PHIARCHITECT" />
+  <meta property="og:description" content="Executable 2D proportion models and 72-component watertight 3D studio for Andrea Palladio." />
+  <meta property="og:url" content="https://phiarchitect.github.io/palladio/modules/api/src/phiarchitect/palladio/models/" />
+  <meta property="og:image" content="https://phiarchitect.github.io/palladio/_static/logo.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta property="og:image:alt" content="Andrea Palladio — PHIARCHITECT" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="src.phiarchitect.palladio.models — Andrea Palladio • PHIARCHITECT" />
+  <meta name="twitter:description" content="Executable 2D proportion models and 72-component watertight 3D studio for Andrea Palladio." />
+  <meta name="twitter:image" content="https://phiarchitect.github.io/palladio/_static/logo.png" />
+  <meta name="twitter:image:alt" content="Andrea Palladio — PHIARCHITECT" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&family=Fira+Sans+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/pygments.css?v=ea5fcf70" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/styles.css?v=b4642a73" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/graphviz.css?v=4ae1632d" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/geometor-svg.css?v=3b7c6bb1" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/custom.css?v=0159f5f3" />
+  <link rel="stylesheet" type="text/css" href="../../../../../../_static/css/palladio-3d.css?v=084af19f" />
+  <link rel="stylesheet" href="../../../../../../_static/css/print.css" type="text/css" media="print" />
+  <link rel="icon" href="../../../../../../_static/favicon.ico" />
+</head>
+
+<body class="book-theme-classical-serif">
+  <header>
+    <div class="logo">
+      <a href="../../../../../../index.html" title="Home">
+        <img src="../../../../../../_static/logo.png" class="logo" alt="PHIARCHITECT palladio"/>
+        <div class="org-repo">
+          <span class="org">PHIARCHITECT</span>
+          <span class="sep" aria-hidden="true">&bull;</span>
+          <span class="repo">palladio</span>
+        </div>
+      </a>
+    </div>
+    <nav aria-label="Header">
+      <input type="checkbox" id="nav-Header-toggle" >
+      <label for="nav-Header-toggle" >Header</label>
+      <ul>
+        <li>
+          <a href="../../../../../../quattro_libri_1570/index.html"  >Four Books</a>
+        </li>
+        <li>
+          <a href="../../../../../../studies/index.html"  >Studies</a>
+        </li>
+        <li>
+          <a href="../../../../../../sources/index.html"  >Sources</a>
+        </li>
+        <li>
+          <a href="../../../../../../persons.html"  >People</a>
+        </li>
+        <li>
+          <a href="../../../../../../bibliography.html"  >Bibliography</a>
+        </li>
+        <li>
+          <a href="../../../../../../glossary.html"  >Glossary</a>
+        </li>
+        <li>
+          <a href="../../../../../../about/index.html"  >About</a>
+        </li>
+        <li>
+          <a href="../../../../../../log/index.html"  >Log</a>
+        </li>
+      </ul>
+    </nav>
+    <div class="motto"></div>
+  </header>
+  <main class="book-main">
+    <article class="book-layout book-reading-pane">
+      <header class="book-header">
+        <div class="book-header-bar">
+          <nav class="book-breadcrumbs" aria-label="Breadcrumb">
+            <a class="book-section-home-link" href="../../../../../index.html">Modules</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <a class="book-crumb-link" href="../index.html">src.phiarchitect.palladio</a>
+            <span class="book-crumb-sep" aria-hidden="true">/</span>
+            <span class="book-crumb-current" aria-current="page">src.phiarchitect.palladio.models</span>
+          </nav>
+        </div>
+      </header>
+      <div class="content body book-content" role="main">
+        <section class="level-1" id="module-src.phiarchitect.palladio.models">
+        <span id="src-phiarchitect-palladio-models"></span><h1>src.phiarchitect.palladio.models<a class="headerlink" href="#module-src.phiarchitect.palladio.models" title="Link to this heading">¶</a></h1>
+        <p>Executable 2D proportion models and 72-component watertight 3D studio for Andrea Palladio.</p>
+        <section class="level-2" id="submodules">
+        <h2>Submodules<a class="headerlink" href="#submodules" title="Link to this heading">¶</a></h2>
+        <div class="toctree-wrapper compound">
+        <ul>
+        <li class="toctree-l1"><a class="reference internal" href="mesh_primitives/index.html">src.phiarchitect.palladio.models.mesh_primitives</a></li>
+        <li class="toctree-l1"><a class="reference internal" href="monuments_3d/index.html">src.phiarchitect.palladio.models.monuments_3d</a></li>
+        <li class="toctree-l1"><a class="reference internal" href="orders_2d/index.html">src.phiarchitect.palladio.models.orders_2d</a></li>
+        <li class="toctree-l1"><a class="reference internal" href="orders_3d/index.html">src.phiarchitect.palladio.models.orders_3d</a></li>
+        <li class="toctree-l1"><a class="reference internal" href="render_3d/index.html">src.phiarchitect.palladio.models.render_3d</a></li>
+        </ul>
+        </div>
+        </section>
+        <section class="level-2" id="attributes">
+        <h2>Attributes<a class="headerlink" href="#attributes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.MONUMENT_CATALOG" title="src.phiarchitect.palladio.models.MONUMENT_CATALOG"><code class="xref py py-obj docutils literal notranslate"><span class="pre">MONUMENT_CATALOG</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.HARMONIC_ROOM_SHAPES" title="src.phiarchitect.palladio.models.HARMONIC_ROOM_SHAPES"><code class="xref py py-obj docutils literal notranslate"><span class="pre">HARMONIC_ROOM_SHAPES</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.PALLADIO_ORDERS" title="src.phiarchitect.palladio.models.PALLADIO_ORDERS"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PALLADIO_ORDERS</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.ORDER_COMPONENT_ORDER" title="src.phiarchitect.palladio.models.ORDER_COMPONENT_ORDER"><code class="xref py py-obj docutils literal notranslate"><span class="pre">ORDER_COMPONENT_ORDER</span></code></a></p></td>
+        <td><p></p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="classes">
+        <h2>Classes<a class="headerlink" href="#classes" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.MonumentSpec" title="src.phiarchitect.palladio.models.MonumentSpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">MonumentSpec</span></code></a></p></td>
+        <td><p>Metadata for a canonical Palladian 3D architectural monument study.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D" title="src.phiarchitect.palladio.models.PalladioMonumentMesh3D"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PalladioMonumentMesh3D</span></code></a></p></td>
+        <td><p>Watertight multi-component 3D assembly of one Palladian monument (meters).</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.HarmonicRoomSpec" title="src.phiarchitect.palladio.models.HarmonicRoomSpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">HarmonicRoomSpec</span></code></a></p></td>
+        <td><p>Palladio Book I, Ch. 21 ideal room shape paired with musical interval.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioOrderSpec" title="src.phiarchitect.palladio.models.PalladioOrderSpec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PalladioOrderSpec</span></code></a></p></td>
+        <td><p>Exact rational specification of a Palladian Order in lower column diameters <code class="docutils literal notranslate"><span class="pre">D</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D" title="src.phiarchitect.palladio.models.PalladioComponentMesh3D"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PalladioComponentMesh3D</span></code></a></p></td>
+        <td><p>Single watertight 2-manifold 3D component inside a Palladian order or monument.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D" title="src.phiarchitect.palladio.models.PalladioOrderMesh3D"><code class="xref py py-obj docutils literal notranslate"><span class="pre">PalladioOrderMesh3D</span></code></a></p></td>
+        <td><p>Watertight 9-component 3D mesh of one Palladian Classical Order (meters).</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="functions">
+        <h2>Functions<a class="headerlink" href="#functions" title="Link to this heading">¶</a></h2>
+        <table class="autosummary longtable docutils align-default">
+        <tbody>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.build_monument_components_3d" title="src.phiarchitect.palladio.models.build_monument_components_3d"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_monument_components_3d</span></code></a>([monument_slug]) → tuple[src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D, ...]</p></td>
+        <td><p>Build all individually watertight 3D components of a Palladian monument.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.build_monument_mesh_3d" title="src.phiarchitect.palladio.models.build_monument_mesh_3d"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_monument_mesh_3d</span></code></a>([monument_slug]) → PalladioMonumentMesh3D</p></td>
+        <td><p>Assemble all watertight components of one Palladian monument into one mesh.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_all_monuments_webgl_scene" title="src.phiarchitect.palladio.models.export_all_monuments_webgl_scene"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_all_monuments_webgl_scene</span></code></a>() → dict[str, Any]</p></td>
+        <td><p>Export a combined 2×2 WebGL2 architectural campus of all 4 Palladian monuments.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_monument_freecad_spec" title="src.phiarchitect.palladio.models.export_monument_freecad_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_monument_freecad_spec</span></code></a>(mesh) → dict[str, Any]</p></td>
+        <td><p>Export parametric FreeCAD <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code> spec for one Palladian monument.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_monument_ingetrazo_spec" title="src.phiarchitect.palladio.models.export_monument_ingetrazo_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_monument_ingetrazo_spec</span></code></a>(mesh) → dict[str, Any]</p></td>
+        <td><p>Export structured IngeTrazo BIM/IFC v1 descriptor for one Palladian monument.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_monument_mtl" title="src.phiarchitect.palladio.models.export_monument_mtl"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_monument_mtl</span></code></a>([monument_slug]) → str</p></td>
+        <td><p>Generate Wavefront <code class="docutils literal notranslate"><span class="pre">.mtl</span></code> material library for one Palladian monument.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_monument_obj" title="src.phiarchitect.palladio.models.export_monument_obj"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_monument_obj</span></code></a>(mesh) → str</p></td>
+        <td><p>Serialize a multi-component <a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D" title="src.phiarchitect.palladio.models.PalladioMonumentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">PalladioMonumentMesh3D</span></code></a> to Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_monument_webgl_scene" title="src.phiarchitect.palladio.models.export_monument_webgl_scene"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_monument_webgl_scene</span></code></a>([monument_slug]) → dict[str, Any]</p></td>
+        <td><p>Export a zero-dependency WebGL2 JSON bundle for one Palladian monument.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.arithmetic_mean" title="src.phiarchitect.palladio.models.arithmetic_mean"><code class="xref py py-obj docutils literal notranslate"><span class="pre">arithmetic_mean</span></code></a>(a, b) → fractions.Fraction</p></td>
+        <td><p>Palladio Book I Ch. 23 Arithmetic ceiling height mean <code class="docutils literal notranslate"><span class="pre">(a</span> <span class="pre">+</span> <span class="pre">b)</span> <span class="pre">/</span> <span class="pre">2</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.geometric_mean" title="src.phiarchitect.palladio.models.geometric_mean"><code class="xref py py-obj docutils literal notranslate"><span class="pre">geometric_mean</span></code></a>(a, b) → float</p></td>
+        <td><p>Palladio Book I Ch. 23 Geometric ceiling height mean <code class="docutils literal notranslate"><span class="pre">sqrt(a</span> <span class="pre">*</span> <span class="pre">b)</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.harmonic_mean" title="src.phiarchitect.palladio.models.harmonic_mean"><code class="xref py py-obj docutils literal notranslate"><span class="pre">harmonic_mean</span></code></a>(a, b) → fractions.Fraction</p></td>
+        <td><p>Palladio Book I Ch. 23 Harmonic ceiling height mean <code class="docutils literal notranslate"><span class="pre">2ab</span> <span class="pre">/</span> <span class="pre">(a</span> <span class="pre">+</span> <span class="pre">b)</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.render_five_orders_svg" title="src.phiarchitect.palladio.models.render_five_orders_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_five_orders_svg</span></code></a>() → str</p></td>
+        <td><p>Render Palladio's Book I Five Orders at equal diameter <code class="docutils literal notranslate"><span class="pre">D</span> <span class="pre">=</span> <span class="pre">60'</span></code> (.euclid-graphic SVG).</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.render_harmonic_rooms_svg" title="src.phiarchitect.palladio.models.render_harmonic_rooms_svg"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_harmonic_rooms_svg</span></code></a>() → str</p></td>
+        <td><p>Render Palladio Book I Ch. 21 Seven Ideal Room Shapes &amp; Ch. 23 Harmonic Means SVG.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.build_palladio_order_components_3d" title="src.phiarchitect.palladio.models.build_palladio_order_components_3d"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_palladio_order_components_3d</span></code></a>([order_slug, ...]) → tuple[PalladioComponentMesh3D, ...]</p></td>
+        <td><p>Build all 9 individually watertight 3D components of one Palladian Order (Book I).</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.build_palladio_order_mesh_3d" title="src.phiarchitect.palladio.models.build_palladio_order_mesh_3d"><code class="xref py py-obj docutils literal notranslate"><span class="pre">build_palladio_order_mesh_3d</span></code></a>([order_slug, diameter_mm]) → PalladioOrderMesh3D</p></td>
+        <td><p>Assemble all 9 watertight components of one Palladian Order into one mesh.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_all_orders_webgl_scene" title="src.phiarchitect.palladio.models.export_all_orders_webgl_scene"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_all_orders_webgl_scene</span></code></a>(*[, diameter_mm]) → dict[str, Any]</p></td>
+        <td><p>Export combined WebGL2 JSON lineup of all 5 Palladian Orders (45 components).</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_component_obj" title="src.phiarchitect.palladio.models.export_component_obj"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_component_obj</span></code></a>(comp) → str</p></td>
+        <td><p>Serialize one <a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D" title="src.phiarchitect.palladio.models.PalladioComponentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">PalladioComponentMesh3D</span></code></a> to standalone Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_order_freecad_spec" title="src.phiarchitect.palladio.models.export_order_freecad_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_order_freecad_spec</span></code></a>(mesh) → dict[str, Any]</p></td>
+        <td><p>Export parametric FreeCAD <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code> specification for one Palladian Order.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_order_ingetrazo_spec" title="src.phiarchitect.palladio.models.export_order_ingetrazo_spec"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_order_ingetrazo_spec</span></code></a>(mesh) → dict[str, Any]</p></td>
+        <td><p>Export structured IngeTrazo BIM/IFC v2 descriptor for one Palladian Order.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_order_mtl" title="src.phiarchitect.palladio.models.export_order_mtl"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_order_mtl</span></code></a>([order_slug]) → str</p></td>
+        <td><p>Generate Wavefront <code class="docutils literal notranslate"><span class="pre">.mtl</span></code> material library for all 9 Palladian order components.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_order_obj" title="src.phiarchitect.palladio.models.export_order_obj"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_order_obj</span></code></a>(mesh) → str</p></td>
+        <td><p>Serialize a complete 9-component <a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D" title="src.phiarchitect.palladio.models.PalladioOrderMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">PalladioOrderMesh3D</span></code></a> to Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code>.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.export_order_webgl_scene" title="src.phiarchitect.palladio.models.export_order_webgl_scene"><code class="xref py py-obj docutils literal notranslate"><span class="pre">export_order_webgl_scene</span></code></a>([order_slug, diameter_mm]) → dict[str, Any]</p></td>
+        <td><p>Export WebGL2 JSON scene for one 9-component Palladian Order.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.verify_watertight" title="src.phiarchitect.palladio.models.verify_watertight"><code class="xref py py-obj docutils literal notranslate"><span class="pre">verify_watertight</span></code></a>(mesh) → tuple[int, int]</p></td>
+        <td><p>Verify strict 2-manifold watertightness (<code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">0)</span></code> = zero open or non-manifold edges).</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.render_all_3d_studio_plates" title="src.phiarchitect.palladio.models.render_all_3d_studio_plates"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_all_3d_studio_plates</span></code></a>(img_dir[, diameter_mm]) → list[pathlib.Path]</p></td>
+        <td><p>Render all 12 studio 3D PNG plates covering Palladio's 5 Orders and 4 Monuments.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.render_capitals_compare_png" title="src.phiarchitect.palladio.models.render_capitals_compare_png"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_capitals_compare_png</span></code></a>(out_path[, diameter_mm]) → pathlib.Path</p></td>
+        <td><p>Render side-by-side 3D close-ups of Palladio's 5 sculpted Capitals &amp; Entablatures.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.render_five_orders_lineup_png" title="src.phiarchitect.palladio.models.render_five_orders_lineup_png"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_five_orders_lineup_png</span></code></a>(out_path[, diameter_mm]) → pathlib.Path</p></td>
+        <td><p>Render Palladio's Five Orders side-by-side at equal diameter <code class="docutils literal notranslate"><span class="pre">D</span> <span class="pre">=</span> <span class="pre">600</span> <span class="pre">mm</span></code>.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.render_monument_sheet_png" title="src.phiarchitect.palladio.models.render_monument_sheet_png"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_monument_sheet_png</span></code></a>(monument_slug, out_path) → pathlib.Path</p></td>
+        <td><p>Render a 4-panel 3D study plate for one iconic Palladian Monument.</p></td>
+        </tr>
+        <tr class="row-even"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.render_monuments_gallery_png" title="src.phiarchitect.palladio.models.render_monuments_gallery_png"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_monuments_gallery_png</span></code></a>(out_path) → pathlib.Path</p></td>
+        <td><p>Render a 2×2 architectural showcase plate of all 4 Palladian Monuments in 3D.</p></td>
+        </tr>
+        <tr class="row-odd"><td><p><a class="reference internal" href="#src.phiarchitect.palladio.models.render_order_triptych_png" title="src.phiarchitect.palladio.models.render_order_triptych_png"><code class="xref py py-obj docutils literal notranslate"><span class="pre">render_order_triptych_png</span></code></a>(order_slug, out_path[, ...]) → pathlib.Path</p></td>
+        <td><p>Render a 4-panel 3D study plate for one Palladian Classical Order.</p></td>
+        </tr>
+        </tbody>
+        </table>
+        </section>
+        <section class="level-2" id="package-contents">
+        <h2>Package Contents<a class="headerlink" href="#package-contents" title="Link to this heading">¶</a></h2>
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.MONUMENT_CATALOG">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">MONUMENT_CATALOG</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#src.phiarchitect.palladio.models.MonumentSpec" title="src.phiarchitect.palladio.models.MonumentSpec"><span class="pre">MonumentSpec</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.MONUMENT_CATALOG" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.MonumentSpec">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">MonumentSpec</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.MonumentSpec" title="Link to this definition">¶</a></dt>
+        <dd><p>Metadata for a canonical Palladian 3D architectural monument study.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.MonumentSpec.slug">
+        <span class="sig-name descname"><span class="pre">slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.MonumentSpec.slug" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.MonumentSpec.title">
+        <span class="sig-name descname"><span class="pre">title</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.MonumentSpec.title" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.MonumentSpec.italian_title">
+        <span class="sig-name descname"><span class="pre">italian_title</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.MonumentSpec.italian_title" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.MonumentSpec.book_ref">
+        <span class="sig-name descname"><span class="pre">book_ref</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.MonumentSpec.book_ref" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.MonumentSpec.scale_label">
+        <span class="sig-name descname"><span class="pre">scale_label</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.MonumentSpec.scale_label" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.MonumentSpec.description">
+        <span class="sig-name descname"><span class="pre">description</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.MonumentSpec.description" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioMonumentMesh3D">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">PalladioMonumentMesh3D</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D" title="Link to this definition">¶</a></dt>
+        <dd><p>Watertight multi-component 3D assembly of one Palladian monument (meters).</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioMonumentMesh3D.monument_slug">
+        <span class="sig-name descname"><span class="pre">monument_slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D.monument_slug" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioMonumentMesh3D.vertices">
+        <span class="sig-name descname"><span class="pre">vertices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="mesh_primitives/index.html#src.phiarchitect.palladio.models.mesh_primitives.Vec3" title="src.phiarchitect.palladio.models.mesh_primitives.Vec3"><span class="pre">src.phiarchitect.palladio.models.mesh_primitives.Vec3</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D.vertices" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioMonumentMesh3D.faces">
+        <span class="sig-name descname"><span class="pre">faces</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="mesh_primitives/index.html#src.phiarchitect.palladio.models.mesh_primitives.Tri" title="src.phiarchitect.palladio.models.mesh_primitives.Tri"><span class="pre">src.phiarchitect.palladio.models.mesh_primitives.Tri</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D.faces" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioMonumentMesh3D.part_groups">
+        <span class="sig-name descname"><span class="pre">part_groups</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D.part_groups" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioMonumentMesh3D.components">
+        <span class="sig-name descname"><span class="pre">components</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="orders_3d/index.html#src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D" title="src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D"><span class="pre">src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D.components" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.build_monument_components_3d">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">build_monument_components_3d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">monument_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'la_rotonda'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="orders_3d/index.html#src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D" title="src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D"><span class="pre">src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.build_monument_components_3d" title="Link to this definition">¶</a></dt>
+        <dd><p>Build all individually watertight 3D components of a Palladian monument.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.build_monument_mesh_3d">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">build_monument_mesh_3d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">monument_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'la_rotonda'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D" title="src.phiarchitect.palladio.models.PalladioMonumentMesh3D"><span class="pre">PalladioMonumentMesh3D</span></a></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.build_monument_mesh_3d" title="Link to this definition">¶</a></dt>
+        <dd><p>Assemble all watertight components of one Palladian monument into one mesh.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_all_monuments_webgl_scene">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_all_monuments_webgl_scene</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_all_monuments_webgl_scene" title="Link to this definition">¶</a></dt>
+        <dd><p>Export a combined 2×2 WebGL2 architectural campus of all 4 Palladian monuments.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_monument_freecad_spec">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_monument_freecad_spec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D" title="src.phiarchitect.palladio.models.PalladioMonumentMesh3D"><span class="pre">PalladioMonumentMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_monument_freecad_spec" title="Link to this definition">¶</a></dt>
+        <dd><p>Export parametric FreeCAD <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code> spec for one Palladian monument.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_monument_ingetrazo_spec">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_monument_ingetrazo_spec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D" title="src.phiarchitect.palladio.models.PalladioMonumentMesh3D"><span class="pre">PalladioMonumentMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_monument_ingetrazo_spec" title="Link to this definition">¶</a></dt>
+        <dd><p>Export structured IngeTrazo BIM/IFC v1 descriptor for one Palladian monument.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_monument_mtl">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_monument_mtl</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">monument_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'la_rotonda'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_monument_mtl" title="Link to this definition">¶</a></dt>
+        <dd><p>Generate Wavefront <code class="docutils literal notranslate"><span class="pre">.mtl</span></code> material library for one Palladian monument.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_monument_obj">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_monument_obj</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D" title="src.phiarchitect.palladio.models.PalladioMonumentMesh3D"><span class="pre">PalladioMonumentMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_monument_obj" title="Link to this definition">¶</a></dt>
+        <dd><p>Serialize a multi-component <a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioMonumentMesh3D" title="src.phiarchitect.palladio.models.PalladioMonumentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">PalladioMonumentMesh3D</span></code></a> to Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_monument_webgl_scene">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_monument_webgl_scene</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">monument_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'la_rotonda'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_monument_webgl_scene" title="Link to this definition">¶</a></dt>
+        <dd><p>Export a zero-dependency WebGL2 JSON bundle for one Palladian monument.</p>
+        </dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.HARMONIC_ROOM_SHAPES">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">HARMONIC_ROOM_SHAPES</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.phiarchitect.palladio.models.HarmonicRoomSpec" title="src.phiarchitect.palladio.models.HarmonicRoomSpec"><span class="pre">HarmonicRoomSpec</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.HARMONIC_ROOM_SHAPES" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PALLADIO_ORDERS">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">PALLADIO_ORDERS</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioOrderSpec" title="src.phiarchitect.palladio.models.PalladioOrderSpec"><span class="pre">PalladioOrderSpec</span></a><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PALLADIO_ORDERS" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.HarmonicRoomSpec">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">HarmonicRoomSpec</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.HarmonicRoomSpec" title="Link to this definition">¶</a></dt>
+        <dd><p>Palladio Book I, Ch. 21 ideal room shape paired with musical interval.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.HarmonicRoomSpec.slug">
+        <span class="sig-name descname"><span class="pre">slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.HarmonicRoomSpec.slug" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.HarmonicRoomSpec.title">
+        <span class="sig-name descname"><span class="pre">title</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.HarmonicRoomSpec.title" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.HarmonicRoomSpec.italian_name">
+        <span class="sig-name descname"><span class="pre">italian_name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.HarmonicRoomSpec.italian_name" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.HarmonicRoomSpec.width_ratio">
+        <span class="sig-name descname"><span class="pre">width_ratio</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.HarmonicRoomSpec.width_ratio" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.HarmonicRoomSpec.length_ratio">
+        <span class="sig-name descname"><span class="pre">length_ratio</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.HarmonicRoomSpec.length_ratio" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.HarmonicRoomSpec.ratio_label">
+        <span class="sig-name descname"><span class="pre">ratio_label</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.HarmonicRoomSpec.ratio_label" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.HarmonicRoomSpec.musical_interval">
+        <span class="sig-name descname"><span class="pre">musical_interval</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.HarmonicRoomSpec.musical_interval" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">PalladioOrderSpec</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec" title="Link to this definition">¶</a></dt>
+        <dd><p>Exact rational specification of a Palladian Order in lower column diameters <code class="docutils literal notranslate"><span class="pre">D</span></code>.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.slug">
+        <span class="sig-name descname"><span class="pre">slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.slug" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.title">
+        <span class="sig-name descname"><span class="pre">title</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.title" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.italian_title">
+        <span class="sig-name descname"><span class="pre">italian_title</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.italian_title" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.book_ref">
+        <span class="sig-name descname"><span class="pre">book_ref</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.book_ref" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.minutes_per_module">
+        <span class="sig-name descname"><span class="pre">minutes_per_module</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.minutes_per_module" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.pedestal_d">
+        <span class="sig-name descname"><span class="pre">pedestal_d</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.pedestal_d" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.column_base_d">
+        <span class="sig-name descname"><span class="pre">column_base_d</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.column_base_d" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.column_shaft_d">
+        <span class="sig-name descname"><span class="pre">column_shaft_d</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.column_shaft_d" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.column_capital_d">
+        <span class="sig-name descname"><span class="pre">column_capital_d</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.column_capital_d" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.architrave_d">
+        <span class="sig-name descname"><span class="pre">architrave_d</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.architrave_d" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.frieze_d">
+        <span class="sig-name descname"><span class="pre">frieze_d</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.frieze_d" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.cornice_d">
+        <span class="sig-name descname"><span class="pre">cornice_d</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.cornice_d" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.upper_diameter_ratio">
+        <span class="sig-name descname"><span class="pre">upper_diameter_ratio</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.upper_diameter_ratio" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.flutes">
+        <span class="sig-name descname"><span class="pre">flutes</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">int</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.flutes" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.notes">
+        <span class="sig-name descname"><span class="pre">notes</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.notes" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py property">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.column_d">
+        <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">column_d</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.column_d" title="Link to this definition">¶</a></dt>
+        <dd><p>Total column height (base + shaft + capital) in lower column diameters <code class="docutils literal notranslate"><span class="pre">D</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py property">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.entablature_d">
+        <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">entablature_d</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.entablature_d" title="Link to this definition">¶</a></dt>
+        <dd><p>Total entablature height (architrave + frieze + cornice) in diameters <code class="docutils literal notranslate"><span class="pre">D</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py property">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.total_d">
+        <span class="property"><span class="k"><span class="pre">property</span></span><span class="w"> </span></span><span class="sig-name descname"><span class="pre">total_d</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.total_d" title="Link to this definition">¶</a></dt>
+        <dd><p>Total height (pedestal + column + entablature) in lower column diameters <code class="docutils literal notranslate"><span class="pre">D</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py method">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderSpec.to_dict">
+        <span class="sig-name descname"><span class="pre">to_dict</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderSpec.to_dict" title="Link to this definition">¶</a></dt>
+        <dd><p>Serialize exact rational ratios and decimal equivalents.</p>
+        </dd></dl>
+
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.arithmetic_mean">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">arithmetic_mean</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">a</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">fractions.Fraction</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.arithmetic_mean" title="Link to this definition">¶</a></dt>
+        <dd><p>Palladio Book I Ch. 23 Arithmetic ceiling height mean <code class="docutils literal notranslate"><span class="pre">(a</span> <span class="pre">+</span> <span class="pre">b)</span> <span class="pre">/</span> <span class="pre">2</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.geometric_mean">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">geometric_mean</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">a</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">float</span><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">float</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.geometric_mean" title="Link to this definition">¶</a></dt>
+        <dd><p>Palladio Book I Ch. 23 Geometric ceiling height mean <code class="docutils literal notranslate"><span class="pre">sqrt(a</span> <span class="pre">*</span> <span class="pre">b)</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.harmonic_mean">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">harmonic_mean</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">a</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">b</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">fractions.Fraction</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.harmonic_mean" title="Link to this definition">¶</a></dt>
+        <dd><p>Palladio Book I Ch. 23 Harmonic ceiling height mean <code class="docutils literal notranslate"><span class="pre">2ab</span> <span class="pre">/</span> <span class="pre">(a</span> <span class="pre">+</span> <span class="pre">b)</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.render_five_orders_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">render_five_orders_svg</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.render_five_orders_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Render Palladio’s Book I Five Orders at equal diameter <code class="docutils literal notranslate"><span class="pre">D</span> <span class="pre">=</span> <span class="pre">60'</span></code> (.euclid-graphic SVG).</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.render_harmonic_rooms_svg">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">render_harmonic_rooms_svg</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.render_harmonic_rooms_svg" title="Link to this definition">¶</a></dt>
+        <dd><p>Render Palladio Book I Ch. 21 Seven Ideal Room Shapes &amp; Ch. 23 Harmonic Means SVG.</p>
+        </dd></dl>
+
+        <dl class="py data">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.ORDER_COMPONENT_ORDER">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">ORDER_COMPONENT_ORDER</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">('pedestal_base',</span> <span class="pre">'pedestal_dado',</span> <span class="pre">'pedestal_cornice',</span> <span class="pre">'column_base',</span> <span class="pre">'column_shaft',...</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.ORDER_COMPONENT_ORDER" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">PalladioComponentMesh3D</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D" title="Link to this definition">¶</a></dt>
+        <dd><p>Single watertight 2-manifold 3D component inside a Palladian order or monument.</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D.subject_slug">
+        <span class="sig-name descname"><span class="pre">subject_slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D.subject_slug" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D.name">
+        <span class="sig-name descname"><span class="pre">name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D.name" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D.title">
+        <span class="sig-name descname"><span class="pre">title</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D.title" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D.italian_name">
+        <span class="sig-name descname"><span class="pre">italian_name</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D.italian_name" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D.book_ref">
+        <span class="sig-name descname"><span class="pre">book_ref</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D.book_ref" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D.ifc_class">
+        <span class="sig-name descname"><span class="pre">ifc_class</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D.ifc_class" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D.color_rgb">
+        <span class="sig-name descname"><span class="pre">color_rgb</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">float</span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D.color_rgb" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D.vertices">
+        <span class="sig-name descname"><span class="pre">vertices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="mesh_primitives/index.html#src.phiarchitect.palladio.models.mesh_primitives.Vec3" title="src.phiarchitect.palladio.models.mesh_primitives.Vec3"><span class="pre">src.phiarchitect.palladio.models.mesh_primitives.Vec3</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D.vertices" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D.faces">
+        <span class="sig-name descname"><span class="pre">faces</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="mesh_primitives/index.html#src.phiarchitect.palladio.models.mesh_primitives.Tri" title="src.phiarchitect.palladio.models.mesh_primitives.Tri"><span class="pre">src.phiarchitect.palladio.models.mesh_primitives.Tri</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D.faces" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D.z_start_m">
+        <span class="sig-name descname"><span class="pre">z_start_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.0</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D.z_start_m" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioComponentMesh3D.z_end_m">
+        <span class="sig-name descname"><span class="pre">z_end_m</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">float</span></span><span class="property"><span class="w"> </span><span class="p"><span class="pre">=</span></span><span class="w"> </span><span class="pre">0.0</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D.z_end_m" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py class">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderMesh3D">
+        <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">PalladioOrderMesh3D</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D" title="Link to this definition">¶</a></dt>
+        <dd><p>Watertight 9-component 3D mesh of one Palladian Classical Order (meters).</p>
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderMesh3D.order_slug">
+        <span class="sig-name descname"><span class="pre">order_slug</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">str</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D.order_slug" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderMesh3D.diameter_mm">
+        <span class="sig-name descname"><span class="pre">diameter_mm</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">fractions.Fraction</span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D.diameter_mm" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderMesh3D.vertices">
+        <span class="sig-name descname"><span class="pre">vertices</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="mesh_primitives/index.html#src.phiarchitect.palladio.models.mesh_primitives.Vec3" title="src.phiarchitect.palladio.models.mesh_primitives.Vec3"><span class="pre">src.phiarchitect.palladio.models.mesh_primitives.Vec3</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D.vertices" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderMesh3D.faces">
+        <span class="sig-name descname"><span class="pre">faces</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="mesh_primitives/index.html#src.phiarchitect.palladio.models.mesh_primitives.Tri" title="src.phiarchitect.palladio.models.mesh_primitives.Tri"><span class="pre">src.phiarchitect.palladio.models.mesh_primitives.Tri</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D.faces" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderMesh3D.part_groups">
+        <span class="sig-name descname"><span class="pre">part_groups</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D.part_groups" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        <dl class="py attribute">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.PalladioOrderMesh3D.components">
+        <span class="sig-name descname"><span class="pre">components</span></span><span class="property"><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D" title="src.phiarchitect.palladio.models.PalladioComponentMesh3D"><span class="pre">PalladioComponentMesh3D</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D.components" title="Link to this definition">¶</a></dt>
+        <dd></dd></dl>
+
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.build_palladio_order_components_3d">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">build_palladio_order_components_3d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'ionic'</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(600)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D" title="src.phiarchitect.palladio.models.PalladioComponentMesh3D"><span class="pre">PalladioComponentMesh3D</span></a><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="p"><span class="pre">...</span></span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.build_palladio_order_components_3d" title="Link to this definition">¶</a></dt>
+        <dd><p>Build all 9 individually watertight 3D components of one Palladian Order (Book I).</p>
+        <dl class="field-list simple">
+        <dt class="field-odd">Parameters<span class="colon">:</span></dt>
+        <dd class="field-odd"><ul class="simple">
+        <li><p><strong>order_slug</strong> – Key in <a class="reference internal" href="#src.phiarchitect.palladio.models.PALLADIO_ORDERS" title="src.phiarchitect.palladio.models.PALLADIO_ORDERS"><code class="xref py py-data docutils literal notranslate"><span class="pre">PALLADIO_ORDERS</span></code></a>.</p></li>
+        <li><p><strong>diameter_mm</strong> – Lower column diameter <code class="docutils literal notranslate"><span class="pre">D</span> <span class="pre">=</span> <span class="pre">60'</span></code> in millimeters (default <code class="docutils literal notranslate"><span class="pre">600</span> <span class="pre">mm</span></code>).</p></li>
+        </ul>
+        </dd>
+        <dt class="field-even">Returns<span class="colon">:</span></dt>
+        <dd class="field-even"><p>Ordered tuple of 9 closed 2-manifold <a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D" title="src.phiarchitect.palladio.models.PalladioComponentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">PalladioComponentMesh3D</span></code></a> solids.</p>
+        </dd>
+        </dl>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.build_palladio_order_mesh_3d">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">build_palladio_order_mesh_3d</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'ionic'</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(600)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D" title="src.phiarchitect.palladio.models.PalladioOrderMesh3D"><span class="pre">PalladioOrderMesh3D</span></a></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.build_palladio_order_mesh_3d" title="Link to this definition">¶</a></dt>
+        <dd><p>Assemble all 9 watertight components of one Palladian Order into one mesh.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_all_orders_webgl_scene">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_all_orders_webgl_scene</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(600)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_all_orders_webgl_scene" title="Link to this definition">¶</a></dt>
+        <dd><p>Export combined WebGL2 JSON lineup of all 5 Palladian Orders (45 components).</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_component_obj">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_component_obj</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">comp</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D" title="src.phiarchitect.palladio.models.PalladioComponentMesh3D"><span class="pre">PalladioComponentMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_component_obj" title="Link to this definition">¶</a></dt>
+        <dd><p>Serialize one <a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D" title="src.phiarchitect.palladio.models.PalladioComponentMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">PalladioComponentMesh3D</span></code></a> to standalone Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_order_freecad_spec">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_order_freecad_spec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D" title="src.phiarchitect.palladio.models.PalladioOrderMesh3D"><span class="pre">PalladioOrderMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_order_freecad_spec" title="Link to this definition">¶</a></dt>
+        <dd><p>Export parametric FreeCAD <code class="docutils literal notranslate"><span class="pre">phi-WORKS/maker</span></code> specification for one Palladian Order.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_order_ingetrazo_spec">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_order_ingetrazo_spec</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D" title="src.phiarchitect.palladio.models.PalladioOrderMesh3D"><span class="pre">PalladioOrderMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_order_ingetrazo_spec" title="Link to this definition">¶</a></dt>
+        <dd><p>Export structured IngeTrazo BIM/IFC v2 descriptor for one Palladian Order.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_order_mtl">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_order_mtl</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'ionic'</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_order_mtl" title="Link to this definition">¶</a></dt>
+        <dd><p>Generate Wavefront <code class="docutils literal notranslate"><span class="pre">.mtl</span></code> material library for all 9 Palladian order components.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_order_obj">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_order_obj</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D" title="src.phiarchitect.palladio.models.PalladioOrderMesh3D"><span class="pre">PalladioOrderMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">str</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_order_obj" title="Link to this definition">¶</a></dt>
+        <dd><p>Serialize a complete 9-component <a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D" title="src.phiarchitect.palladio.models.PalladioOrderMesh3D"><code class="xref py py-class docutils literal notranslate"><span class="pre">PalladioOrderMesh3D</span></code></a> to Wavefront <code class="docutils literal notranslate"><span class="pre">.obj</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.export_order_webgl_scene">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">export_order_webgl_scene</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">'ionic'</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(600)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">dict</span><span class="p"><span class="pre">[</span></span><span class="pre">str</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">Any</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.export_order_webgl_scene" title="Link to this definition">¶</a></dt>
+        <dd><p>Export WebGL2 JSON scene for one 9-component Palladian Order.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.verify_watertight">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">verify_watertight</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">mesh</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioOrderMesh3D" title="src.phiarchitect.palladio.models.PalladioOrderMesh3D"><span class="pre">PalladioOrderMesh3D</span></a><span class="w"> </span><span class="p"><span class="pre">|</span></span><span class="w"> </span><a class="reference internal" href="#src.phiarchitect.palladio.models.PalladioComponentMesh3D" title="src.phiarchitect.palladio.models.PalladioComponentMesh3D"><span class="pre">PalladioComponentMesh3D</span></a></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">tuple</span><span class="p"><span class="pre">[</span></span><span class="pre">int</span><span class="p"><span class="pre">,</span></span><span class="w"> </span><span class="pre">int</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.verify_watertight" title="Link to this definition">¶</a></dt>
+        <dd><p>Verify strict 2-manifold watertightness (<code class="docutils literal notranslate"><span class="pre">(0,</span> <span class="pre">0)</span></code> = zero open or non-manifold edges).</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.render_all_3d_studio_plates">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">render_all_3d_studio_plates</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">img_dir</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(600)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">list</span><span class="p"><span class="pre">[</span></span><span class="pre">pathlib.Path</span><span class="p"><span class="pre">]</span></span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.render_all_3d_studio_plates" title="Link to this definition">¶</a></dt>
+        <dd><p>Render all 12 studio 3D PNG plates covering Palladio’s 5 Orders and 4 Monuments.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.render_capitals_compare_png">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">render_capitals_compare_png</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(600)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.render_capitals_compare_png" title="Link to this definition">¶</a></dt>
+        <dd><p>Render side-by-side 3D close-ups of Palladio’s 5 sculpted Capitals &amp; Entablatures.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.render_five_orders_lineup_png">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">render_five_orders_lineup_png</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(600)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.render_five_orders_lineup_png" title="Link to this definition">¶</a></dt>
+        <dd><p>Render Palladio’s Five Orders side-by-side at equal diameter <code class="docutils literal notranslate"><span class="pre">D</span> <span class="pre">=</span> <span class="pre">600</span> <span class="pre">mm</span></code>.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.render_monument_sheet_png">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">render_monument_sheet_png</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">monument_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.render_monument_sheet_png" title="Link to this definition">¶</a></dt>
+        <dd><p>Render a 4-panel 3D study plate for one iconic Palladian Monument.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.render_monuments_gallery_png">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">render_monuments_gallery_png</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.render_monuments_gallery_png" title="Link to this definition">¶</a></dt>
+        <dd><p>Render a 2×2 architectural showcase plate of all 4 Palladian Monuments in 3D.</p>
+        </dd></dl>
+
+        <dl class="py function">
+        <dt class="sig sig-object py" id="src.phiarchitect.palladio.models.render_order_triptych_png">
+        <span class="sig-prename descclassname"><span class="pre">src.phiarchitect.palladio.models.</span></span><span class="sig-name descname"><span class="pre">render_order_triptych_png</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">order_slug</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">str</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">out_path</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">pathlib.Path</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">diameter_mm</span></span><span class="p"><span class="pre">:</span></span><span class="w"> </span><span class="n"><span class="pre">fractions.Fraction</span></span><span class="w"> </span><span class="o"><span class="pre">=</span></span><span class="w"> </span><span class="default_value"><span class="pre">Fraction(600)</span></span></em><span class="sig-paren">)</span> <span class="sig-return"><span class="sig-return-icon">&#x2192;</span> <span class="sig-return-typehint"><span class="pre">pathlib.Path</span></span></span><a class="headerlink" href="#src.phiarchitect.palladio.models.render_order_triptych_png" title="Link to this definition">¶</a></dt>
+        <dd><p>Render a 4-panel 3D study plate for one Palladian Classical Order.</p>
+        </dd></dl>
+
+        </section>
+        </section>
+
+      </div>
+      <footer class="book-footer">
+        <div class="book-footer-ornament">&#10086;</div>
+        <div class="book-footer-nav">
+          <div class="book-nav-prev">
+          </div>
+          <div class="book-nav-center">
+            <a class="book-toc-link" href="../../../../../index.html">Modules</a>
+          </div>
+          <div class="book-nav-next">
+          </div>
+        </div>
+      </footer>
+    </article>
+  </main>
+  <div class="asides">
+    <aside class="aside-search">
+      <h3>Search</h3>
+      <div id="searchbox" role="search">
+        <form id="rtd-search-form" class="wy-form search-form" action="../../../../../../search.html" method="get">
+          <div class="search-field">
+            <input type="search" name="q" placeholder="Search docs..." aria-label="Search docs" autocomplete="off" />
+            <button type="submit" class="search-submit" aria-label="Search" title="Search">
+              <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </button>
+          </div>
+          <input type="hidden" name="check_keywords" value="yes" />
+          <input type="hidden" name="area" value="default" />
+        </form>
+      </div>
+    </aside>
+    <aside class="aside-recent-logs">
+      <h3>Recent Logs</h3>
+      <ul>
+        <li><a href="../../../../../../log/26.341-000000/index.html">Initialize palladio (codex)</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-tags">
+      <h3>Tags</h3>
+      <ul>
+        <li><a href="../../../../../../tags/codex.html">codex</a></li>
+        <li><a href="../../../../../../tags/init.html">init</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-categories">
+      <h3>Categories</h3>
+      <ul>
+        <li><a href="../../../../../../categories/initialization.html">initialization</a></li>
+      </ul>
+    </aside>
+    <aside class="aside-types">
+      <h3>Types</h3>
+      <ul>
+        <li><a href="../../../../../../types/book.html">book</a></li>
+        <li><a href="../../../../../../types/log.html">log</a></li>
+      </ul>
+    </aside>
+  </div>
+  <footer>
+    <div class="footer-nav">
+      <ul>
+        <li><a href="../../../../../../connect.html"  >Connect</a></li>
+        <li><a href="../../../../../../usage/index.html"  >Usage</a></li>
+        <li><a href="../../../../../../demos/index.html"  >Demos</a></li>
+        <li><a href="../../../../../../todos/index.html"  >Todos</a></li>
+        <li><a href="../../../../../index.html" class="is-active" aria-selected="true" >Modules</a></li>
+        <li><a href="../../../../../../changelog.html"  >changelog</a></li>
+        <li><a href="https://github.com/phiarchitect/palladio" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://github.com/phiarchitect/palladio/issues" target="_blank" rel="noopener">Support</a></li>
+      </ul>
+    </div>
+    <hr />
+    <div role="contentinfo">
+      <p>
+        &copy; Copyright 2026, phiarchitect.
+      </p>
+    </div>
+  </footer>
+
+  <script src="../../../../../../_static/jquery.js?v=5d32c60e"></script>
+  <script src="../../../../../../_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+  <script src="../../../../../../_static/documentation_options.js?v=01f34227"></script>
+  <script src="../../../../../../_static/doctools.js?v=fd6eb6e6"></script>
+  <script src="../../../../../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+  <script src="../../../../../../_static/js/collection_controls.js?v=aec22690"></script>
+  <script src="../../../../../../_static/js/collection_directory.js?v=7a037c0e"></script>
+  <script src="../../../../../../_static/js/geometor-stage.js?v=7baf8423"></script>
+  <script src="../../../../../../_static/js/geometor_interactive.js?v=171809dd"></script>
+  <script src="../../../../../../_static/js/margin_notes.js?v=b3cd3304"></script>
+  <script src="../../../../../../_static/js/book_outline.js?v=aca1ae7c"></script>
+  <script src="../../../../../../_static/js/palladio-3d-viewer.js?v=059df32f"></script>
+  <script src="../../../../../../_static/js/search_highlight.js"></script>
+
+</body>
+</html>

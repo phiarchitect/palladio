@@ -1,0 +1,151 @@
+src.phiarchitect.palladio.models.monuments_3d
+=============================================
+
+.. py:module:: src.phiarchitect.palladio.models.monuments_3d
+
+.. autoapi-nested-parse::
+
+   Watertight 3D component models for Andrea Palladio's Four Iconic Monuments (Books II–IV).
+
+   Models **4 landmark architectural compositions** from *I Quattro Libri dell'Architettura* (1570),
+   each decomposed into individually watertight 2-manifold 3D components (**27 closed solids**):
+
+   1. ``la_rotonda`` — **Villa Almerico Capra ("La Rotonda")** (Book II, Ch. 3 · 7 components)
+   2. ``basilica_serliana`` — **Basilica Palladiana Serliana Bay** (Book III, Ch. 20 · 7 components)
+   3. ``cismone_bridge`` — **Cismone Wooden Truss Bridge** (Book III, Ch. 7 · 6 components)
+   4. ``pantheon_rome`` — **The Pantheon, Rome (Palladio Survey)** (Book IV, Ch. 20 · 7 components)
+
+
+
+Attributes
+----------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.monuments_3d.MONUMENT_CATALOG
+
+
+Classes
+-------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.monuments_3d.MonumentSpec
+   src.phiarchitect.palladio.models.monuments_3d.PalladioMonumentMesh3D
+
+
+Functions
+---------
+
+.. autoapisummary::
+
+   src.phiarchitect.palladio.models.monuments_3d.build_monument_components_3d
+   src.phiarchitect.palladio.models.monuments_3d.build_monument_mesh_3d
+   src.phiarchitect.palladio.models.monuments_3d.export_monument_mtl
+   src.phiarchitect.palladio.models.monuments_3d.export_monument_obj
+   src.phiarchitect.palladio.models.monuments_3d.export_monument_webgl_scene
+   src.phiarchitect.palladio.models.monuments_3d.export_all_monuments_webgl_scene
+   src.phiarchitect.palladio.models.monuments_3d.export_monument_ingetrazo_spec
+   src.phiarchitect.palladio.models.monuments_3d.export_monument_freecad_spec
+
+
+Module Contents
+---------------
+
+.. py:class:: MonumentSpec
+
+   Metadata for a canonical Palladian 3D architectural monument study.
+
+
+   .. py:attribute:: slug
+      :type:  str
+
+
+   .. py:attribute:: title
+      :type:  str
+
+
+   .. py:attribute:: italian_title
+      :type:  str
+
+
+   .. py:attribute:: book_ref
+      :type:  str
+
+
+   .. py:attribute:: scale_label
+      :type:  str
+
+
+   .. py:attribute:: description
+      :type:  str
+
+
+.. py:data:: MONUMENT_CATALOG
+   :type:  dict[str, MonumentSpec]
+
+.. py:class:: PalladioMonumentMesh3D
+
+   Watertight multi-component 3D assembly of one Palladian monument (meters).
+
+
+   .. py:attribute:: monument_slug
+      :type:  str
+
+
+   .. py:attribute:: vertices
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Vec3, ...]
+
+
+   .. py:attribute:: faces
+      :type:  tuple[src.phiarchitect.palladio.models.mesh_primitives.Tri, ...]
+
+
+   .. py:attribute:: part_groups
+      :type:  dict[str, tuple[int, int]]
+
+
+   .. py:attribute:: components
+      :type:  tuple[src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D, ...]
+
+
+.. py:function:: build_monument_components_3d(monument_slug: str = 'la_rotonda') -> tuple[src.phiarchitect.palladio.models.orders_3d.PalladioComponentMesh3D, ...]
+
+   Build all individually watertight 3D components of a Palladian monument.
+
+
+.. py:function:: build_monument_mesh_3d(monument_slug: str = 'la_rotonda') -> PalladioMonumentMesh3D
+
+   Assemble all watertight components of one Palladian monument into one mesh.
+
+
+.. py:function:: export_monument_mtl(monument_slug: str = 'la_rotonda') -> str
+
+   Generate Wavefront ``.mtl`` material library for one Palladian monument.
+
+
+.. py:function:: export_monument_obj(mesh: PalladioMonumentMesh3D) -> str
+
+   Serialize a multi-component :class:`PalladioMonumentMesh3D` to Wavefront ``.obj``.
+
+
+.. py:function:: export_monument_webgl_scene(monument_slug: str = 'la_rotonda') -> dict[str, Any]
+
+   Export a zero-dependency WebGL2 JSON bundle for one Palladian monument.
+
+
+.. py:function:: export_all_monuments_webgl_scene() -> dict[str, Any]
+
+   Export a combined 2×2 WebGL2 architectural campus of all 4 Palladian monuments.
+
+
+.. py:function:: export_monument_ingetrazo_spec(mesh: PalladioMonumentMesh3D) -> dict[str, Any]
+
+   Export structured IngeTrazo BIM/IFC v1 descriptor for one Palladian monument.
+
+
+.. py:function:: export_monument_freecad_spec(mesh: PalladioMonumentMesh3D) -> dict[str, Any]
+
+   Export parametric FreeCAD ``phi-WORKS/maker`` spec for one Palladian monument.
+
+
