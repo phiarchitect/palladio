@@ -1,0 +1,3 @@
+Modern Italian civic *basiliche* elevate the great council hall over vaulted ground-floor arcades housing guild shops and public courts. Wrapping Vicenza's irregular medieval hall in hard white Vicenza stone, Palladio invented a rhythmic two-story marble envelope — Doric below, Ionic above — built from elastic **Serliana (Palladian Window) bays**: a constant-width central semicircular arch carried by coupled freestanding columns, flanked by variable-width flat-lintel side openings that gracefully absorb the medieval piers' irregular bay widths, accented by pierced circular spandrel *oculi* and crowned by a sculptural rooftop balustrade.
+
+Explore the 7-component 3D watertight *Serliana* bay in :doc:`/studies/monuments/basilica_serliana/index`.

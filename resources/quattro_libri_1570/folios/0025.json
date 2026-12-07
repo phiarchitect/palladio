@@ -1,0 +1,19 @@
+{
+  "folio": "0025",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0025.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        132,
+        169,
+        2080,
+        3226
+      ],
+      "caption": "Book I, Ch. 16 \u2014 Ionic Capital, Pulvinated Frieze & Modillion Cornice",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

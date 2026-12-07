@@ -1,0 +1,7 @@
+:folio: 0019
+:page: pdf p.33
+:language: it
+:unit: book_01_orders_elements/ch16_ionic
+:title: Cap. XVI — Dell'Ordine Ionico & Della Voluta
+
+**Tavola del Colonnato Ionico** (colonne scanalate con basi attiche).

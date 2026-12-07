@@ -1,0 +1,7 @@
+:folio: 0008
+:page: pdf p.22
+:language: it
+:unit: book_01_orders_elements/ch14_tuscan
+:title: Cap. XIIII — Dell'Ordine Toscano
+
+**Tavola dell'Arco Toscano.** Arco con pilastri e colonne addossate senza piedistallo.

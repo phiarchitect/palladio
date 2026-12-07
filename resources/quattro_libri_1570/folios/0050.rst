@@ -1,0 +1,7 @@
+:folio: 0050
+:page: pdf p.127
+:language: it
+:unit: book_02_villas_palaces/ch14_villas_emo_cornaro
+:title: Cap. XIIII — Villa Emo a Fanzolo & Villa Cornaro a Piombino Dese
+
+**Villa Emo a Fanzolo — Pianta e Alzato con lunghe barchesse porticate e colombaie.**

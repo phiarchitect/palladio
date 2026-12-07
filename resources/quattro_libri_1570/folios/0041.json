@@ -1,0 +1,19 @@
+{
+  "folio": "0041",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0041.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        132,
+        169,
+        2080,
+        3226
+      ],
+      "caption": "Book I, Ch. 28 \u2014 Ceremonial Double-Ramp Staircase Section",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

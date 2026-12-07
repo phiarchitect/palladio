@@ -1,0 +1,7 @@
+:folio: 0005
+:page: pdf p.19
+:language: it
+:unit: book_01_orders_elements/ch12_13_five_orders
+:title: Capi XII–XIII — De i Cinque Ordini & Diminuzione delle Colonne
+
+**Cap. XII–XIII — De i Cinque Ordini & Della Grossezza e Diminuzione delle Colonne.** Regola dell'entasi e della rastremazione dal terzo inferiore verso il collarino.

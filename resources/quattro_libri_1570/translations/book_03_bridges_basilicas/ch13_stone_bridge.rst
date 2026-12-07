@@ -1,0 +1,1 @@
+In **Chapter XIII**, Palladio unveils his grand stone bridge design for a bustling maritime metropolis (conceived for Venice's Grand Canal at Rialto): three broad masonry arches carrying three parallel streets flanked by commercial shops, entered through pedimented Ionic porticos and crowned at mid-span by a civic temple loggia.

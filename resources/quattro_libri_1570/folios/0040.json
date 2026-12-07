@@ -1,0 +1,19 @@
+{
+  "folio": "0040",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0040.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        132,
+        169,
+        2080,
+        3226
+      ],
+      "caption": "Book I, Ch. 28 \u2014 Circular & Oval Spiral Staircase Plans",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

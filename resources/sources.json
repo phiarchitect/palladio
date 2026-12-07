@@ -1,0 +1,31 @@
+{
+  "schema": "geometor.sources.v1",
+  "sources": [
+    {
+      "id": "palladio_1570_venice",
+      "title": "I Quattro Libri dell'Architettura di Andrea Palladio (Venice, 1570)",
+      "author": "Andrea Palladio",
+      "year": 1570,
+      "place": "Venice (Appresso Dominico de' Franceschi)",
+      "language": "Italian",
+      "identifier": "qvattrolibridel00pall",
+      "lcc": "NA2515 .P25 1570",
+      "url": "https://archive.org/details/qvattrolibridel00pall",
+      "rights": "Public Domain (Getty Research Institute Collection)",
+      "notes": "Primary Venetian first edition across all four books (340 scanned pages): Book I (Materials, Five Orders, Harmonic Rooms), Book II (Villas & Palaces including La Rotonda), Book III (Roads, Truss Bridges & Basilica Palladiana), and Book IV (Ancient Roman Temples including the Pantheon & Tempietto)."
+    },
+    {
+      "id": "ware_1738_london",
+      "title": "The Four Books of Andrea Palladio's Architecture (Isaac Ware, 1738)",
+      "author": "Andrea Palladio; trans. & engraved by Isaac Ware",
+      "year": 1738,
+      "place": "London (Published by Isaac Ware)",
+      "language": "English",
+      "identifier": "gri_33125011569684",
+      "lcc": "NA2515 .P253 1738",
+      "url": "https://archive.org/details/gri_33125011569684",
+      "rights": "Public Domain (Getty Research Institute Collection)",
+      "notes": "Canonical 18th-century English reference translation consulted alongside our direct semantic translation of the 1570 Venetian witness."
+    }
+  ]
+}

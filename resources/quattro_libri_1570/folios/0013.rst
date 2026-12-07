@@ -1,0 +1,7 @@
+:folio: 0013
+:page: pdf p.27
+:language: it
+:unit: book_01_orders_elements/ch15_doric
+:title: Cap. XV — Dell'Ordine Dorico
+
+**Tavola del Colonnato Dorico.** Ritmo dei triglifi e delle metope quadrate.

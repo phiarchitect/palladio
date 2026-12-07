@@ -1,0 +1,19 @@
+{
+  "folio": "0068",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0068.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        110,
+        135,
+        2124,
+        3257
+      ],
+      "caption": "Book IV, Ch. 17 \u2014 Bramante's Tempietto Half-Section & Domed Elevation",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

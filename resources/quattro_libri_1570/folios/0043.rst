@@ -1,0 +1,7 @@
+:folio: 0043
+:page: pdf p.75
+:language: it
+:unit: book_02_villas_palaces/ch01_02_domestic_order
+:title: Frontespizio del Libro Secondo & Capi I–II — Del Decoro & Compartimento
+
+**Cap. I–II — Del Decoro o Convenienza & Del Compartimento delle Stanze.** Simmetria assiale e gerarchia degli ambienti domestici.

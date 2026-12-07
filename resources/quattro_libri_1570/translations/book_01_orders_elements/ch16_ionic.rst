@@ -1,0 +1,3 @@
+The **Ionic Order** unites grace with measured strength. Its column stands **nine diameters** (``9 D``) tall, fluted with twenty-four semicircular channels separated by flat fillets.
+
+In Plate ``34`` (folio ``0024``), Palladio demonstrates the exact geometric construction of the **Ionic Volute**: dropping the vertical *cathetus* line ``G`` through the volute eye ``S``, inscribing a rotated square divided into twelve numbered quarter-circle centers ``1–12`` so the outer spiral band diminishes smoothly across three revolutions around the eye. The entablature spans **one-fifth** of the column height, pairing a three-fascia architrave with a subtly bowed *pulvinated* frieze and projecting modillion cornice.

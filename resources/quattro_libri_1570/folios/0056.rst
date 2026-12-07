@@ -1,0 +1,7 @@
+:folio: 0056
+:page: pdf p.169
+:language: it
+:unit: book_03_bridges_basilicas/ch07_09_truss_bridges
+:title: Capi VII–IX — Ponte del Cismone, Invenzioni a Travatura & Ponte di Bassano
+
+**Cap. VIII — Tavola delle Tre Invenzioni di Ponti di Legno a Travatura Reticolare.**

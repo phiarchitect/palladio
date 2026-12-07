@@ -1,0 +1,7 @@
+:folio: 0058
+:page: pdf p.172
+:language: it
+:unit: book_03_bridges_basilicas/ch07_09_truss_bridges
+:title: Capi VII–IX — Ponte del Cismone, Invenzioni a Travatura & Ponte di Bassano
+
+**Cap. IX — Del Ponte di Bassano.** Ponte coperto ligneo sul Brenta con pilastri in legno e tetto a capanna.

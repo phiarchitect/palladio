@@ -1,0 +1,7 @@
+:folio: 0003
+:page: pdf p.9
+:language: it
+:unit: front_matter/title_and_preface
+:title: Frontespizio, Dedica & Proemio a i Lettori
+
+**Il Primo Libro dell'Architettura — Proemio a i Lettori.** Palladio espone il metodo tratto da Vitruvio e dal rilievo diretto delle antichità romane.

@@ -1,0 +1,7 @@
+:folio: 0026
+:page: pdf p.41
+:language: it
+:unit: book_01_orders_elements/ch17_corinthian
+:title: Cap. XVII — Dell'Ordine Corintio
+
+**Cap. XVII — Dell'Ordine Corintio.** Origine corinzia e proporzione di nove moduli e mezzo (``9½ D``).

@@ -1,0 +1,7 @@
+:folio: 0002
+:page: pdf p.7
+:language: it
+:unit: front_matter/title_and_preface
+:title: Frontespizio, Dedica & Proemio a i Lettori
+
+**Dedica al Conte Giacomo Angarano** (*Al Molto Magnifico mio Signor Osservandissimo il Signor Conte Giacomo Angarano*), con l'offerta del trattato sulle regole dell'edificare.

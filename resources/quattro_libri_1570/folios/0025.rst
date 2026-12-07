@@ -1,0 +1,7 @@
+:folio: 0025
+:page: pdf p.40
+:language: it
+:unit: book_01_orders_elements/ch16_ionic
+:title: Cap. XVI — Dell'Ordine Ionico & Della Voluta
+
+**Tavola del Capitello, Fregio pulvinato e Cornice a Modiglioni dell'Ordine Ionico.**

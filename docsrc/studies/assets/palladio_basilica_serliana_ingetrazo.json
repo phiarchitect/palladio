@@ -1,0 +1,72 @@
+{
+  "schema": "ingetrazo.ifc_palladio_monument.v1",
+  "source": "phiarchitect/palladio",
+  "ifc_entity": "IfcBuilding",
+  "monument": "basilica_serliana",
+  "watertight": true,
+  "mesh_stats": {
+    "components": 7,
+    "vertices": 2750,
+    "faces": 4908,
+    "unpaired_edges": 0,
+    "non_manifold_edges": 0
+  },
+  "ifc_elements": [
+    {
+      "part": "plinth_pedestals",
+      "title": "Stylobate & Coupled Pedestals",
+      "ifc_class": "IfcFooting",
+      "vertices": 72,
+      "faces": 108,
+      "watertight": true
+    },
+    {
+      "part": "coupled_columns",
+      "title": "Giant Piers & Coupled Columns",
+      "ifc_class": "IfcColumn",
+      "vertices": 900,
+      "faces": 1720,
+      "watertight": true
+    },
+    {
+      "part": "arch_entablature",
+      "title": "Central Arch & Side Lintels",
+      "ifc_class": "IfcBeam",
+      "vertices": 204,
+      "faces": 324,
+      "watertight": true
+    },
+    {
+      "part": "spandrel_oculi",
+      "title": "Pierced Spandrel Oculi",
+      "ifc_class": "IfcWall",
+      "vertices": 640,
+      "faces": 1024,
+      "watertight": true
+    },
+    {
+      "part": "main_entablature",
+      "title": "Continuous Main Entablature",
+      "ifc_class": "IfcBeam",
+      "vertices": 102,
+      "faces": 156,
+      "watertight": true
+    },
+    {
+      "part": "attic_balustrade",
+      "title": "Rooftop Balustrade & Finials",
+      "ifc_class": "IfcRailing",
+      "vertices": 808,
+      "faces": 1540,
+      "watertight": true
+    },
+    {
+      "part": "gallery_vault",
+      "title": "Loggia Floor & Gallery Wall",
+      "ifc_class": "IfcSlab",
+      "vertices": 24,
+      "faces": 36,
+      "watertight": true
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+:folio: 0011
+:page: pdf p.25
+:language: it
+:unit: book_01_orders_elements/ch14_tuscan
+:title: Cap. XIIII — Dell'Ordine Toscano
+
+**Tavola del Capitello e della Trabeazione Toscana** (ovolo, abaco, architrave, fregio e cornice).

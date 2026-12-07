@@ -1,0 +1,1 @@
+Architectural title page printed in Venice by Dominico de' Franceschi (1570), dedication to Count Giacomo Angarano, and Palladio's Book I preface grounding architecture in Vitruvius's triad of utility, durability, and beauty.

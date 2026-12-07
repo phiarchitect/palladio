@@ -1,0 +1,19 @@
+{
+  "folio": "0014",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0014.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        132,
+        169,
+        2080,
+        3226
+      ],
+      "caption": "Book I, Ch. 15 \u2014 Doric Arcade with Triglyph Frieze",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

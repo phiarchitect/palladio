@@ -1,0 +1,7 @@
+:folio: 0041
+:page: pdf p.70
+:language: it
+:unit: book_01_orders_elements/ch28_staircases
+:title: Cap. XXVIII — Delle Scale, e Varie Maniere di Quelle
+
+**Cap. XXVIII — Sezione di Scala Cerimoniale a Doppie Rampe.**

@@ -1,0 +1,7 @@
+:folio: 0009
+:page: pdf p.23
+:language: it
+:unit: book_01_orders_elements/ch14_tuscan
+:title: Cap. XIIII — Dell'Ordine Toscano
+
+**Dichiarazione delle misure del Piedistallo e della Base Toscana.**

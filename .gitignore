@@ -1,0 +1,37 @@
+# Python packaging & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info
+*.egg-info/
+
+# Virtual environments & tool caches
+.venv
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Sphinx & Publish build artifacts
+docs/
+docsrc/modules/api/
+docsrc/_static/social/*.png.sha
+.doctrees/
+docsrc/.doctrees/
+
+# Archival reference PDFs & raster folio scans (never tracked in git)
+*.pdf
+resources/**/pdfs/
+resources/**/scans/*.png
+resources/**/scans/*.jpg
+resources/**/scans/*.tif
+
+# Editor & OS scratch files
+*.swp
+.DS_Store
+.ipynb_checkpoints/
+scratch/

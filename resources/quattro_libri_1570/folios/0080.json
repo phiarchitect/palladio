@@ -1,0 +1,19 @@
+{
+  "folio": "0080",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0080.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        309,
+        474,
+        1947,
+        2845
+      ],
+      "caption": "1570 Venetian Colophon \u2014 Appresso Domenico de' Franceschi, al Segno della Regina",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

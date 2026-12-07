@@ -1,0 +1,7 @@
+:folio: 0078
+:page: pdf p.292
+:language: it
+:unit: book_04_ancient_temples/ch23_vesta_tivoli
+:title: Cap. XXIII — Del Tempio di Vesta a Tivoli
+
+**Tavola del Tempio di Vesta a Tivoli — Prospetto e Sezione.**

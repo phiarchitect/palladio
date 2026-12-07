@@ -1,0 +1,35 @@
+{
+  "citations": [
+    {
+      "id": "palladio-1570",
+      "author": "Andrea Palladio",
+      "year": 1570,
+      "title": "I Quattro Libri dell'Architettura",
+      "publisher": "Dominico de' Franceschi, Venice",
+      "repository": "phiarchitect/palladio"
+    },
+    {
+      "id": "ware-1738",
+      "author": "Andrea Palladio (trans. Isaac Ware)",
+      "year": 1738,
+      "title": "The Four Books of Andrea Palladio's Architecture",
+      "publisher": "Isaac Ware, London"
+    },
+    {
+      "id": "vitruvius-barbaro-1556",
+      "author": "Marcus Vitruvius Pollio (ed. Daniele Barbaro, illus. Andrea Palladio)",
+      "year": 1556,
+      "title": "I dieci libri dell'architettura di M. Vitruvio",
+      "publisher": "Francesco Marcolini, Venice",
+      "repository": "phiarchitect/vitruvius"
+    },
+    {
+      "id": "vignola-1562",
+      "author": "Jacopo Barozzi da Vignola",
+      "year": 1562,
+      "title": "Regola delli cinque ordini d'architettura",
+      "publisher": "Rome",
+      "repository": "phiarchitect/vignola"
+    }
+  ]
+}

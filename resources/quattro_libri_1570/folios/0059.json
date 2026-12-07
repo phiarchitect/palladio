@@ -1,0 +1,19 @@
+{
+  "folio": "0059",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0059.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        88,
+        169,
+        2124,
+        3226
+      ],
+      "caption": "Book III, Ch. 13 \u2014 Palladio's Monumental Stone Bridge Project (Left Half)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

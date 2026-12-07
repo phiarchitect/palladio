@@ -1,0 +1,1 @@
+Perched above the cascade at Tivoli, the circular **Temple of Vesta** encircles a cylindrical stone cella with eighteen fluted Corinthian columns on a high molded podium — an influential model for Renaissance and Neoclassical circular pavilions.

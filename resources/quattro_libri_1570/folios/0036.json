@@ -1,0 +1,19 @@
+{
+  "folio": "0036",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0036.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        132,
+        169,
+        2080,
+        3226
+      ],
+      "caption": "Book I, Ch. 18 \u2014 Composite Pedestal Profiles",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

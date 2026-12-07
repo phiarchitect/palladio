@@ -1,0 +1,7 @@
+:folio: 0030
+:page: pdf p.45
+:language: it
+:unit: book_01_orders_elements/ch17_corinthian
+:title: Cap. XVII — Dell'Ordine Corintio
+
+**Tavola del Piedistallo e della Base Corintia.**

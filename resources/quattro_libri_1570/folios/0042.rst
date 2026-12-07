@@ -1,0 +1,7 @@
+:folio: 0042
+:page: pdf p.73
+:language: it
+:unit: book_02_villas_palaces/ch01_02_domestic_order
+:title: Frontespizio del Libro Secondo & Capi I–II — Del Decoro & Compartimento
+
+**Il Secondo Libro dell'Architettura di Andrea Palladio** (Frontespizio, Venezia, 1570).

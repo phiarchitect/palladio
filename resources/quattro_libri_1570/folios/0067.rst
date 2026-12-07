@@ -1,0 +1,7 @@
+:folio: 0067
+:page: pdf p.265
+:language: it
+:unit: book_04_ancient_temples/ch17_tempietto_bramante
+:title: Cap. XVII — Del Tempio di Bramante (San Pietro in Montorio)
+
+**Tavola I del Tempietto di Bramante (p. 65).** Pianta circolare periptera di sedici colonne.

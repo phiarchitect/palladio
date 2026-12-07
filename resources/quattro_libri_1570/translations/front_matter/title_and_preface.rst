@@ -1,0 +1,3 @@
+Guided by a natural inclination from my earliest years toward architecture, I devoted myself to studying the writings of Vitruvius — the sole ancient master whose treatise has survived — and to measuring with my own hands the surviving ruins of Rome, Italy, and beyond.
+
+Because worthy building rests on three Vitruvian foundations — **utility** (*commodità*), **durability** (*perpetuità*), and **beauty** (*bellezza*) — I have gathered in these Four Books the essential precepts of the Five Classical Orders and domestic proportions (Book I), private town houses and country villas (Book II), public streets, timber and stone bridges, piazzas, and basilicas (Book III), and the measured temples of antiquity (Book IV).

@@ -1,0 +1,44 @@
+{
+  "schema": "phi_works.maker.palladio_monument.v1",
+  "units": "m",
+  "monument": "basilica_serliana",
+  "components": [
+    "plinth_pedestals",
+    "coupled_columns",
+    "arch_entablature",
+    "spandrel_oculi",
+    "main_entablature",
+    "attic_balustrade",
+    "gallery_vault"
+  ],
+  "part_face_ranges": {
+    "plinth_pedestals": [
+      0,
+      108
+    ],
+    "coupled_columns": [
+      108,
+      1828
+    ],
+    "arch_entablature": [
+      1828,
+      2152
+    ],
+    "spandrel_oculi": [
+      2152,
+      3176
+    ],
+    "main_entablature": [
+      3176,
+      3332
+    ],
+    "attic_balustrade": [
+      3332,
+      4872
+    ],
+    "gallery_vault": [
+      4872,
+      4908
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+The Second Book presents designs for private city palaces and country villas. As in the human body, the most noble and beautiful members stand openly to view while service rooms are discreetly arranged below and along wings; left and right chambers mirror one another strictly across the central axis so walls share roof loads evenly and proportions answer part to whole.

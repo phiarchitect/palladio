@@ -1,0 +1,1 @@
+Along the Brenta canal near Venice, **Villa Foscari ('La Malcontenta')** elevates its noble piano nobile over a high rusticated basement safe from river floods, projecting a monumental hexastyle Ionic portico flanked by twin lateral staircases into a cruciform vaulted central hall whose surrounding rooms follow Palladio's exact Book I harmonic ratios.

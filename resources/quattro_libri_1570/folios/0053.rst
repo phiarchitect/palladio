@@ -1,0 +1,7 @@
+:folio: 0053
+:page: pdf p.157
+:language: it
+:unit: book_03_bridges_basilicas/ch01_streets_proemio
+:title: Frontespizio del Libro Terzo & Proemio — Vie, Ponti e Piazze
+
+**Proemio del Terzo Libro.** L'architettura civile al servizio delle vie, dei ponti, delle piazze e delle basiliche.

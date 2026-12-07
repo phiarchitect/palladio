@@ -1,0 +1,1 @@
+Because sacred architecture demands the highest perfection of form, material, and proportion, the Fourth Book gathers Palladio's measured plans, elevations, sections, and molding details of the surviving ancient temples of Rome, Italy, and Provence — preserving in exact Venetian woodcuts monuments already endangered by ruin.

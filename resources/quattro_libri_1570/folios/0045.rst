@@ -1,0 +1,7 @@
+:folio: 0045
+:page: pdf p.79
+:language: it
+:unit: book_02_villas_palaces/ch03_palazzo_chiericati
+:title: Cap. III — Palazzo del Conte Girolamo Chiericati in Vicenza
+
+**Palazzo Chiericati — Dettaglio dell'Alzato su due ordini.**

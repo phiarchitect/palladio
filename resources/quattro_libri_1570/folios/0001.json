@@ -1,0 +1,19 @@
+{
+  "folio": "0001",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0001.g1.png",
+      "type": "frontispiece",
+      "bbox": [
+        44,
+        67,
+        2168,
+        3328
+      ],
+      "caption": "1570 Venetian Architectural Frontispiece (Dominico de' Franceschi, Venice)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

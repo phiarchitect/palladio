@@ -1,0 +1,7 @@
+:folio: 0012
+:page: pdf p.26
+:language: it
+:unit: book_01_orders_elements/ch15_doric
+:title: Cap. XV — Dell'Ordine Dorico
+
+**Cap. XV — Dell'Ordine Dorico.** Proporzione della colonna dorica (``7½–8 D``) e impiego della base attica.

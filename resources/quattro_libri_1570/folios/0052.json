@@ -1,0 +1,19 @@
+{
+  "folio": "0052",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0052.g1.png",
+      "type": "frontispiece",
+      "bbox": [
+        88,
+        135,
+        2124,
+        3260
+      ],
+      "caption": "Book III Frontispiece \u2014 Il Terzo Libro dell'Architettura (Venice, 1570)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

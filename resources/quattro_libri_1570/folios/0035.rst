@@ -1,0 +1,7 @@
+:folio: 0035
+:page: pdf p.51
+:language: it
+:unit: book_01_orders_elements/ch18_composite
+:title: Cap. XVIII — Dell'Ordine Composito
+
+**Misure del Piedistallo e della Base Composita.**

@@ -1,0 +1,7 @@
+:folio: 0046
+:page: pdf p.91
+:language: it
+:unit: book_02_villas_palaces/ch03_villa_rotonda
+:title: Cap. III — Villa di Monsignor Paolo Almerico ('La Rotonda', Vicenza)
+
+**Tavola della Villa Almerico Capra ('La Rotonda', Libro II, p. 19).** Pianta quotata in piedi vicentini (Sala ``P. 30``, Logge ``P. 30 × 12``, Stanze ``P. 26 × 15``, Camerini ``P. 15 × 11``) e prospetto-sezione.

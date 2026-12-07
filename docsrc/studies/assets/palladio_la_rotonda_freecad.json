@@ -1,0 +1,44 @@
+{
+  "schema": "phi_works.maker.palladio_monument.v1",
+  "units": "m",
+  "monument": "la_rotonda",
+  "components": [
+    "podium_stairs",
+    "villa_block",
+    "four_porticos_shafts",
+    "four_porticos_capitals",
+    "four_porticos_entablatures",
+    "four_porticos_pediments",
+    "hip_roof_drum_dome"
+  ],
+  "part_face_ranges": {
+    "podium_stairs": [
+      0,
+      636
+    ],
+    "villa_block": [
+      636,
+      1024
+    ],
+    "four_porticos_shafts": [
+      1024,
+      12640
+    ],
+    "four_porticos_capitals": [
+      12640,
+      28768
+    ],
+    "four_porticos_entablatures": [
+      28768,
+      28912
+    ],
+    "four_porticos_pediments": [
+      28912,
+      29216
+    ],
+    "hip_roof_drum_dome": [
+      29216,
+      30640
+    ]
+  }
+}

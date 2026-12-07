@@ -1,0 +1,7 @@
+:folio: 0007
+:page: pdf p.21
+:language: it
+:unit: book_01_orders_elements/ch14_tuscan
+:title: Cap. XIIII — Dell'Ordine Toscano
+
+**Tavola del Colonnato Toscano.** Intercolunnio ampio atto ad architravi lignei.

@@ -1,0 +1,19 @@
+{
+  "folio": "0028",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0028.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        132,
+        170,
+        2080,
+        3235
+      ],
+      "caption": "Book I, Ch. 17 \u2014 Corinthian Arcade Elevation",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

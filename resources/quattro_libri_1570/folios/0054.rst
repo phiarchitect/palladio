@@ -1,0 +1,7 @@
+:folio: 0054
+:page: pdf p.167
+:language: it
+:unit: book_03_bridges_basilicas/ch07_09_truss_bridges
+:title: Capi VII–IX — Ponte del Cismone, Invenzioni a Travatura & Ponte di Bassano
+
+**Cap. VII — Del Ponte del Cismone (Libro III, p. 15).** Luce libera di 100 piedi divisa in sei parti eguali, colonnelli sospesi con arpici di ferro, braccia diagonali e pianta dell'impalcato.

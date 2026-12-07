@@ -1,0 +1,39 @@
+{
+  "schema": "phi_works.maker.palladio_monument.v1",
+  "units": "m",
+  "monument": "cismone_bridge",
+  "components": [
+    "stone_abutments",
+    "deck_and_joists",
+    "bottom_chords",
+    "top_chords_rafters",
+    "king_queen_posts",
+    "covered_roof"
+  ],
+  "part_face_ranges": {
+    "stone_abutments": [
+      0,
+      96
+    ],
+    "deck_and_joists": [
+      96,
+      240
+    ],
+    "bottom_chords": [
+      240,
+      264
+    ],
+    "top_chords_rafters": [
+      264,
+      360
+    ],
+    "king_queen_posts": [
+      360,
+      844
+    ],
+    "covered_roof": [
+      844,
+      876
+    ]
+  }
+}

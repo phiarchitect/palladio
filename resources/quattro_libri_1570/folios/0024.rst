@@ -1,0 +1,7 @@
+:folio: 0024
+:page: pdf p.38
+:language: it
+:unit: book_01_orders_elements/ch16_ionic
+:title: Cap. XVI — Dell'Ordine Ionico & Della Voluta
+
+**Tavola della Voluta Ionica (p. 34)** — costruzione a dodici centri ``1–12`` nell'occhio ``S`` e profilo del balteo.

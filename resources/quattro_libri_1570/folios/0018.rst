@@ -1,0 +1,7 @@
+:folio: 0018
+:page: pdf p.32
+:language: it
+:unit: book_01_orders_elements/ch16_ionic
+:title: Cap. XVI — Dell'Ordine Ionico & Della Voluta
+
+**Cap. XVI — Dell'Ordine Ionico.** Proporzione di nove moduli (``9 D``) e intercolunnio eustilo.

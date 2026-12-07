@@ -1,0 +1,7 @@
+:folio: 0049
+:page: pdf p.125
+:language: it
+:unit: book_02_villas_palaces/ch14_villas_barbaro_malcontenta
+:title: Cap. XIIII — Villa Foscari ('La Malcontenta') e Ville del Veneto
+
+**Villa Veneta — Pianta simmetrica con pronao e ali laterali.**

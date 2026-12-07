@@ -1,0 +1,244 @@
+/* Interactive WebGL2 3D Architectural Explorer for phiarchitect/palladio */
+
+.palladio-3d-viewer {
+  margin: 1.5rem 0 2rem;
+  border: 1px solid rgba(201, 146, 26, 0.35);
+  border-radius: 10px;
+  background: #0e121a;
+  color: #f0eadc;
+  overflow: hidden;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.p3d-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 0.9rem;
+  padding: 0.65rem 0.95rem;
+  background: #141a26;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.p3d-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.p3d-title {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: #f4e9d3;
+  letter-spacing: 0.01em;
+}
+
+.p3d-subtitle {
+  font-size: 0.74rem;
+  color: #9ba8bc;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.p3d-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.p3d-btn {
+  appearance: none;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #1c2434;
+  color: #dce4f0;
+  border-radius: 5px;
+  padding: 0.28rem 0.56rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+}
+
+.p3d-btn:hover {
+  background: #273248;
+  border-color: rgba(235, 188, 92, 0.65);
+}
+
+.p3d-btn.is-active {
+  background: #c9921a;
+  color: #0e121a;
+  border-color: #ebbc5c;
+}
+
+.p3d-body {
+  display: grid;
+  grid-template-columns: 1fr 264px;
+  min-height: 540px;
+}
+
+@media (max-width: 860px) {
+  .p3d-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+.p3d-stage {
+  position: relative;
+  min-height: 540px;
+  background: radial-gradient(circle at 50% 35%, #1c2434 0%, #0d1118 100%);
+}
+
+.p3d-canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 540px;
+  cursor: grab;
+  touch-action: none;
+}
+
+.p3d-canvas:active {
+  cursor: grabbing;
+}
+
+.p3d-hud-bottom {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  pointer-events: none;
+}
+
+.p3d-hint {
+  font-size: 0.71rem;
+  color: #a9b6c9;
+  background: rgba(14, 18, 26, 0.78);
+  padding: 0.25rem 0.55rem;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.p3d-sidebar {
+  background: #121722;
+  border-left: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.72rem;
+  overflow-y: auto;
+  max-height: 580px;
+}
+
+.p3d-section-lbl {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: #ebbc5c;
+  margin-bottom: 0.25rem;
+}
+
+.p3d-slider-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.p3d-slider-hdr {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #dce4f0;
+}
+
+.p3d-slider {
+  width: 100%;
+  accent-color: #ebbc5c;
+  cursor: pointer;
+}
+
+.p3d-filter-pills,
+.p3d-shade-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem;
+}
+
+.p3d-comp-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.p3d-comp-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid transparent;
+  transition: background 0.12s, border-color 0.12s;
+}
+
+.p3d-comp-row:hover {
+  background: rgba(235, 188, 92, 0.1);
+}
+
+.p3d-comp-row.is-isolated {
+  background: rgba(201, 146, 26, 0.22);
+  border-color: rgba(235, 188, 92, 0.7);
+}
+
+.p3d-comp-eye {
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #9ba8bc;
+  cursor: pointer;
+  padding: 0 2px;
+  font-size: 0.8rem;
+  line-height: 1;
+}
+
+.p3d-comp-eye.is-off {
+  opacity: 0.3;
+}
+
+.p3d-comp-btn {
+  flex: 1;
+  text-align: left;
+  appearance: none;
+  border: none;
+  background: transparent;
+  color: #f0eadc;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.p3d-comp-name {
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.p3d-comp-meta {
+  font-size: 0.66rem;
+  color: #93a3ba;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.p3d-swatch {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}

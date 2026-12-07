@@ -1,0 +1,7 @@
+:folio: 0061
+:page: pdf p.193
+:language: it
+:unit: book_03_bridges_basilicas/ch20_basilica_palladiana
+:title: Cap. XX — Delle Basiliche de' Nostri Tempi, e di Quella di Vicenza
+
+**Cap. XX — Delle Basiliche de' Nostri Tempi, e de' Disegni di Quella di Vicenza (Libro III, p. 41).** Confronto tra basiliche antiche e moderne; la Basilica di Vicenza in pietra viva.

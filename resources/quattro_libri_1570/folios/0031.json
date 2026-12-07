@@ -1,0 +1,19 @@
+{
+  "folio": "0031",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0031.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        132,
+        169,
+        2080,
+        3226
+      ],
+      "caption": "Book I, Ch. 17 \u2014 Corinthian Two-Tier Acanthus Capital & Modillion Entablature",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

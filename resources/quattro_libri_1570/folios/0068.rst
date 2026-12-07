@@ -1,0 +1,7 @@
+:folio: 0068
+:page: pdf p.266
+:language: it
+:unit: book_04_ancient_temples/ch17_tempietto_bramante
+:title: Cap. XVII — Del Tempio di Bramante (San Pietro in Montorio)
+
+**Tavola II del Tempietto di Bramante (p. 66).** Sezione interna e prospetto esterno della cupola e del colonnato dorico.

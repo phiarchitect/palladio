@@ -1,0 +1,7 @@
+:folio: 0080
+:page: pdf p.334
+:language: it
+:unit: book_04_ancient_temples/ch28_maison_carree
+:title: Cap. XXVIII — Tempio di Nîmes (Maison Carrée) & Colophon del 1570
+
+**Colophon (1570).** *IL FINE DEL QVARTO LIBRO DELL'ARCHITETTVRA DI ANDREA PALLADIO. In Venetia, Appresso Domenico de' Franceschi, al Segno della Regina. M. D. LXX.*

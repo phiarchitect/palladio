@@ -1,0 +1,7 @@
+:folio: 0047
+:page: pdf p.90
+:language: it
+:unit: book_02_villas_palaces/ch03_villa_rotonda
+:title: Cap. III — Villa di Monsignor Paolo Almerico ('La Rotonda', Vicenza)
+
+**Testo di Andrea Palladio sulla Villa Almerico ('La Rotonda', Libro II, p. 18).** Sito sul monticello presso il Bacchiglione, logge su tutte quattro le facce, sala ritonda nel mezzo con lume di sopra.

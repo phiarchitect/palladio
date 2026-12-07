@@ -1,0 +1,7 @@
+:folio: 0039
+:page: pdf p.58
+:language: it
+:unit: book_01_orders_elements/ch21_24_harmonic_rooms
+:title: Capi XXI–XXIIII — Le Sette Forme delle Stanze, Altezze Armoniche & Volti
+
+**Cap. XXIII–XXIIII — Media Armonica (``6 × 12 → 8``) & Delle Sei Maniere de' Volti (p. 54).** Diagrammi geometrici dei volti applicati alle piante delle stanze.

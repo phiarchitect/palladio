@@ -1,0 +1,19 @@
+{
+  "folio": "0039",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0039.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        132,
+        1901,
+        2080,
+        3260
+      ],
+      "caption": "Book I, Ch. 24 \u2014 Six Renaissance Vault Geometries Applied to Room Plans",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

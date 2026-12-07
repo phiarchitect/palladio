@@ -1,0 +1,3 @@
+The **Doric Order** takes its name from the Dorians of Greece. Standing freestanding without piers, its column rises **seven and a half to eight diameters** (``7½–8 D``), carved with twenty sharp-arris flutes (*canali*).
+
+Although ancient Greek temples set Doric columns directly on the stylobate, an **Attic base** greatly enriches domestic works. Above the capital — divided into necking, three annulets, echinus, and abacus — the architrave carries projecting *regulae* and six *guttae* directly under each **triglyph**, alternating with square **metopes** carved with ox-skulls (*bucrania*) and libation bowls (*paterae*).

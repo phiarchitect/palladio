@@ -1,0 +1,19 @@
+{
+  "folio": "0030",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0030.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        132,
+        169,
+        2080,
+        3226
+      ],
+      "caption": "Book I, Ch. 17 \u2014 Corinthian Pedestal & Column Base",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

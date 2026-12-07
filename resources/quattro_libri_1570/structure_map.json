@@ -1,0 +1,934 @@
+{
+  "schema": "geometor.structure_map.v2",
+  "edition": "quattro_libri_1570",
+  "book_docsrc": "quattro_libri_1570",
+  "source": "palladio_1570_venice",
+  "collections": [
+    {
+      "path": "",
+      "layout": "book",
+      "type": "book",
+      "navigation": "header",
+      "order": 1,
+      "nav_title": "Four Books",
+      "breadcrumb_title": "Four Books",
+      "title": "The Four Books of Architecture",
+      "book_title": "The Four Books of Architecture",
+      "book_subtitle": "I Quattro Libri dell'Architettura \u2014 Orders, Villas, Truss Bridges & Ancient Temples",
+      "author": "Andrea Palladio",
+      "year": "1570",
+      "year_label": "Venice (1570 \u00b7 Dominico de' Franceschi)",
+      "languages": "English \u00b7 Italian (1570 Venice First Edition)",
+      "tracks": "English: index | Summary: summary",
+      "kicker": "Classical Architectural Orders \u00b7 Venice, 1570",
+      "excerpt": "Andrea Palladio's complete four-book High Renaissance architectural canon (Venice, 1570) \u2014 81 archival folios and 50 Venetian woodcuts spanning the Five Orders, Harmonic Rooms, La Rotonda, Cismone Truss Bridge, Basilica Palladiana, and The Pantheon.",
+      "featured_image": "front_matter/title_and_preface/0001.g1.png",
+      "card_image": "front_matter/title_and_preface/0001.g1.png",
+      "media_style": "dark-plate",
+      "featured": "true",
+      "rubric": "I Quattro Libri dell'Architettura (Venice, 1570)",
+      "title_page_lines": [
+        "**ANDREA PALLADIO \u00b7 I QUATTRO LIBRI DELL'ARCHITETTURA**",
+        "THE FOUR BOOKS OF ARCHITECTURE",
+        "|",
+        "Venice: Appresso Dominico de' Franceschi, 1570 (Getty Research Institute \u00b7 LCC ``NA2515``)"
+      ],
+      "intro": "Published in Venice in 1570, **Andrea Palladio's *Four Books of Architecture*** became the most influential architectural treatise in Western history \u2014 codifying the Five Classical Orders and harmonic room proportions (Book I), Palladio's own palaces and Veneto villas led by *La Rotonda* (Book II), engineered wooden truss bridges and Vicenza's *Basilica Palladiana* (Book III), and measured reconstructions of Rome's ancient temples led by *The Pantheon* (Book IV).\n\nThis Digital Scriptorium edition preserves **81 archival folios** and **50 inverted Venetian woodcut plates** from the 1570 first edition, paired with executable exact-rational 2D geometry and a **72-component watertight 3D studio** in :doc:`/studies/index`.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "front_matter",
+      "layout": "book",
+      "order": 1,
+      "nav_title": "Front Matter",
+      "title": "Front Matter \u2014 Title Page, Dedication & Preface",
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "1570 Venetian architectural frontispiece (Regina Virtus), dedication to Count Giacomo Angarano, and Book I preface on utility, durability, and beauty.",
+      "featured_image": "title_and_preface/0001.g1.png",
+      "card_image": "title_and_preface/0001.g1.png",
+      "media_style": "dark-plate",
+      "intro": "Frontispiece, patron dedication, and Palladio's opening preface establishing his Vitruvian and archaeological method.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "book_01_orders_elements",
+      "layout": "book",
+      "order": 2,
+      "nav_title": "Book I (Orders)",
+      "title": "Book I \u2014 The Five Orders, Harmonic Rooms & Elements",
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Tuscan, Doric, Ionic (with 12-point volute), Corinthian, and Composite orders in 60-minute diameter modules, seven ideal room shapes, three harmonic ceiling means, vaults, and spiral staircases.",
+      "featured_image": "ch16_ionic/0024.g1.png",
+      "card_image": "ch16_ionic/0024.g1.png",
+      "media_style": "dark-plate",
+      "intro": "Book I establishes the building grammar of classical architecture \u2014 from column diminution and the Five Orders to harmonic room ratios and vaulted ceilings.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "book_02_villas_palaces",
+      "layout": "book",
+      "order": 3,
+      "nav_title": "Book II (Villas)",
+      "title": "Book II \u2014 Town Palaces & Veneto Villas",
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Domestic symmetry and Palladio's celebrated residential masterpieces: Palazzo Chiericati, Villa Almerico Capra ('La Rotonda'), La Malcontenta, Villa Emo, and Villa Cornaro.",
+      "featured_image": "ch03_villa_rotonda/0046.g1.png",
+      "card_image": "ch03_villa_rotonda/0046.g1.png",
+      "media_style": "dark-plate",
+      "intro": "Book II unites temple geometry and harmonic domestic planning across Vicenza town palaces and Venetian country estates.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "book_03_bridges_basilicas",
+      "layout": "book",
+      "order": 4,
+      "nav_title": "Book III (Bridges & Basilica)",
+      "title": "Book III \u2014 Streets, Engineered Truss Bridges & Basilica Palladiana",
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Civic infrastructure led by the 100-foot Cismone clear-span wooden truss bridge, Ponte di Bassano, Palladio's stone bridge project, and Vicenza's Basilica Palladiana Serliana.",
+      "featured_image": "ch20_basilica_palladiana/0063.g1.png",
+      "card_image": "ch20_basilica_palladiana/0063.g1.png",
+      "media_style": "dark-plate",
+      "intro": "Book III documents Palladio's breakthroughs in structural timber truss engineering and monumental civic loggia design.",
+      "collection": {
+        "sort": "order"
+      }
+    },
+    {
+      "path": "book_04_ancient_temples",
+      "layout": "book",
+      "order": 5,
+      "nav_title": "Book IV (Ancient Temples)",
+      "title": "Book IV \u2014 Ancient Roman Temples & Bramante's Tempietto",
+      "tracks": "English: index | Summary: summary",
+      "excerpt": "Measured archaeological reconstructions of Rome's Pantheon (10 plates), Bramante's Tempietto, the circular Temple of Vesta at Tivoli, and N\u00eemes's Maison Carr\u00e9e.",
+      "featured_image": "ch20_pantheon_rome/0075.g1.png",
+      "card_image": "ch20_pantheon_rome/0075.g1.png",
+      "media_style": "dark-plate",
+      "intro": "Book IV preserves Palladio's exact field measurements of ancient Roman temples alongside Donato Bramante's High Renaissance Tempietto.",
+      "collection": {
+        "sort": "order"
+      }
+    }
+  ],
+  "folios": {
+    "0001": {
+      "unit": "front_matter/title_and_preface",
+      "order": 1,
+      "kind": "frontmatter",
+      "page": "pdf p.5",
+      "title": "Title Page, Dedication & Preface to the Readers",
+      "it_title": "Frontespizio, Dedica & Proemio a i Lettori",
+      "nav_title": "Title & Preface",
+      "language": "it"
+    },
+    "0002": {
+      "unit": "front_matter/title_and_preface",
+      "order": 1,
+      "kind": "frontmatter",
+      "page": "pdf p.7",
+      "title": "Title Page, Dedication & Preface to the Readers",
+      "it_title": "Frontespizio, Dedica & Proemio a i Lettori",
+      "nav_title": "Title & Preface",
+      "language": "it"
+    },
+    "0003": {
+      "unit": "front_matter/title_and_preface",
+      "order": 1,
+      "kind": "frontmatter",
+      "page": "pdf p.9",
+      "title": "Title Page, Dedication & Preface to the Readers",
+      "it_title": "Frontespizio, Dedica & Proemio a i Lettori",
+      "nav_title": "Title & Preface",
+      "language": "it"
+    },
+    "0004": {
+      "unit": "front_matter/title_and_preface",
+      "order": 1,
+      "kind": "frontmatter",
+      "page": "pdf p.10",
+      "title": "Title Page, Dedication & Preface to the Readers",
+      "it_title": "Frontespizio, Dedica & Proemio a i Lettori",
+      "nav_title": "Title & Preface",
+      "language": "it"
+    },
+    "0005": {
+      "unit": "book_01_orders_elements/ch12_13_five_orders",
+      "order": 1,
+      "kind": "body",
+      "page": "pdf p.19",
+      "title": "Chapters XII\u2013XIII \u2014 The Five Orders & Column Diminution",
+      "it_title": "Capi XII\u2013XIII \u2014 De i Cinque Ordini & Diminuzione delle Colonne",
+      "nav_title": "Five Orders Overview",
+      "language": "it"
+    },
+    "0006": {
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.20",
+      "title": "Chapter XIV \u2014 The Tuscan Order",
+      "it_title": "Cap. XIIII \u2014 Dell'Ordine Toscano",
+      "nav_title": "Tuscan Order",
+      "language": "it"
+    },
+    "0007": {
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.21",
+      "title": "Chapter XIV \u2014 The Tuscan Order",
+      "it_title": "Cap. XIIII \u2014 Dell'Ordine Toscano",
+      "nav_title": "Tuscan Order",
+      "language": "it"
+    },
+    "0008": {
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.22",
+      "title": "Chapter XIV \u2014 The Tuscan Order",
+      "it_title": "Cap. XIIII \u2014 Dell'Ordine Toscano",
+      "nav_title": "Tuscan Order",
+      "language": "it"
+    },
+    "0009": {
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.23",
+      "title": "Chapter XIV \u2014 The Tuscan Order",
+      "it_title": "Cap. XIIII \u2014 Dell'Ordine Toscano",
+      "nav_title": "Tuscan Order",
+      "language": "it"
+    },
+    "0010": {
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.24",
+      "title": "Chapter XIV \u2014 The Tuscan Order",
+      "it_title": "Cap. XIIII \u2014 Dell'Ordine Toscano",
+      "nav_title": "Tuscan Order",
+      "language": "it"
+    },
+    "0011": {
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.25",
+      "title": "Chapter XIV \u2014 The Tuscan Order",
+      "it_title": "Cap. XIIII \u2014 Dell'Ordine Toscano",
+      "nav_title": "Tuscan Order",
+      "language": "it"
+    },
+    "0012": {
+      "unit": "book_01_orders_elements/ch15_doric",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.26",
+      "title": "Chapter XV \u2014 The Doric Order",
+      "it_title": "Cap. XV \u2014 Dell'Ordine Dorico",
+      "nav_title": "Doric Order",
+      "language": "it"
+    },
+    "0013": {
+      "unit": "book_01_orders_elements/ch15_doric",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.27",
+      "title": "Chapter XV \u2014 The Doric Order",
+      "it_title": "Cap. XV \u2014 Dell'Ordine Dorico",
+      "nav_title": "Doric Order",
+      "language": "it"
+    },
+    "0014": {
+      "unit": "book_01_orders_elements/ch15_doric",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.28",
+      "title": "Chapter XV \u2014 The Doric Order",
+      "it_title": "Cap. XV \u2014 Dell'Ordine Dorico",
+      "nav_title": "Doric Order",
+      "language": "it"
+    },
+    "0015": {
+      "unit": "book_01_orders_elements/ch15_doric",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.29",
+      "title": "Chapter XV \u2014 The Doric Order",
+      "it_title": "Cap. XV \u2014 Dell'Ordine Dorico",
+      "nav_title": "Doric Order",
+      "language": "it"
+    },
+    "0016": {
+      "unit": "book_01_orders_elements/ch15_doric",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.30",
+      "title": "Chapter XV \u2014 The Doric Order",
+      "it_title": "Cap. XV \u2014 Dell'Ordine Dorico",
+      "nav_title": "Doric Order",
+      "language": "it"
+    },
+    "0017": {
+      "unit": "book_01_orders_elements/ch15_doric",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.31",
+      "title": "Chapter XV \u2014 The Doric Order",
+      "it_title": "Cap. XV \u2014 Dell'Ordine Dorico",
+      "nav_title": "Doric Order",
+      "language": "it"
+    },
+    "0018": {
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.32",
+      "title": "Chapter XVI \u2014 The Ionic Order & Twelve-Point Volute",
+      "it_title": "Cap. XVI \u2014 Dell'Ordine Ionico & Della Voluta",
+      "nav_title": "Ionic Order",
+      "language": "it"
+    },
+    "0019": {
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.33",
+      "title": "Chapter XVI \u2014 The Ionic Order & Twelve-Point Volute",
+      "it_title": "Cap. XVI \u2014 Dell'Ordine Ionico & Della Voluta",
+      "nav_title": "Ionic Order",
+      "language": "it"
+    },
+    "0020": {
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.34",
+      "title": "Chapter XVI \u2014 The Ionic Order & Twelve-Point Volute",
+      "it_title": "Cap. XVI \u2014 Dell'Ordine Ionico & Della Voluta",
+      "nav_title": "Ionic Order",
+      "language": "it"
+    },
+    "0021": {
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.35",
+      "title": "Chapter XVI \u2014 The Ionic Order & Twelve-Point Volute",
+      "it_title": "Cap. XVI \u2014 Dell'Ordine Ionico & Della Voluta",
+      "nav_title": "Ionic Order",
+      "language": "it"
+    },
+    "0022": {
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.36",
+      "title": "Chapter XVI \u2014 The Ionic Order & Twelve-Point Volute",
+      "it_title": "Cap. XVI \u2014 Dell'Ordine Ionico & Della Voluta",
+      "nav_title": "Ionic Order",
+      "language": "it"
+    },
+    "0023": {
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.37",
+      "title": "Chapter XVI \u2014 The Ionic Order & Twelve-Point Volute",
+      "it_title": "Cap. XVI \u2014 Dell'Ordine Ionico & Della Voluta",
+      "nav_title": "Ionic Order",
+      "language": "it"
+    },
+    "0024": {
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.38",
+      "title": "Chapter XVI \u2014 The Ionic Order & Twelve-Point Volute",
+      "it_title": "Cap. XVI \u2014 Dell'Ordine Ionico & Della Voluta",
+      "nav_title": "Ionic Order",
+      "language": "it"
+    },
+    "0025": {
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.40",
+      "title": "Chapter XVI \u2014 The Ionic Order & Twelve-Point Volute",
+      "it_title": "Cap. XVI \u2014 Dell'Ordine Ionico & Della Voluta",
+      "nav_title": "Ionic Order",
+      "language": "it"
+    },
+    "0026": {
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "order": 5,
+      "kind": "body",
+      "page": "pdf p.41",
+      "title": "Chapter XVII \u2014 The Corinthian Order",
+      "it_title": "Cap. XVII \u2014 Dell'Ordine Corintio",
+      "nav_title": "Corinthian Order",
+      "language": "it"
+    },
+    "0027": {
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "order": 5,
+      "kind": "body",
+      "page": "pdf p.42",
+      "title": "Chapter XVII \u2014 The Corinthian Order",
+      "it_title": "Cap. XVII \u2014 Dell'Ordine Corintio",
+      "nav_title": "Corinthian Order",
+      "language": "it"
+    },
+    "0028": {
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "order": 5,
+      "kind": "body",
+      "page": "pdf p.43",
+      "title": "Chapter XVII \u2014 The Corinthian Order",
+      "it_title": "Cap. XVII \u2014 Dell'Ordine Corintio",
+      "nav_title": "Corinthian Order",
+      "language": "it"
+    },
+    "0029": {
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "order": 5,
+      "kind": "body",
+      "page": "pdf p.44",
+      "title": "Chapter XVII \u2014 The Corinthian Order",
+      "it_title": "Cap. XVII \u2014 Dell'Ordine Corintio",
+      "nav_title": "Corinthian Order",
+      "language": "it"
+    },
+    "0030": {
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "order": 5,
+      "kind": "body",
+      "page": "pdf p.45",
+      "title": "Chapter XVII \u2014 The Corinthian Order",
+      "it_title": "Cap. XVII \u2014 Dell'Ordine Corintio",
+      "nav_title": "Corinthian Order",
+      "language": "it"
+    },
+    "0031": {
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "order": 5,
+      "kind": "body",
+      "page": "pdf p.47",
+      "title": "Chapter XVII \u2014 The Corinthian Order",
+      "it_title": "Cap. XVII \u2014 Dell'Ordine Corintio",
+      "nav_title": "Corinthian Order",
+      "language": "it"
+    },
+    "0032": {
+      "unit": "book_01_orders_elements/ch18_composite",
+      "order": 6,
+      "kind": "body",
+      "page": "pdf p.48",
+      "title": "Chapter XVIII \u2014 The Composite Order",
+      "it_title": "Cap. XVIII \u2014 Dell'Ordine Composito",
+      "nav_title": "Composite Order",
+      "language": "it"
+    },
+    "0033": {
+      "unit": "book_01_orders_elements/ch18_composite",
+      "order": 6,
+      "kind": "body",
+      "page": "pdf p.49",
+      "title": "Chapter XVIII \u2014 The Composite Order",
+      "it_title": "Cap. XVIII \u2014 Dell'Ordine Composito",
+      "nav_title": "Composite Order",
+      "language": "it"
+    },
+    "0034": {
+      "unit": "book_01_orders_elements/ch18_composite",
+      "order": 6,
+      "kind": "body",
+      "page": "pdf p.50",
+      "title": "Chapter XVIII \u2014 The Composite Order",
+      "it_title": "Cap. XVIII \u2014 Dell'Ordine Composito",
+      "nav_title": "Composite Order",
+      "language": "it"
+    },
+    "0035": {
+      "unit": "book_01_orders_elements/ch18_composite",
+      "order": 6,
+      "kind": "body",
+      "page": "pdf p.51",
+      "title": "Chapter XVIII \u2014 The Composite Order",
+      "it_title": "Cap. XVIII \u2014 Dell'Ordine Composito",
+      "nav_title": "Composite Order",
+      "language": "it"
+    },
+    "0036": {
+      "unit": "book_01_orders_elements/ch18_composite",
+      "order": 6,
+      "kind": "body",
+      "page": "pdf p.52",
+      "title": "Chapter XVIII \u2014 The Composite Order",
+      "it_title": "Cap. XVIII \u2014 Dell'Ordine Composito",
+      "nav_title": "Composite Order",
+      "language": "it"
+    },
+    "0037": {
+      "unit": "book_01_orders_elements/ch18_composite",
+      "order": 6,
+      "kind": "body",
+      "page": "pdf p.54",
+      "title": "Chapter XVIII \u2014 The Composite Order",
+      "it_title": "Cap. XVIII \u2014 Dell'Ordine Composito",
+      "nav_title": "Composite Order",
+      "language": "it"
+    },
+    "0081": {
+      "unit": "book_01_orders_elements/ch21_24_harmonic_rooms",
+      "order": 7,
+      "kind": "body",
+      "page": "pdf p.56",
+      "title": "Chapters XXI\u2013XXIV \u2014 Seven Ideal Room Shapes & Harmonic Ceiling Means",
+      "it_title": "Capi XXI\u2013XXIIII \u2014 Le Sette Forme delle Stanze, Altezze Armoniche & Volti",
+      "nav_title": "Harmonic Rooms & Vaults",
+      "language": "it"
+    },
+    "0038": {
+      "unit": "book_01_orders_elements/ch21_24_harmonic_rooms",
+      "order": 7,
+      "kind": "body",
+      "page": "pdf p.57",
+      "title": "Chapters XXI\u2013XXIV \u2014 Seven Ideal Room Shapes & Harmonic Ceiling Means",
+      "it_title": "Capi XXI\u2013XXIIII \u2014 Le Sette Forme delle Stanze, Altezze Armoniche & Volti",
+      "nav_title": "Harmonic Rooms & Vaults",
+      "language": "it"
+    },
+    "0039": {
+      "unit": "book_01_orders_elements/ch21_24_harmonic_rooms",
+      "order": 7,
+      "kind": "body",
+      "page": "pdf p.58",
+      "title": "Chapters XXI\u2013XXIV \u2014 Seven Ideal Room Shapes & Harmonic Ceiling Means",
+      "it_title": "Capi XXI\u2013XXIIII \u2014 Le Sette Forme delle Stanze, Altezze Armoniche & Volti",
+      "nav_title": "Harmonic Rooms & Vaults",
+      "language": "it"
+    },
+    "0040": {
+      "unit": "book_01_orders_elements/ch28_staircases",
+      "order": 8,
+      "kind": "body",
+      "page": "pdf p.66",
+      "title": "Chapter XXVIII \u2014 Spiral, Oval & Ceremonial Staircases",
+      "it_title": "Cap. XXVIII \u2014 Delle Scale, e Varie Maniere di Quelle",
+      "nav_title": "Staircases",
+      "language": "it"
+    },
+    "0041": {
+      "unit": "book_01_orders_elements/ch28_staircases",
+      "order": 8,
+      "kind": "body",
+      "page": "pdf p.70",
+      "title": "Chapter XXVIII \u2014 Spiral, Oval & Ceremonial Staircases",
+      "it_title": "Cap. XXVIII \u2014 Delle Scale, e Varie Maniere di Quelle",
+      "nav_title": "Staircases",
+      "language": "it"
+    },
+    "0042": {
+      "unit": "book_02_villas_palaces/ch01_02_domestic_order",
+      "order": 1,
+      "kind": "body",
+      "page": "pdf p.73",
+      "title": "Book II Frontispiece & Chapters I\u2013II \u2014 Domestic Decorum & Room Distribution",
+      "it_title": "Frontespizio del Libro Secondo & Capi I\u2013II \u2014 Del Decoro & Compartimento",
+      "nav_title": "Book II Frontispiece & Decorum",
+      "language": "it"
+    },
+    "0043": {
+      "unit": "book_02_villas_palaces/ch01_02_domestic_order",
+      "order": 1,
+      "kind": "body",
+      "page": "pdf p.75",
+      "title": "Book II Frontispiece & Chapters I\u2013II \u2014 Domestic Decorum & Room Distribution",
+      "it_title": "Frontespizio del Libro Secondo & Capi I\u2013II \u2014 Del Decoro & Compartimento",
+      "nav_title": "Book II Frontispiece & Decorum",
+      "language": "it"
+    },
+    "0044": {
+      "unit": "book_02_villas_palaces/ch03_palazzo_chiericati",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.78",
+      "title": "Chapter III \u2014 Palazzo Chiericati (Vicenza)",
+      "it_title": "Cap. III \u2014 Palazzo del Conte Girolamo Chiericati in Vicenza",
+      "nav_title": "Palazzo Chiericati",
+      "language": "it"
+    },
+    "0045": {
+      "unit": "book_02_villas_palaces/ch03_palazzo_chiericati",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.79",
+      "title": "Chapter III \u2014 Palazzo Chiericati (Vicenza)",
+      "it_title": "Cap. III \u2014 Palazzo del Conte Girolamo Chiericati in Vicenza",
+      "nav_title": "Palazzo Chiericati",
+      "language": "it"
+    },
+    "0047": {
+      "unit": "book_02_villas_palaces/ch03_villa_rotonda",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.90",
+      "title": "Chapter III \u2014 Villa Almerico Capra ('La Rotonda', Vicenza)",
+      "it_title": "Cap. III \u2014 Villa di Monsignor Paolo Almerico ('La Rotonda', Vicenza)",
+      "nav_title": "Villa La Rotonda",
+      "language": "it"
+    },
+    "0046": {
+      "unit": "book_02_villas_palaces/ch03_villa_rotonda",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.91",
+      "title": "Chapter III \u2014 Villa Almerico Capra ('La Rotonda', Vicenza)",
+      "it_title": "Cap. III \u2014 Villa di Monsignor Paolo Almerico ('La Rotonda', Vicenza)",
+      "nav_title": "Villa La Rotonda",
+      "language": "it"
+    },
+    "0048": {
+      "unit": "book_02_villas_palaces/ch14_villas_barbaro_malcontenta",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.124",
+      "title": "Chapter XIV \u2014 Villa Foscari ('La Malcontenta') & Veneto Villas",
+      "it_title": "Cap. XIIII \u2014 Villa Foscari ('La Malcontenta') e Ville del Veneto",
+      "nav_title": "Malcontenta & Pisani",
+      "language": "it"
+    },
+    "0049": {
+      "unit": "book_02_villas_palaces/ch14_villas_barbaro_malcontenta",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.125",
+      "title": "Chapter XIV \u2014 Villa Foscari ('La Malcontenta') & Veneto Villas",
+      "it_title": "Cap. XIIII \u2014 Villa Foscari ('La Malcontenta') e Ville del Veneto",
+      "nav_title": "Malcontenta & Pisani",
+      "language": "it"
+    },
+    "0050": {
+      "unit": "book_02_villas_palaces/ch14_villas_emo_cornaro",
+      "order": 5,
+      "kind": "body",
+      "page": "pdf p.127",
+      "title": "Chapter XIV \u2014 Villa Emo (Fanzolo) & Villa Cornaro (Piombino Dese)",
+      "it_title": "Cap. XIIII \u2014 Villa Emo a Fanzolo & Villa Cornaro a Piombino Dese",
+      "nav_title": "Villas Emo & Cornaro",
+      "language": "it"
+    },
+    "0051": {
+      "unit": "book_02_villas_palaces/ch14_villas_emo_cornaro",
+      "order": 5,
+      "kind": "body",
+      "page": "pdf p.131",
+      "title": "Chapter XIV \u2014 Villa Emo (Fanzolo) & Villa Cornaro (Piombino Dese)",
+      "it_title": "Cap. XIIII \u2014 Villa Emo a Fanzolo & Villa Cornaro a Piombino Dese",
+      "nav_title": "Villas Emo & Cornaro",
+      "language": "it"
+    },
+    "0052": {
+      "unit": "book_03_bridges_basilicas/ch01_streets_proemio",
+      "order": 1,
+      "kind": "body",
+      "page": "pdf p.153",
+      "title": "Book III Frontispiece & Proemio \u2014 Streets, Bridges & Public Works",
+      "it_title": "Frontespizio del Libro Terzo & Proemio \u2014 Vie, Ponti e Piazze",
+      "nav_title": "Book III Frontispiece & Roads",
+      "language": "it"
+    },
+    "0053": {
+      "unit": "book_03_bridges_basilicas/ch01_streets_proemio",
+      "order": 1,
+      "kind": "body",
+      "page": "pdf p.157",
+      "title": "Book III Frontispiece & Proemio \u2014 Streets, Bridges & Public Works",
+      "it_title": "Frontespizio del Libro Terzo & Proemio \u2014 Vie, Ponti e Piazze",
+      "nav_title": "Book III Frontispiece & Roads",
+      "language": "it"
+    },
+    "0054": {
+      "unit": "book_03_bridges_basilicas/ch07_09_truss_bridges",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.167",
+      "title": "Chapters VII\u2013IX \u2014 The Cismone & Bassano Engineered Wooden Truss Bridges",
+      "it_title": "Capi VII\u2013IX \u2014 Ponte del Cismone, Invenzioni a Travatura & Ponte di Bassano",
+      "nav_title": "Truss Bridges (Cismone)",
+      "language": "it"
+    },
+    "0055": {
+      "unit": "book_03_bridges_basilicas/ch07_09_truss_bridges",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.168",
+      "title": "Chapters VII\u2013IX \u2014 The Cismone & Bassano Engineered Wooden Truss Bridges",
+      "it_title": "Capi VII\u2013IX \u2014 Ponte del Cismone, Invenzioni a Travatura & Ponte di Bassano",
+      "nav_title": "Truss Bridges (Cismone)",
+      "language": "it"
+    },
+    "0056": {
+      "unit": "book_03_bridges_basilicas/ch07_09_truss_bridges",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.169",
+      "title": "Chapters VII\u2013IX \u2014 The Cismone & Bassano Engineered Wooden Truss Bridges",
+      "it_title": "Capi VII\u2013IX \u2014 Ponte del Cismone, Invenzioni a Travatura & Ponte di Bassano",
+      "nav_title": "Truss Bridges (Cismone)",
+      "language": "it"
+    },
+    "0057": {
+      "unit": "book_03_bridges_basilicas/ch07_09_truss_bridges",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.170",
+      "title": "Chapters VII\u2013IX \u2014 The Cismone & Bassano Engineered Wooden Truss Bridges",
+      "it_title": "Capi VII\u2013IX \u2014 Ponte del Cismone, Invenzioni a Travatura & Ponte di Bassano",
+      "nav_title": "Truss Bridges (Cismone)",
+      "language": "it"
+    },
+    "0058": {
+      "unit": "book_03_bridges_basilicas/ch07_09_truss_bridges",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.172",
+      "title": "Chapters VII\u2013IX \u2014 The Cismone & Bassano Engineered Wooden Truss Bridges",
+      "it_title": "Capi VII\u2013IX \u2014 Ponte del Cismone, Invenzioni a Travatura & Ponte di Bassano",
+      "nav_title": "Truss Bridges (Cismone)",
+      "language": "it"
+    },
+    "0059": {
+      "unit": "book_03_bridges_basilicas/ch13_stone_bridge",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.178",
+      "title": "Chapter XIII \u2014 Palladio's Monumental Stone Bridge Project (Rialto Ideal)",
+      "it_title": "Cap. XIII \u2014 Di un Ponte di Pietra di Mia Invenzione",
+      "nav_title": "Monumental Stone Bridge",
+      "language": "it"
+    },
+    "0060": {
+      "unit": "book_03_bridges_basilicas/ch13_stone_bridge",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.179",
+      "title": "Chapter XIII \u2014 Palladio's Monumental Stone Bridge Project (Rialto Ideal)",
+      "it_title": "Cap. XIII \u2014 Di un Ponte di Pietra di Mia Invenzione",
+      "nav_title": "Monumental Stone Bridge",
+      "language": "it"
+    },
+    "0061": {
+      "unit": "book_03_bridges_basilicas/ch20_basilica_palladiana",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.193",
+      "title": "Chapter XX \u2014 The Basilica Palladiana in Vicenza & the Serliana Motif",
+      "it_title": "Cap. XX \u2014 Delle Basiliche de' Nostri Tempi, e di Quella di Vicenza",
+      "nav_title": "Basilica Palladiana",
+      "language": "it"
+    },
+    "0062": {
+      "unit": "book_03_bridges_basilicas/ch20_basilica_palladiana",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.194",
+      "title": "Chapter XX \u2014 The Basilica Palladiana in Vicenza & the Serliana Motif",
+      "it_title": "Cap. XX \u2014 Delle Basiliche de' Nostri Tempi, e di Quella di Vicenza",
+      "nav_title": "Basilica Palladiana",
+      "language": "it"
+    },
+    "0063": {
+      "unit": "book_03_bridges_basilicas/ch20_basilica_palladiana",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.195",
+      "title": "Chapter XX \u2014 The Basilica Palladiana in Vicenza & the Serliana Motif",
+      "it_title": "Cap. XX \u2014 Delle Basiliche de' Nostri Tempi, e di Quella di Vicenza",
+      "nav_title": "Basilica Palladiana",
+      "language": "it"
+    },
+    "0064": {
+      "unit": "book_04_ancient_temples/ch01_05_temple_forms",
+      "order": 1,
+      "kind": "body",
+      "page": "pdf p.201",
+      "title": "Book IV Frontispiece & Proemio \u2014 Ancient Roman Temples",
+      "it_title": "Frontespizio del Libro Quarto & Proemio \u2014 I Tempij Antichi",
+      "nav_title": "Book IV Frontispiece & Temples",
+      "language": "it"
+    },
+    "0065": {
+      "unit": "book_04_ancient_temples/ch01_05_temple_forms",
+      "order": 1,
+      "kind": "body",
+      "page": "pdf p.203",
+      "title": "Book IV Frontispiece & Proemio \u2014 Ancient Roman Temples",
+      "it_title": "Frontespizio del Libro Quarto & Proemio \u2014 I Tempij Antichi",
+      "nav_title": "Book IV Frontispiece & Temples",
+      "language": "it"
+    },
+    "0066": {
+      "unit": "book_04_ancient_temples/ch17_tempietto_bramante",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.264",
+      "title": "Chapter XVII \u2014 Donato Bramante's Tempietto (San Pietro in Montorio, Rome)",
+      "it_title": "Cap. XVII \u2014 Del Tempio di Bramante (San Pietro in Montorio)",
+      "nav_title": "Bramante's Tempietto",
+      "language": "it"
+    },
+    "0067": {
+      "unit": "book_04_ancient_temples/ch17_tempietto_bramante",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.265",
+      "title": "Chapter XVII \u2014 Donato Bramante's Tempietto (San Pietro in Montorio, Rome)",
+      "it_title": "Cap. XVII \u2014 Del Tempio di Bramante (San Pietro in Montorio)",
+      "nav_title": "Bramante's Tempietto",
+      "language": "it"
+    },
+    "0068": {
+      "unit": "book_04_ancient_temples/ch17_tempietto_bramante",
+      "order": 2,
+      "kind": "body",
+      "page": "pdf p.266",
+      "title": "Chapter XVII \u2014 Donato Bramante's Tempietto (San Pietro in Montorio, Rome)",
+      "it_title": "Cap. XVII \u2014 Del Tempio di Bramante (San Pietro in Montorio)",
+      "nav_title": "Bramante's Tempietto",
+      "language": "it"
+    },
+    "0069": {
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.273",
+      "title": "Chapter XX \u2014 The Pantheon in Rome ('La Rotonda')",
+      "it_title": "Cap. XX \u2014 Del Pantheon hoggi detto La Ritonda",
+      "nav_title": "The Pantheon (Rome)",
+      "language": "it"
+    },
+    "0070": {
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.274",
+      "title": "Chapter XX \u2014 The Pantheon in Rome ('La Rotonda')",
+      "it_title": "Cap. XX \u2014 Del Pantheon hoggi detto La Ritonda",
+      "nav_title": "The Pantheon (Rome)",
+      "language": "it"
+    },
+    "0071": {
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.275",
+      "title": "Chapter XX \u2014 The Pantheon in Rome ('La Rotonda')",
+      "it_title": "Cap. XX \u2014 Del Pantheon hoggi detto La Ritonda",
+      "nav_title": "The Pantheon (Rome)",
+      "language": "it"
+    },
+    "0072": {
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.276",
+      "title": "Chapter XX \u2014 The Pantheon in Rome ('La Rotonda')",
+      "it_title": "Cap. XX \u2014 Del Pantheon hoggi detto La Ritonda",
+      "nav_title": "The Pantheon (Rome)",
+      "language": "it"
+    },
+    "0073": {
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.277",
+      "title": "Chapter XX \u2014 The Pantheon in Rome ('La Rotonda')",
+      "it_title": "Cap. XX \u2014 Del Pantheon hoggi detto La Ritonda",
+      "nav_title": "The Pantheon (Rome)",
+      "language": "it"
+    },
+    "0074": {
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.278",
+      "title": "Chapter XX \u2014 The Pantheon in Rome ('La Rotonda')",
+      "it_title": "Cap. XX \u2014 Del Pantheon hoggi detto La Ritonda",
+      "nav_title": "The Pantheon (Rome)",
+      "language": "it"
+    },
+    "0075": {
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.281",
+      "title": "Chapter XX \u2014 The Pantheon in Rome ('La Rotonda')",
+      "it_title": "Cap. XX \u2014 Del Pantheon hoggi detto La Ritonda",
+      "nav_title": "The Pantheon (Rome)",
+      "language": "it"
+    },
+    "0076": {
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "order": 3,
+      "kind": "body",
+      "page": "pdf p.283",
+      "title": "Chapter XX \u2014 The Pantheon in Rome ('La Rotonda')",
+      "it_title": "Cap. XX \u2014 Del Pantheon hoggi detto La Ritonda",
+      "nav_title": "The Pantheon (Rome)",
+      "language": "it"
+    },
+    "0077": {
+      "unit": "book_04_ancient_temples/ch23_vesta_tivoli",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.290",
+      "title": "Chapter XXIII \u2014 Circular Temple of Vesta at Tivoli",
+      "it_title": "Cap. XXIII \u2014 Del Tempio di Vesta a Tivoli",
+      "nav_title": "Temple of Vesta (Tivoli)",
+      "language": "it"
+    },
+    "0078": {
+      "unit": "book_04_ancient_temples/ch23_vesta_tivoli",
+      "order": 4,
+      "kind": "body",
+      "page": "pdf p.292",
+      "title": "Chapter XXIII \u2014 Circular Temple of Vesta at Tivoli",
+      "it_title": "Cap. XXIII \u2014 Del Tempio di Vesta a Tivoli",
+      "nav_title": "Temple of Vesta (Tivoli)",
+      "language": "it"
+    },
+    "0079": {
+      "unit": "book_04_ancient_temples/ch28_maison_carree",
+      "order": 5,
+      "kind": "body",
+      "page": "pdf p.313",
+      "title": "Chapter XXVIII \u2014 Maison Carr\u00e9e (N\u00eemes) & 1570 Venetian Colophon",
+      "it_title": "Cap. XXVIII \u2014 Tempio di N\u00eemes (Maison Carr\u00e9e) & Colophon del 1570",
+      "nav_title": "Maison Carr\u00e9e & Colophon",
+      "language": "it"
+    },
+    "0080": {
+      "unit": "book_04_ancient_temples/ch28_maison_carree",
+      "order": 5,
+      "kind": "body",
+      "page": "pdf p.334",
+      "title": "Chapter XXVIII \u2014 Maison Carr\u00e9e (N\u00eemes) & 1570 Venetian Colophon",
+      "it_title": "Cap. XXVIII \u2014 Tempio di N\u00eemes (Maison Carr\u00e9e) & Colophon del 1570",
+      "nav_title": "Maison Carr\u00e9e & Colophon",
+      "language": "it"
+    }
+  }
+}

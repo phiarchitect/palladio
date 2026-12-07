@@ -1,0 +1,7 @@
+:folio: 0055
+:page: pdf p.168
+:language: it
+:unit: book_03_bridges_basilicas/ch07_09_truss_bridges
+:title: Capi VII–IX — Ponte del Cismone, Invenzioni a Travatura & Ponte di Bassano
+
+**Cap. VIII — Legenda delle lettere ``A–K`` del Ponte del Cismone e introduzione alle tre nuove invenzioni a travatura.**

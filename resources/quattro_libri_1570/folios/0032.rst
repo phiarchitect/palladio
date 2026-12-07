@@ -1,0 +1,7 @@
+:folio: 0032
+:page: pdf p.48
+:language: it
+:unit: book_01_orders_elements/ch18_composite
+:title: Cap. XVIII — Dell'Ordine Composito
+
+**Cap. XVIII — Dell'Ordine Composito.** Proporzione di dieci moduli (``10 D``) e piedistallo del terzo.

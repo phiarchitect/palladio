@@ -1,0 +1,7 @@
+:folio: 0001
+:page: pdf p.5
+:language: it
+:unit: front_matter/title_and_preface
+:title: Frontespizio, Dedica & Proemio a i Lettori
+
+**I QVATTRO LIBRI DELL'ARCHITETTVRA** di Andrea Palladio. *In Venetia, Appresso Dominico de' Franceschi, 1570.* (Frontespizio architettonico con l'insegna *Regina Virtus*.)

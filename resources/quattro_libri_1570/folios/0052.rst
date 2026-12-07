@@ -1,0 +1,7 @@
+:folio: 0052
+:page: pdf p.153
+:language: it
+:unit: book_03_bridges_basilicas/ch01_streets_proemio
+:title: Frontespizio del Libro Terzo & Proemio — Vie, Ponti e Piazze
+
+**Il Terzo Libro dell'Architettura di Andrea Palladio** (Frontespizio, Venezia, 1570).

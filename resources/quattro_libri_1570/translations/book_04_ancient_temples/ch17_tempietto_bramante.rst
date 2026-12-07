@@ -1,0 +1,3 @@
+Tracing the rebirth of true classical architecture after centuries of darkness, Palladio honors **Donato Bramante** as the first modern master to restore ancient beauty — followed by Michelangelo Buonarroti, Jacopo Sansovino, Baldassare Peruzzi, Antonio da Sangallo, Michele Sanmicheli, Sebastiano Serlio, Giorgio Vasari, and **Jacopo Barozzi da Vignola**.
+
+Because Bramante's circular Doric **Tempietto** on the Janiculum (commemorating St. Peter's martyrdom) equals antiquity itself, Palladio places its plan (folio ``0067``) and half-section domed elevation (folio ``0068``) directly among Rome's classical temples — sixteen granite Doric columns with marble bases and capitals supporting a drum balustrade and hemispherical dome.

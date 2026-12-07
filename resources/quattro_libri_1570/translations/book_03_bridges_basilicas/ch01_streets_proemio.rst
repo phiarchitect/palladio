@@ -1,0 +1,1 @@
+The Third Book turns from private dwellings to the public works that bind a commonwealth together: military and civic roads paved in polygonal stone, wooden and masonry bridges spanning alpine torrents without mid-stream obstruction, urban piazzas framed by continuous porticos, and modern public basilicas.

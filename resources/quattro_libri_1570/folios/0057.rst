@@ -1,0 +1,7 @@
+:folio: 0057
+:page: pdf p.170
+:language: it
+:unit: book_03_bridges_basilicas/ch07_09_truss_bridges
+:title: Capi VII–IX — Ponte del Cismone, Invenzioni a Travatura & Ponte di Bassano
+
+**Cap. VIII — Ponte ad Arco Reticolare Ligneo con controventi.**

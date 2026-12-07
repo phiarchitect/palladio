@@ -1,0 +1,7 @@
+:folio: 0073
+:page: pdf p.277
+:language: it
+:unit: book_04_ancient_temples/ch20_pantheon_rome
+:title: Cap. XX — Del Pantheon hoggi detto La Ritonda
+
+**Tavola III del Pantheon (p. 77).** Sezione longitudinale attraverso il pronao e la rotonda.

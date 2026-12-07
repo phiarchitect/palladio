@@ -1,0 +1,7 @@
+:folio: 0065
+:page: pdf p.203
+:language: it
+:unit: book_04_ancient_temples/ch01_05_temple_forms
+:title: Frontespizio del Libro Quarto & Proemio — I Tempij Antichi
+
+**Proemio del Quarto Libro.** Dell'eccellenza dei tempij antichi e del loro rilievo sistematico.

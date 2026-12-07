@@ -1,0 +1,7 @@
+:folio: 0036
+:page: pdf p.52
+:language: it
+:unit: book_01_orders_elements/ch18_composite
+:title: Cap. XVIII — Dell'Ordine Composito
+
+**Tavola del Piedistallo Composito.**

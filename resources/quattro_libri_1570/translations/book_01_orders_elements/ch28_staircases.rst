@@ -1,0 +1,1 @@
+Staircases deserve utmost care in placement, light, and ease of ascent. Palladio illustrates circular and oval helical stairs — both around a solid central column and around an open hollow well illuminated from overhead — alongside grand straight and double-return staircases that open ceremonially onto upper *loggie*.

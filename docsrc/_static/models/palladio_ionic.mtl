@@ -1,0 +1,54 @@
+# Andrea Palladio (1570) — ionic Order Materials
+newmtl pedestal_base
+Ka 0.190 0.180 0.163
+Kd 0.760 0.720 0.650
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl pedestal_dado
+Ka 0.203 0.193 0.175
+Kd 0.810 0.770 0.700
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl pedestal_cornice
+Ka 0.212 0.203 0.182
+Kd 0.850 0.810 0.730
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl column_base
+Ka 0.217 0.207 0.190
+Kd 0.870 0.830 0.760
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl column_shaft
+Ka 0.228 0.217 0.200
+Kd 0.910 0.870 0.800
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl column_capital
+Ka 0.223 0.203 0.165
+Kd 0.890 0.810 0.660
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl architrave
+Ka 0.212 0.203 0.182
+Kd 0.850 0.810 0.730
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl frieze
+Ka 0.200 0.188 0.168
+Kd 0.800 0.750 0.670
+Ks 0.14 0.13 0.12
+Ns 32.0
+
+newmtl cornice
+Ka 0.220 0.210 0.190
+Kd 0.880 0.840 0.760
+Ks 0.14 0.13 0.12
+Ns 32.0

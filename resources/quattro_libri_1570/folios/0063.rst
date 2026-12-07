@@ -1,0 +1,7 @@
+:folio: 0063
+:page: pdf p.195
+:language: it
+:unit: book_03_bridges_basilicas/ch20_basilica_palladiana
+:title: Cap. XX — Delle Basiliche de' Nostri Tempi, e di Quella di Vicenza
+
+**Tavola II della Basilica Palladiana (p. 43).** Alzato ingrandito a due ordini con serliane doriche e ioniche, oculi nei pennacchi, bucrani nel fregio e balaustra sommitale.

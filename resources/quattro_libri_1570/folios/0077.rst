@@ -1,0 +1,7 @@
+:folio: 0077
+:page: pdf p.290
+:language: it
+:unit: book_04_ancient_temples/ch23_vesta_tivoli
+:title: Cap. XXIII — Del Tempio di Vesta a Tivoli
+
+**Cap. XXIII — Del Tempio di Vesta a Tivoli.** Descrizione del tempio circolare periptero.

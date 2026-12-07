@@ -1,0 +1,7 @@
+:folio: 0051
+:page: pdf p.131
+:language: it
+:unit: book_02_villas_palaces/ch14_villas_emo_cornaro
+:title: Cap. XIIII — Villa Emo a Fanzolo & Villa Cornaro a Piombino Dese
+
+**Villa Cornaro a Piombino Dese — Pianta e Prospetto a doppia loggia sovrapposta.**

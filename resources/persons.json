@@ -1,0 +1,46 @@
+{
+  "persons": [
+    {
+      "id": "andrea-palladio",
+      "name": "Andrea Palladio",
+      "years": "1508–1580",
+      "role": "Primary Author & Architect",
+      "work": "I Quattro Libri dell'Architettura (Venice, 1570)"
+    },
+    {
+      "id": "marcus-vitruvius-pollio",
+      "name": "Marcus Vitruvius Pollio",
+      "years": "ca. 80–15 BCE",
+      "role": "Ancient Master & Theoretical Source",
+      "work": "De Architectura"
+    },
+    {
+      "id": "daniele-barbaro",
+      "name": "Daniele Barbaro",
+      "years": "1514–1570",
+      "role": "Patron & Vitruvius Commentator",
+      "work": "I dieci libri dell'architettura di M. Vitruvio (1556/1567) & Villa Barbaro at Maser"
+    },
+    {
+      "id": "paolo-almerico",
+      "name": "Canon Paolo Almerico",
+      "years": "1514–1589",
+      "role": "Patron",
+      "work": "Villa Almerico Capra ('La Rotonda', Vicenza)"
+    },
+    {
+      "id": "donato-bramante",
+      "name": "Donato Bramante",
+      "years": "1444–1514",
+      "role": "High Renaissance Architect",
+      "work": "Tempietto of San Pietro in Montorio (Book IV, Ch. 17)"
+    },
+    {
+      "id": "dominico-de-franceschi",
+      "name": "Dominico de' Franceschi",
+      "years": "fl. 1560–1575",
+      "role": "Venetian Printer & Publisher",
+      "work": "First Edition Printer of I Quattro Libri (1570)"
+    }
+  ]
+}

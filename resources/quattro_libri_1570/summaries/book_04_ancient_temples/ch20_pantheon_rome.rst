@@ -1,0 +1,1 @@
+Palladio's monumental ten-plate archaeological survey of the Pantheon: Agrippa's inscription, octastyle Corinthian portico, double-pediment avant-corps, spherical interior equality (height = diameter), 7-stepped exterior dome, and open oculus.

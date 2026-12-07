@@ -1,0 +1,7 @@
+:folio: 0040
+:page: pdf p.66
+:language: it
+:unit: book_01_orders_elements/ch28_staircases
+:title: Cap. XXVIII — Delle Scale, e Varie Maniere di Quelle
+
+**Cap. XXVIII — Piante di Scale a Lumaca Rotonde e Ovali** (con colonna centrale e col vacuo nel mezzo).

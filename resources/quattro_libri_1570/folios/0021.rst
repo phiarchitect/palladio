@@ -1,0 +1,7 @@
+:folio: 0021
+:page: pdf p.35
+:language: it
+:unit: book_01_orders_elements/ch16_ionic
+:title: Cap. XVI — Dell'Ordine Ionico & Della Voluta
+
+**Misure del Piedistallo, della Base e del Capitello Ionico.**

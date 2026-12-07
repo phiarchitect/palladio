@@ -1,0 +1,7 @@
+:folio: 0010
+:page: pdf p.24
+:language: it
+:unit: book_01_orders_elements/ch14_tuscan
+:title: Cap. XIIII — Dell'Ordine Toscano
+
+**Tavola dei profili del Piedistallo e della Base Toscana** (plinto, toro e listello).

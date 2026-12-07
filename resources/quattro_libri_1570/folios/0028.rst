@@ -1,0 +1,7 @@
+:folio: 0028
+:page: pdf p.43
+:language: it
+:unit: book_01_orders_elements/ch17_corinthian
+:title: Cap. XVII — Dell'Ordine Corintio
+
+**Tavola dell'Arco Corintio con Piedistalli.**

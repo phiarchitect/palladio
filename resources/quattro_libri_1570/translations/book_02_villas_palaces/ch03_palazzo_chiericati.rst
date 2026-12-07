@@ -1,0 +1,1 @@
+Built for Count Girolamo Chiericati along a spacious urban piazza in Vicenza, **Palazzo Chiericati** projects a continuous public colonnade along the street front: a sturdy **Doric loggia** on the lower level bearing a luminous **Ionic colonnade** and piano nobile hall above, bridging private residence and civic forum.

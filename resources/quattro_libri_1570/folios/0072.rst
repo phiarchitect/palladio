@@ -1,0 +1,7 @@
+:folio: 0072
+:page: pdf p.276
+:language: it
+:unit: book_04_ancient_temples/ch20_pantheon_rome
+:title: Cap. XX — Del Pantheon hoggi detto La Ritonda
+
+**Tavola II del Pantheon (p. 76).** Prospetto esterno col doppio frontone e i sette gradoni della cupola.

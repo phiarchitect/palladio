@@ -1,0 +1,19 @@
+{
+  "folio": "0042",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0042.g1.png",
+      "type": "frontispiece",
+      "bbox": [
+        88,
+        135,
+        2124,
+        3260
+      ],
+      "caption": "Book II Frontispiece \u2014 Il Secondo Libro dell'Architettura (Venice, 1570)",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

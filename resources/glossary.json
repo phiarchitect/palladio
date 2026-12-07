@@ -1,0 +1,29 @@
+{
+  "terms": [
+    {
+      "id": "modulo-palladiano",
+      "term": "Palladian Module (60 Minutes)",
+      "definition": "Palladio's base proportional unit equal to one full lower column diameter (D = 60 minutes) for Tuscan, Ionic, Corinthian, and Composite orders (and half-diameter for Doric), contrasting with Vignola's half-diameter radius module."
+    },
+    {
+      "id": "harmonic-means",
+      "term": "Arithmetic, Geometric & Harmonic Means",
+      "definition": "Palladio's Book I Ch. 23 three proportional ceiling height formulas for vaulted rooms of width a and length b: Arithmetic (a+b)/2, Geometric sqrt(ab), and Harmonic 2ab/(a+b)."
+    },
+    {
+      "id": "serliana",
+      "term": "Serliana (Palladian Motif)",
+      "definition": "Tripartite arched bay codified in Palladio's Basilica Palladiana (Book III Ch. 20), pairing a central semicircular arch with flanking flat-lintel openings and pierced spandrel oculi."
+    },
+    {
+      "id": "la-rotonda",
+      "term": "Villa Almerico Capra ('La Rotonda')",
+      "definition": "Palladio's centrally planned cubic villa outside Vicenza (Book II Ch. 3), uniting four identical hexastyle Ionic temple porticos around a circular domed central hall."
+    },
+    {
+      "id": "truss-bridge",
+      "term": "Palladian Wooden Truss Bridge",
+      "definition": "Book III Ch. 7–8 triangulated timber frame bridge (Cismone & Bassano) distributing river spans without mid-channel piers via king/queen posts and diagonal compression struts."
+    }
+  ]
+}

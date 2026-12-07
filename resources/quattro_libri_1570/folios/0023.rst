@@ -1,0 +1,7 @@
+:folio: 0023
+:page: pdf p.37
+:language: it
+:unit: book_01_orders_elements/ch16_ionic
+:title: Cap. XVI — Dell'Ordine Ionico & Della Voluta
+
+**Regola geometrica per descrivere la Voluta del Capitello Ionico** (linea del cateto e occhio diviso in dodici centri).

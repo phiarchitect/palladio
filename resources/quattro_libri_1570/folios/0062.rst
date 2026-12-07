@@ -1,0 +1,7 @@
+:folio: 0062
+:page: pdf p.194
+:language: it
+:unit: book_03_bridges_basilicas/ch20_basilica_palladiana
+:title: Cap. XX — Delle Basiliche de' Nostri Tempi, e di Quella di Vicenza
+
+**Tavola I della Basilica Palladiana.** Pianta del palazzo e prospetto complessivo delle logge.

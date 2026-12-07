@@ -1,0 +1,72 @@
+{
+  "schema": "ingetrazo.ifc_palladio_monument.v1",
+  "source": "phiarchitect/palladio",
+  "ifc_entity": "IfcBuilding",
+  "monument": "la_rotonda",
+  "watertight": true,
+  "mesh_stats": {
+    "components": 7,
+    "vertices": 16404,
+    "faces": 30640,
+    "unpaired_edges": 0,
+    "non_manifold_edges": 0
+  },
+  "ifc_elements": [
+    {
+      "part": "podium_stairs",
+      "title": "Podium & Four Grand Staircases",
+      "ifc_class": "IfcStair",
+      "vertices": 424,
+      "faces": 636,
+      "watertight": true
+    },
+    {
+      "part": "villa_block",
+      "title": "Cubic Piano Nobile Block",
+      "ifc_class": "IfcWall",
+      "vertices": 264,
+      "faces": 388,
+      "watertight": true
+    },
+    {
+      "part": "four_porticos_shafts",
+      "title": "Four Porticos \u2014 24 Ionic Shafts",
+      "ifc_class": "IfcColumn",
+      "vertices": 5968,
+      "faces": 11616,
+      "watertight": true
+    },
+    {
+      "part": "four_porticos_capitals",
+      "title": "Four Porticos \u2014 24 Ionic Capitals",
+      "ifc_class": "IfcColumn",
+      "vertices": 8736,
+      "faces": 16128,
+      "watertight": true
+    },
+    {
+      "part": "four_porticos_entablatures",
+      "title": "Four Portico Entablatures",
+      "ifc_class": "IfcBeam",
+      "vertices": 96,
+      "faces": 144,
+      "watertight": true
+    },
+    {
+      "part": "four_porticos_pediments",
+      "title": "Four Pediments & 12 Acroteria",
+      "ifc_class": "IfcRoof",
+      "vertices": 200,
+      "faces": 304,
+      "watertight": true
+    },
+    {
+      "part": "hip_roof_drum_dome",
+      "title": "Hip Roof, Rotunda Drum & Dome",
+      "ifc_class": "IfcRoof",
+      "vertices": 716,
+      "faces": 1424,
+      "watertight": true
+    }
+  ]
+}

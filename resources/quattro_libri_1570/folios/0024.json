@@ -1,0 +1,19 @@
+{
+  "folio": "0024",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0024.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        110,
+        135,
+        2124,
+        3294
+      ],
+      "caption": "Book I, Ch. 16 \u2014 Palladio's Twelve-Point Ionic Volute Spiral Construction",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

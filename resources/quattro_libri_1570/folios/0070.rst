@@ -1,0 +1,7 @@
+:folio: 0070
+:page: pdf p.274
+:language: it
+:unit: book_04_ancient_temples/ch20_pantheon_rome
+:title: Cap. XX — Del Pantheon hoggi detto La Ritonda
+
+**Indice e legenda delle dieci tavole del Pantheon (p. 74).**

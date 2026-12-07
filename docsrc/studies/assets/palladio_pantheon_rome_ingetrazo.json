@@ -1,0 +1,72 @@
+{
+  "schema": "ingetrazo.ifc_palladio_monument.v1",
+  "source": "phiarchitect/palladio",
+  "ifc_entity": "IfcBuilding",
+  "monument": "pantheon_rome",
+  "watertight": true,
+  "mesh_stats": {
+    "components": 7,
+    "vertices": 6706,
+    "faces": 13048,
+    "unpaired_edges": 0,
+    "non_manifold_edges": 0
+  },
+  "ifc_elements": [
+    {
+      "part": "crepidoma_podium",
+      "title": "Portico Podium & Rotunda Base",
+      "ifc_class": "IfcSlab",
+      "vertices": 82,
+      "faces": 156,
+      "watertight": true
+    },
+    {
+      "part": "rotunda_drum",
+      "title": "Ringed Circular Rotunda Drum",
+      "ifc_class": "IfcWall",
+      "vertices": 864,
+      "faces": 1728,
+      "watertight": true
+    },
+    {
+      "part": "intermediate_block",
+      "title": "Double-Pediment Avant-Corps",
+      "ifc_class": "IfcWall",
+      "vertices": 22,
+      "faces": 32,
+      "watertight": true
+    },
+    {
+      "part": "octastyle_portico_shafts",
+      "title": "Octastyle Portico \u2014 16 Shafts",
+      "ifc_class": "IfcColumn",
+      "vertices": 2144,
+      "faces": 4096,
+      "watertight": true
+    },
+    {
+      "part": "octastyle_portico_capitals",
+      "title": "16 Corinthian Capitals",
+      "ifc_class": "IfcColumn",
+      "vertices": 1888,
+      "faces": 3648,
+      "watertight": true
+    },
+    {
+      "part": "portico_entablature_pediment",
+      "title": "Portico Entablature & Pediment",
+      "ifc_class": "IfcRoof",
+      "vertices": 50,
+      "faces": 76,
+      "watertight": true
+    },
+    {
+      "part": "stepped_coffered_dome",
+      "title": "7-Stepped Dome & Open Oculus",
+      "ifc_class": "IfcRoof",
+      "vertices": 1656,
+      "faces": 3312,
+      "watertight": true
+    }
+  ]
+}

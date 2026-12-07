@@ -1,0 +1,3 @@
+The **Corinthian Order** is the most ornate of the Greek canons, slender and festive in bearing. Its column rises **nine and a half diameters** (``9½ D``), resting on a pedestal equal to one-quarter of the column height and carrying twenty-four deep flutes.
+
+Its sculpted capital rises **one and one-sixth diameters** (``1 1/6 D``): two staggered tiers of eight curving acanthus leaves embrace the bell (*campana*), sending corner helices up beneath a **concave-sided abacus** centered by a carved rosette (*fiore*). The entablature equals one-fifth of the column height, crowned by sculpted S-scroll modillions.

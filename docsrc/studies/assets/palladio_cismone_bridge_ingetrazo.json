@@ -1,0 +1,64 @@
+{
+  "schema": "ingetrazo.ifc_palladio_monument.v1",
+  "source": "phiarchitect/palladio",
+  "ifc_entity": "IfcBuilding",
+  "monument": "cismone_bridge",
+  "watertight": true,
+  "mesh_stats": {
+    "components": 6,
+    "vertices": 568,
+    "faces": 876,
+    "unpaired_edges": 0,
+    "non_manifold_edges": 0
+  },
+  "ifc_elements": [
+    {
+      "part": "stone_abutments",
+      "title": "Masonry River Abutments",
+      "ifc_class": "IfcFooting",
+      "vertices": 64,
+      "faces": 96,
+      "watertight": true
+    },
+    {
+      "part": "deck_and_joists",
+      "title": "Carriageway Deck & Joists",
+      "ifc_class": "IfcSlab",
+      "vertices": 96,
+      "faces": 144,
+      "watertight": true
+    },
+    {
+      "part": "bottom_chords",
+      "title": "Tension Bottom Tie-Beams",
+      "ifc_class": "IfcBeam",
+      "vertices": 16,
+      "faces": 24,
+      "watertight": true
+    },
+    {
+      "part": "top_chords_rafters",
+      "title": "Compression Top Chords",
+      "ifc_class": "IfcBeam",
+      "vertices": 60,
+      "faces": 96,
+      "watertight": true
+    },
+    {
+      "part": "king_queen_posts",
+      "title": "King/Queen Hangers & Struts",
+      "ifc_class": "IfcMember",
+      "vertices": 312,
+      "faces": 484,
+      "watertight": true
+    },
+    {
+      "part": "covered_roof",
+      "title": "Venetian Timber Roof Canopy",
+      "ifc_class": "IfcRoof",
+      "vertices": 20,
+      "faces": 32,
+      "watertight": true
+    }
+  ]
+}

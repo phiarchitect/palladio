@@ -1,0 +1,411 @@
+{
+  "edition": "quattro_libri_1570",
+  "source": "palladio_1570_venice",
+  "folios": {
+    "0001": {
+      "pdf_page": 5,
+      "unit": "front_matter",
+      "scan": "folios/0001.png"
+    },
+    "0002": {
+      "pdf_page": 7,
+      "unit": "front_matter",
+      "scan": "folios/0002.png"
+    },
+    "0003": {
+      "pdf_page": 9,
+      "unit": "front_matter",
+      "scan": "folios/0003.png"
+    },
+    "0004": {
+      "pdf_page": 10,
+      "unit": "front_matter",
+      "scan": "folios/0004.png"
+    },
+    "0005": {
+      "pdf_page": 19,
+      "unit": "book_01_orders_elements/ch12_13_five_orders",
+      "scan": "folios/0005.png"
+    },
+    "0006": {
+      "pdf_page": 20,
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "scan": "folios/0006.png"
+    },
+    "0007": {
+      "pdf_page": 21,
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "scan": "folios/0007.png"
+    },
+    "0008": {
+      "pdf_page": 22,
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "scan": "folios/0008.png"
+    },
+    "0009": {
+      "pdf_page": 23,
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "scan": "folios/0009.png"
+    },
+    "0010": {
+      "pdf_page": 24,
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "scan": "folios/0010.png"
+    },
+    "0011": {
+      "pdf_page": 25,
+      "unit": "book_01_orders_elements/ch14_tuscan",
+      "scan": "folios/0011.png"
+    },
+    "0012": {
+      "pdf_page": 26,
+      "unit": "book_01_orders_elements/ch15_doric",
+      "scan": "folios/0012.png"
+    },
+    "0013": {
+      "pdf_page": 27,
+      "unit": "book_01_orders_elements/ch15_doric",
+      "scan": "folios/0013.png"
+    },
+    "0014": {
+      "pdf_page": 28,
+      "unit": "book_01_orders_elements/ch15_doric",
+      "scan": "folios/0014.png"
+    },
+    "0015": {
+      "pdf_page": 29,
+      "unit": "book_01_orders_elements/ch15_doric",
+      "scan": "folios/0015.png"
+    },
+    "0016": {
+      "pdf_page": 30,
+      "unit": "book_01_orders_elements/ch15_doric",
+      "scan": "folios/0016.png"
+    },
+    "0017": {
+      "pdf_page": 31,
+      "unit": "book_01_orders_elements/ch15_doric",
+      "scan": "folios/0017.png"
+    },
+    "0018": {
+      "pdf_page": 32,
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "scan": "folios/0018.png"
+    },
+    "0019": {
+      "pdf_page": 33,
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "scan": "folios/0019.png"
+    },
+    "0020": {
+      "pdf_page": 34,
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "scan": "folios/0020.png"
+    },
+    "0021": {
+      "pdf_page": 35,
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "scan": "folios/0021.png"
+    },
+    "0022": {
+      "pdf_page": 36,
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "scan": "folios/0022.png"
+    },
+    "0023": {
+      "pdf_page": 37,
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "scan": "folios/0023.png"
+    },
+    "0024": {
+      "pdf_page": 38,
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "scan": "folios/0024.png"
+    },
+    "0025": {
+      "pdf_page": 40,
+      "unit": "book_01_orders_elements/ch16_ionic",
+      "scan": "folios/0025.png"
+    },
+    "0026": {
+      "pdf_page": 41,
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "scan": "folios/0026.png"
+    },
+    "0027": {
+      "pdf_page": 42,
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "scan": "folios/0027.png"
+    },
+    "0028": {
+      "pdf_page": 43,
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "scan": "folios/0028.png"
+    },
+    "0029": {
+      "pdf_page": 44,
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "scan": "folios/0029.png"
+    },
+    "0030": {
+      "pdf_page": 45,
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "scan": "folios/0030.png"
+    },
+    "0031": {
+      "pdf_page": 47,
+      "unit": "book_01_orders_elements/ch17_corinthian",
+      "scan": "folios/0031.png"
+    },
+    "0032": {
+      "pdf_page": 48,
+      "unit": "book_01_orders_elements/ch18_composite",
+      "scan": "folios/0032.png"
+    },
+    "0033": {
+      "pdf_page": 49,
+      "unit": "book_01_orders_elements/ch18_composite",
+      "scan": "folios/0033.png"
+    },
+    "0034": {
+      "pdf_page": 50,
+      "unit": "book_01_orders_elements/ch18_composite",
+      "scan": "folios/0034.png"
+    },
+    "0035": {
+      "pdf_page": 51,
+      "unit": "book_01_orders_elements/ch18_composite",
+      "scan": "folios/0035.png"
+    },
+    "0036": {
+      "pdf_page": 52,
+      "unit": "book_01_orders_elements/ch18_composite",
+      "scan": "folios/0036.png"
+    },
+    "0037": {
+      "pdf_page": 54,
+      "unit": "book_01_orders_elements/ch18_composite",
+      "scan": "folios/0037.png"
+    },
+    "0038": {
+      "pdf_page": 57,
+      "unit": "book_01_orders_elements/ch21_24_harmonic_rooms",
+      "scan": "folios/0038.png"
+    },
+    "0039": {
+      "pdf_page": 58,
+      "unit": "book_01_orders_elements/ch21_24_harmonic_rooms",
+      "scan": "folios/0039.png"
+    },
+    "0040": {
+      "pdf_page": 66,
+      "unit": "book_01_orders_elements/ch28_staircases",
+      "scan": "folios/0040.png"
+    },
+    "0041": {
+      "pdf_page": 70,
+      "unit": "book_01_orders_elements/ch28_staircases",
+      "scan": "folios/0041.png"
+    },
+    "0042": {
+      "pdf_page": 73,
+      "unit": "book_02_villas_palaces/ch01_02_domestic_order",
+      "scan": "folios/0042.png"
+    },
+    "0043": {
+      "pdf_page": 75,
+      "unit": "book_02_villas_palaces/ch01_02_domestic_order",
+      "scan": "folios/0043.png"
+    },
+    "0044": {
+      "pdf_page": 78,
+      "unit": "book_02_villas_palaces/ch03_palazzo_chiericati",
+      "scan": "folios/0044.png"
+    },
+    "0045": {
+      "pdf_page": 79,
+      "unit": "book_02_villas_palaces/ch03_palazzo_chiericati",
+      "scan": "folios/0045.png"
+    },
+    "0046": {
+      "pdf_page": 91,
+      "unit": "book_02_villas_palaces/ch03_villa_rotonda",
+      "scan": "folios/0046.png"
+    },
+    "0047": {
+      "pdf_page": 90,
+      "unit": "book_02_villas_palaces/ch03_villa_rotonda",
+      "scan": "folios/0047.png"
+    },
+    "0048": {
+      "pdf_page": 124,
+      "unit": "book_02_villas_palaces/ch14_villas_barbaro_malcontenta",
+      "scan": "folios/0048.png"
+    },
+    "0049": {
+      "pdf_page": 125,
+      "unit": "book_02_villas_palaces/ch14_villas_barbaro_malcontenta",
+      "scan": "folios/0049.png"
+    },
+    "0050": {
+      "pdf_page": 127,
+      "unit": "book_02_villas_palaces/ch14_villas_emo_cornaro",
+      "scan": "folios/0050.png"
+    },
+    "0051": {
+      "pdf_page": 131,
+      "unit": "book_02_villas_palaces/ch14_villas_emo_cornaro",
+      "scan": "folios/0051.png"
+    },
+    "0052": {
+      "pdf_page": 153,
+      "unit": "book_03_bridges_basilicas/ch01_streets_proemio",
+      "scan": "folios/0052.png"
+    },
+    "0053": {
+      "pdf_page": 157,
+      "unit": "book_03_bridges_basilicas/ch01_streets_proemio",
+      "scan": "folios/0053.png"
+    },
+    "0054": {
+      "pdf_page": 167,
+      "unit": "book_03_bridges_basilicas/ch07_09_truss_bridges",
+      "scan": "folios/0054.png"
+    },
+    "0055": {
+      "pdf_page": 168,
+      "unit": "book_03_bridges_basilicas/ch07_09_truss_bridges",
+      "scan": "folios/0055.png"
+    },
+    "0056": {
+      "pdf_page": 169,
+      "unit": "book_03_bridges_basilicas/ch07_09_truss_bridges",
+      "scan": "folios/0056.png"
+    },
+    "0057": {
+      "pdf_page": 170,
+      "unit": "book_03_bridges_basilicas/ch07_09_truss_bridges",
+      "scan": "folios/0057.png"
+    },
+    "0058": {
+      "pdf_page": 172,
+      "unit": "book_03_bridges_basilicas/ch07_09_truss_bridges",
+      "scan": "folios/0058.png"
+    },
+    "0059": {
+      "pdf_page": 178,
+      "unit": "book_03_bridges_basilicas/ch13_stone_bridge",
+      "scan": "folios/0059.png"
+    },
+    "0060": {
+      "pdf_page": 179,
+      "unit": "book_03_bridges_basilicas/ch13_stone_bridge",
+      "scan": "folios/0060.png"
+    },
+    "0061": {
+      "pdf_page": 193,
+      "unit": "book_03_bridges_basilicas/ch20_basilica_palladiana",
+      "scan": "folios/0061.png"
+    },
+    "0062": {
+      "pdf_page": 194,
+      "unit": "book_03_bridges_basilicas/ch20_basilica_palladiana",
+      "scan": "folios/0062.png"
+    },
+    "0063": {
+      "pdf_page": 195,
+      "unit": "book_03_bridges_basilicas/ch20_basilica_palladiana",
+      "scan": "folios/0063.png"
+    },
+    "0064": {
+      "pdf_page": 201,
+      "unit": "book_04_ancient_temples/ch01_05_temple_forms",
+      "scan": "folios/0064.png"
+    },
+    "0065": {
+      "pdf_page": 203,
+      "unit": "book_04_ancient_temples/ch01_05_temple_forms",
+      "scan": "folios/0065.png"
+    },
+    "0066": {
+      "pdf_page": 264,
+      "unit": "book_04_ancient_temples/ch17_tempietto_bramante",
+      "scan": "folios/0066.png"
+    },
+    "0067": {
+      "pdf_page": 265,
+      "unit": "book_04_ancient_temples/ch17_tempietto_bramante",
+      "scan": "folios/0067.png"
+    },
+    "0068": {
+      "pdf_page": 266,
+      "unit": "book_04_ancient_temples/ch17_tempietto_bramante",
+      "scan": "folios/0068.png"
+    },
+    "0069": {
+      "pdf_page": 273,
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "scan": "folios/0069.png"
+    },
+    "0070": {
+      "pdf_page": 274,
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "scan": "folios/0070.png"
+    },
+    "0071": {
+      "pdf_page": 275,
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "scan": "folios/0071.png"
+    },
+    "0072": {
+      "pdf_page": 276,
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "scan": "folios/0072.png"
+    },
+    "0073": {
+      "pdf_page": 277,
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "scan": "folios/0073.png"
+    },
+    "0074": {
+      "pdf_page": 278,
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "scan": "folios/0074.png"
+    },
+    "0075": {
+      "pdf_page": 281,
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "scan": "folios/0075.png"
+    },
+    "0076": {
+      "pdf_page": 283,
+      "unit": "book_04_ancient_temples/ch20_pantheon_rome",
+      "scan": "folios/0076.png"
+    },
+    "0077": {
+      "pdf_page": 290,
+      "unit": "book_04_ancient_temples/ch23_vesta_tivoli",
+      "scan": "folios/0077.png"
+    },
+    "0078": {
+      "pdf_page": 292,
+      "unit": "book_04_ancient_temples/ch23_vesta_tivoli",
+      "scan": "folios/0078.png"
+    },
+    "0079": {
+      "pdf_page": 313,
+      "unit": "book_04_ancient_temples/ch28_maison_carree",
+      "scan": "folios/0079.png"
+    },
+    "0080": {
+      "pdf_page": 334,
+      "unit": "book_04_ancient_temples/ch28_maison_carree",
+      "scan": "folios/0080.png"
+    },
+    "0081": {
+      "pdf_page": 56,
+      "unit": "book_01_orders_elements/ch21_24_harmonic_rooms",
+      "scan": "folios/0081.png"
+    }
+  }
+}

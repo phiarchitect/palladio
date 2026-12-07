@@ -1,0 +1,89 @@
+{
+  "schema": "ingetrazo.ifc_palladio_order.v1",
+  "source": "phiarchitect/palladio",
+  "ifc_entity": "IfcBuildingElementAssembly",
+  "order": "doric",
+  "diameter_mm": 600.0,
+  "watertight": true,
+  "mesh_stats": {
+    "components": 9,
+    "vertices": 1248,
+    "faces": 2284,
+    "unpaired_edges": 0,
+    "non_manifold_edges": 0
+  },
+  "ifc_elements": [
+    {
+      "part": "pedestal_base",
+      "title": "Pedestal Base",
+      "ifc_class": "IfcFooting",
+      "vertices": 18,
+      "faces": 32,
+      "watertight": true
+    },
+    {
+      "part": "pedestal_dado",
+      "title": "Pedestal Dado",
+      "ifc_class": "IfcFooting",
+      "vertices": 40,
+      "faces": 60,
+      "watertight": true
+    },
+    {
+      "part": "pedestal_cornice",
+      "title": "Pedestal Cornice",
+      "ifc_class": "IfcFooting",
+      "vertices": 18,
+      "faces": 32,
+      "watertight": true
+    },
+    {
+      "part": "column_base",
+      "title": "Column Base",
+      "ifc_class": "IfcColumn",
+      "vertices": 120,
+      "faces": 232,
+      "watertight": true
+    },
+    {
+      "part": "column_shaft",
+      "title": "Column Shaft",
+      "ifc_class": "IfcColumn",
+      "vertices": 542,
+      "faces": 1080,
+      "watertight": true
+    },
+    {
+      "part": "column_capital",
+      "title": "Sculpted Capital",
+      "ifc_class": "IfcColumn",
+      "vertices": 126,
+      "faces": 244,
+      "watertight": true
+    },
+    {
+      "part": "architrave",
+      "title": "Architrave",
+      "ifc_class": "IfcBeam",
+      "vertices": 182,
+      "faces": 276,
+      "watertight": true
+    },
+    {
+      "part": "frieze",
+      "title": "Frieze",
+      "ifc_class": "IfcBeam",
+      "vertices": 156,
+      "faces": 252,
+      "watertight": true
+    },
+    {
+      "part": "cornice",
+      "title": "Cornice",
+      "ifc_class": "IfcBeam",
+      "vertices": 46,
+      "faces": 76,
+      "watertight": true
+    }
+  ]
+}

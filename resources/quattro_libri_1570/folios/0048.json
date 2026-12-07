@@ -1,0 +1,19 @@
+{
+  "folio": "0048",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0048.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        110,
+        169,
+        2102,
+        3226
+      ],
+      "caption": "Book II, Ch. 14 \u2014 Villa Foscari ('La Malcontenta') Plan & Elevation",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

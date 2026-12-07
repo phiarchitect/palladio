@@ -1,0 +1,19 @@
+{
+  "folio": "0044",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0044.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        110,
+        169,
+        2102,
+        3226
+      ],
+      "caption": "Book II, Ch. 3 \u2014 Palazzo Chiericati (Vicenza) Plan & Portico Facade",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

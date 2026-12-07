@@ -1,0 +1,19 @@
+{
+  "folio": "0072",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0072.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        88,
+        101,
+        2168,
+        3294
+      ],
+      "caption": "Book IV, Ch. 20 \u2014 The Pantheon Exterior Elevation Showing Double Pediment & 7-Stepped Dome",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

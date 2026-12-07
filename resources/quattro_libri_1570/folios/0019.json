@@ -1,0 +1,19 @@
+{
+  "folio": "0019",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0019.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        132,
+        170,
+        2080,
+        3247
+      ],
+      "caption": "Book I, Ch. 16 \u2014 Ionic Colonnade Elevation",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}

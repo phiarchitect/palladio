@@ -1,0 +1,7 @@
+:folio: 0079
+:page: pdf p.313
+:language: it
+:unit: book_04_ancient_temples/ch28_maison_carree
+:title: Cap. XXVIII — Tempio di Nîmes (Maison Carrée) & Colophon del 1570
+
+**Cap. XXVIII — Prospetto del Tempio di Nîmes (Maison Carrée).** Tempium esastilo corinzio pseudoperiptero su alto podio.

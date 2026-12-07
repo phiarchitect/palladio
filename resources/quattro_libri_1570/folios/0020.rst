@@ -1,0 +1,7 @@
+:folio: 0020
+:page: pdf p.34
+:language: it
+:unit: book_01_orders_elements/ch16_ionic
+:title: Cap. XVI — Dell'Ordine Ionico & Della Voluta
+
+**Tavola dell'Arco Ionico con Piedistalli.**

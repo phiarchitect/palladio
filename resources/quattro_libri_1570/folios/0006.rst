@@ -1,0 +1,7 @@
+:folio: 0006
+:page: pdf p.20
+:language: it
+:unit: book_01_orders_elements/ch14_tuscan
+:title: Cap. XIIII — Dell'Ordine Toscano
+
+**Cap. XIIII — Dell'Ordine Toscano.** Origine toscana e proporzione generale di sette teste (``7 D``).

@@ -1,0 +1,7 @@
+:folio: 0029
+:page: pdf p.44
+:language: it
+:unit: book_01_orders_elements/ch17_corinthian
+:title: Cap. XVII — Dell'Ordine Corintio
+
+**Misure del Piedistallo e della Base Corintia.**

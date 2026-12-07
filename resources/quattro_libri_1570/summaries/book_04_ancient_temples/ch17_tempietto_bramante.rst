@@ -1,0 +1,1 @@
+The sole modern work placed by Palladio among the temples of antiquity: Bramante's circular Doric martyrium on Rome's Janiculum Hill (and Palladio's tribute to Michelangelo, Sansovino, Serlio, and Vignola).

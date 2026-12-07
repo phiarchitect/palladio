@@ -1,0 +1,7 @@
+:folio: 0017
+:page: pdf p.31
+:language: it
+:unit: book_01_orders_elements/ch15_doric
+:title: Cap. XV — Dell'Ordine Dorico
+
+**Tavola del Capitello, Triglifi, Metope con Bucrani e Cornice a Mutuli.**

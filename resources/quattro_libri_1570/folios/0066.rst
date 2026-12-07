@@ -1,0 +1,7 @@
+:folio: 0066
+:page: pdf p.264
+:language: it
+:unit: book_04_ancient_temples/ch17_tempietto_bramante
+:title: Cap. XVII — Del Tempio di Bramante (San Pietro in Montorio)
+
+**Cap. XVII — Del Tempio di Bramante (Libro IV, p. 64).** Elogio di Bramante, Michelangelo, Sansovino, Serlio, Vasari e Iacopo Barozzio da Vignola; descrizione del Tempietto dorico in granito e travertino.

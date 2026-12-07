@@ -1,0 +1,7 @@
+:folio: 0031
+:page: pdf p.47
+:language: it
+:unit: book_01_orders_elements/ch17_corinthian
+:title: Cap. XVII — Dell'Ordine Corintio
+
+**Tavola del Capitello Corintio a foglie d'acanto e Trabeazione con Modiglioni.**

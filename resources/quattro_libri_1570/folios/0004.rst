@@ -1,0 +1,7 @@
+:folio: 0004
+:page: pdf p.10
+:language: it
+:unit: front_matter/title_and_preface
+:title: Frontespizio, Dedica & Proemio a i Lettori
+
+**Cap. I — Delle cose che si devono considerare, e preparare avanti che si cominci a fabricare.** Comodità, perpetuità e bellezza quali fondamenti d'ogni fabrica ben ordinata.

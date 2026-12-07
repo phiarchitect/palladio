@@ -1,0 +1,44 @@
+{
+  "schema": "phi_works.maker.palladio_monument.v1",
+  "units": "m",
+  "monument": "pantheon_rome",
+  "components": [
+    "crepidoma_podium",
+    "rotunda_drum",
+    "intermediate_block",
+    "octastyle_portico_shafts",
+    "octastyle_portico_capitals",
+    "portico_entablature_pediment",
+    "stepped_coffered_dome"
+  ],
+  "part_face_ranges": {
+    "crepidoma_podium": [
+      0,
+      156
+    ],
+    "rotunda_drum": [
+      156,
+      1884
+    ],
+    "intermediate_block": [
+      1884,
+      1916
+    ],
+    "octastyle_portico_shafts": [
+      1916,
+      6012
+    ],
+    "octastyle_portico_capitals": [
+      6012,
+      9660
+    ],
+    "portico_entablature_pediment": [
+      9660,
+      9736
+    ],
+    "stepped_coffered_dome": [
+      9736,
+      13048
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "schema": "phi_works.maker.palladio_order.v1",
+  "units": "mm",
+  "order": "composite",
+  "diameter_mm": 600.0,
+  "components": [
+    "pedestal_base",
+    "pedestal_dado",
+    "pedestal_cornice",
+    "column_base",
+    "column_shaft",
+    "column_capital",
+    "architrave",
+    "frieze",
+    "cornice"
+  ],
+  "part_face_ranges": {
+    "pedestal_base": [
+      0,
+      32
+    ],
+    "pedestal_dado": [
+      32,
+      92
+    ],
+    "pedestal_cornice": [
+      92,
+      124
+    ],
+    "column_base": [
+      124,
+      356
+    ],
+    "column_shaft": [
+      356,
+      1652
+    ],
+    "column_capital": [
+      1652,
+      2644
+    ],
+    "architrave": [
+      2644,
+      2700
+    ],
+    "frieze": [
+      2700,
+      2724
+    ],
+    "cornice": [
+      2724,
+      2848
+    ]
+  }
+}

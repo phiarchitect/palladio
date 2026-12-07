@@ -1,0 +1,19 @@
+{
+  "folio": "0015",
+  "graphics": [
+    {
+      "id": "g1",
+      "file": "0015.g1.png",
+      "type": "woodcut",
+      "bbox": [
+        132,
+        169,
+        2080,
+        3226
+      ],
+      "caption": "Book I, Ch. 15 \u2014 Doric Pedestal & Attic Base Profiles",
+      "publish_png": true,
+      "invert_png": true
+    }
+  ]
+}
