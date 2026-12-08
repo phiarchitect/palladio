@@ -2302,8 +2302,7 @@
       "title": "Sources",
       "url": "https://phiarchitect.github.io/palladio/sources/",
       "kicker": "phiarchitect • palladio",
-      "description": "The Four Books of Architecture",
-      "description_source": "fallback",
+      "description_source": "empty",
       "emblem": "https://phiarchitect.github.io/palladio/_static/medallion.svg",
       "image_alt": "Sources",
       "labels": [

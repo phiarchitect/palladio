@@ -1,5 +1,5 @@
 :navigation: header
-:order: 15
+:order: 20
 :nav_title: About
 :breadcrumb_title: About
 

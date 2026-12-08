@@ -1,5 +1,6 @@
 :navigation: footer
-:order: 20
+:order: 10
+:nav_title: Usage
 
 =====
 Usage

@@ -9,9 +9,8 @@
 Sources
 =======
 
-.. rubric:: Primary Witnesses, Archival Scans & Live Codex Metrics
+.. rubric:: Primary Archival Witnesses & Critical Editions
 
-.. include:: _stats.rst.inc
 
 .. source-directory::
    :sort: year
